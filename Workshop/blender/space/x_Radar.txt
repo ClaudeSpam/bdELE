@@ -1,0 +1,5 @@
+00:03.891  blend            | Read blend: "D:\KSP_Dev\blender\space\Radar.blend"
+EXPORT Radar 22960 triangles, largest mesh 18388 corners, movers 17 1944 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,1 @@
+Missiles you save as their own part are kept here, one .cfg file each. Delete a file to remove that part. Do not delete this folder.

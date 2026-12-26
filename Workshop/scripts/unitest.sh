@@ -1,0 +1,3 @@
+cd /d/KSP_Dev; G=KSP_Retooled2; bash airtest/wait.sh || exit 4; powershell -NoProfile -c "if(Get-Process KSP_x64 -ea 0 | ? Path -like '*$G*'){exit 1}" || { echo BUSY; exit 3; }
+rm -rf $G/GameData/ELEUniforms; cp -r uniform/mod/ELEUniforms $G/GameData/; cp uniform/out/ELEUniforms.dll $G/GameData/ELEUniforms/Plugins/; echo go > $G/uniform_test.txt; rm -f shots/uniform/*
+echo | G=$G CRAFT="${1:-ELE Warhaul Battle Tank}" bash ele/run_ui_any.sh uni 400 > uni_out.txt 2>&1; rm -f $G/uniform_test.txt; cp $G/KSP.log uni_new.log; grep -E "uniform|STATE" uni_out.txt | cut -c1-260; grep -aE "ELEUniforms\]" uni_new.log | cut -c1-160 | head; grep -a "^\[EXC" uni_new.log | cut -c15-200 | sort | uniq -c | sort -rn | head -6

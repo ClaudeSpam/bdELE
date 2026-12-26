@@ -1,0 +1,91 @@
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stiletto Attack Sub
+[LT] done wait 6
+[LT] afloat: parts 18 mass 3367 water 0 leak 0 pushes 3360 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.0 vs -0.03 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.02 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 0 kN
+[LT] done state afloat
+[LT] crew 9 of 9, controllable True, interior ELE_SubAIVA
+[LT] done man
+[LT] walk start (-0.95, 19.31, 0.27)
+[LT] walk 0 to (-2.0,19.3) deck -0.4: OK at (-1.85, 19.30, 0.05) in 1.3 s
+[LT] walk 1 to (-2.0,14.7) deck -0.4: OK at (-1.95, 14.79, 0.05) in 3.2 s
+[LT] walk done: 2 of 2
+[LT] hatches (-0.62, 3.93, -0.02) exit airlockBridge; (0.62, 3.93, -0.02) exit airlockDeck
+[LT] done walk Aseat -1.95,19.30,-0.35 -1.95,14.70,-0.35
+[LT] masts Down
+[LT] done masts 0
+[LT] shot subA_down
+[LT] done cam subA_down 11,22.4,9 0,8,5 45
+[LT] masts 12 m above water
+[LT] periscope on True
+[LT] done masts 1
+[LT] shot subA_up
+[LT] done cam subA_up 11,22.4,9 0,8,5 45
+[LT] masts Down
+[LT] done masts 0
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3351 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.6 vs -0.01 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.08 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 1663 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3353 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 2.4 vs 0.00 heading 90 noise 0.34 Very quiet SPLASHED | hover 0 trim 0.09 pump 0/s planes 0.06 tanks 0 of 2575/0 of 656/0 of 681 drive 3000 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3352 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 4.6 vs 0.00 heading 90 noise 0.43 Quiet SPLASHED | hover 0 trim 0.09 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 3000 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3353 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 6.7 vs 0.00 heading 90 noise 0.57 Quiet SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 3000 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3352 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 8.7 vs 0.00 heading 90 noise 1.09 Audible, cavitating SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.04 tanks 0 of 2575/0 of 656/0 of 681 drive 3000 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3352 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 10.5 vs 0.00 heading 90 noise 2.76 LOUD, cavitating SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.04 tanks 0 of 2575/0 of 656/0 of 681 drive 3000 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3352 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 12.2 vs 0.00 heading 90 noise 4.32 LOUD, cavitating SPLASHED | hover 0 trim 0.11 pump 0/s planes 0.04 tanks 0 of 2575/0 of 656/0 of 681 drive 2907 kN
+[LT] sail 1/0: parts 18 mass 3367 water 0 leak 0 pushes 3351 depth 2.8 order 0 pitch -0.3 roll 0.0 speed 13.5 vs 0.00 heading 90 noise 5.59 LOUD, cavitating SPLASHED | hover 0 trim 0.11 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 2619 kN
+[LT] done sail 1 0 20
+[LT] shot subA_wake
+[LT] done cam subA_wake 28,-34,12 0,-14,0 50
+[LT] shot subA_spray
+[LT] done cam subA_spray 14,40,7 0,24,1 48
+[LT] to 40: parts 18 mass 3621 water 254 leak 0 pushes 3736 depth 4.4 order 40 pitch -4.0 roll 0.0 speed 15.2 vs -0.26 heading 90 noise 7.17 LOUD, cavitating SPLASHED | hover 0 trim 0.01 pump 51/s planes -0.36 tanks 167 of 2575/42 of 656/45 of 681 drive 2336 kN
+[LT] to 40: parts 18 mass 3853 water 486 leak 0 pushes 3869 depth 5.8 order 40 pitch -5.5 roll 0.0 speed 15.9 vs -0.56 heading 90 noise 7.72 LOUD, cavitating SPLASHED | hover 0 trim -0.04 pump 18/s planes -0.13 tanks 320 of 2575/85 of 656/81 of 681 drive 2226 kN
+[LT] to 40: parts 18 mass 3941 water 574 leak 0 pushes 3912 depth 9.9 order 40 pitch -6.4 roll 0.0 speed 16.3 vs -1.12 heading 90 noise 7.70 LOUD, cavitating SPLASHED | hover 24 trim -0.05 pump 18/s planes 0.04 tanks 378 of 2575/100 of 656/95 of 681 drive 2169 kN
+[LT] to 40: parts 18 mass 3947 water 580 leak 0 pushes 3912 depth 16.8 order 40 pitch -5.0 roll 0.0 speed 16.6 vs -1.54 heading 90 noise 7.20 LOUD, cavitating SPLASHED | hover 33 trim -0.04 pump -3/s planes 0.03 tanks 382 of 2575/101 of 656/97 of 681 drive 2126 kN
+[LT] to 40: parts 18 mass 3935 water 568 leak 0 pushes 3912 depth 24.4 order 40 pitch -3.5 roll 0.0 speed 16.8 vs -1.42 heading 90 noise 6.88 LOUD, cavitating SPLASHED | hover 30 trim -0.03 pump -2/s planes 0.03 tanks 374 of 2575/97 of 656/96 of 681 drive 2103 kN
+[LT] to 40: parts 18 mass 3926 water 559 leak 0 pushes 3912 depth 30.6 order 40 pitch -2.2 roll 0.0 speed 16.9 vs -1.05 heading 90 noise 6.63 LOUD, cavitating SPLASHED | hover 23 trim -0.02 pump -1/s planes 0.03 tanks 368 of 2575/95 of 656/96 of 681 drive 2090 kN
+[LT] to 40: parts 18 mass 3922 water 555 leak 0 pushes 3912 depth 34.9 order 40 pitch -1.3 roll 0.0 speed 17.0 vs -0.66 heading 90 noise 6.48 LOUD, cavitating SPLASHED | hover 17 trim -0.01 pump 0/s planes 0.02 tanks 365 of 2575/94 of 656/96 of 681 drive 2081 kN
+[LT] to 40: parts 18 mass 3921 water 554 leak 0 pushes 3912 depth 37.4 order 40 pitch -0.7 roll 0.0 speed 17.0 vs -0.34 heading 90 noise 6.40 LOUD, cavitating SPLASHED | hover 12 trim 0.00 pump 0/s planes 0.02 tanks 365 of 2575/93 of 656/96 of 681 drive 2076 kN
+[LT] done order 40 40
+[LT] stick 0.7: parts 18 mass 3904 water 537 leak 0 pushes 3912 depth 37.7 order 38 pitch 0.6 roll 0.0 speed 17.0 vs -0.24 heading 90 noise 6.64 LOUD, cavitating SPLASHED | hover 1 trim 0.03 pump -18/s planes 0.55 tanks 353 of 2575/87 of 656/96 of 681 drive 2075 kN
+[LT] stick 0.7: parts 18 mass 3886 water 519 leak 0 pushes 3912 depth 37.8 order 38 pitch 3.8 roll 0.0 speed 17.0 vs 0.08 heading 90 noise 6.61 LOUD, cavitating SPLASHED | hover -10 trim 0.05 pump -18/s planes 0.16 tanks 341 of 2575/83 of 656/95 of 681 drive 2078 kN
+[LT] stick 0.7: parts 18 mass 3868 water 501 leak 0 pushes 3912 depth 37.5 order 37 pitch 6.4 roll 0.0 speed 17.0 vs 0.56 heading 90 noise 6.60 LOUD, cavitating SPLASHED | hover -20 trim 0.07 pump -18/s planes -0.01 tanks 329 of 2575/79 of 656/93 of 681 drive 2082 kN
+[LT] done stick 0.7 3
+[LT] moving dive: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.55 rot 0 0] needleDepth[0.65 -16.75 rot 0 158] needleSpeed[0.65 -16.75 rot 0 5] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 47] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] moving dive later: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.55 rot 0 0] needleDepth[0.65 -16.75 rot 0 157] needleSpeed[0.65 -16.75 rot 0 5] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 187] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] done inside dive
+[LT] let go: parts 18 mass 3866 water 499 leak 0 pushes 3912 depth 31.7 order 34 pitch 6.7 roll 0.0 speed 17.1 vs 2.11 heading 90 noise 7.00 LOUD, cavitating SPLASHED | hover -30 trim 0.04 pump 18/s planes -0.52 tanks 328 of 2575/81 of 656/90 of 681 drive 2068 kN
+[LT] let go: parts 18 mass 3884 water 517 leak 0 pushes 3912 depth 29.6 order 34 pitch 3.6 roll 0.0 speed 17.1 vs 2.08 heading 90 noise 7.10 LOUD, cavitating SPLASHED | hover -22 trim 0.01 pump 18/s planes -0.18 tanks 340 of 2575/86 of 656/91 of 681 drive 2070 kN
+[LT] let go: parts 18 mass 3901 water 535 leak 0 pushes 3912 depth 27.7 order 34 pitch 0.9 roll 0.0 speed 17.1 vs 1.81 heading 90 noise 7.16 LOUD, cavitating SPLASHED | hover -14 trim 0.00 pump 18/s planes -0.03 tanks 352 of 2575/90 of 656/93 of 681 drive 2076 kN
+[LT] let go: parts 18 mass 3919 water 553 leak 0 pushes 3912 depth 26.0 order 34 pitch -0.6 roll 0.0 speed 17.1 vs 1.42 heading 90 noise 7.22 LOUD, cavitating SPLASHED | hover -6 trim -0.01 pump 18/s planes 0.01 tanks 364 of 2575/93 of 656/96 of 681 drive 2081 kN
+[LT] done stickoff 4
+[LT] to 60: parts 18 mass 3974 water 607 leak 0 pushes 3912 depth 23.9 order 60 pitch -5.9 roll 0.0 speed 17.0 vs -0.15 heading 90 noise 7.25 LOUD, cavitating SPLASHED | hover 29 trim -0.05 pump 18/s planes 0.01 tanks 400 of 2575/106 of 656/101 of 681 drive 2092 kN
+[LT] to 60: parts 18 mass 3983 water 616 leak 0 pushes 3912 depth 26.5 order 60 pitch -6.9 roll 0.0 speed 17.0 vs -1.34 heading 90 noise 6.93 LOUD, cavitating SPLASHED | hover 47 trim -0.05 pump -4/s planes 0.04 tanks 406 of 2575/108 of 656/102 of 681 drive 2082 kN
+[LT] to 60: parts 18 mass 3970 water 603 leak 0 pushes 3912 depth 31.5 order 60 pitch -5.9 roll 0.0 speed 17.1 vs -1.80 heading 90 noise 6.72 LOUD, cavitating SPLASHED | hover 53 trim -0.04 pump -4/s planes 0.02 tanks 397 of 2575/105 of 656/101 of 681 drive 2073 kN
+[LT] to 60: parts 18 mass 3958 water 590 leak 0 pushes 3912 depth 37.4 order 60 pitch -4.8 roll 0.0 speed 17.1 vs -1.89 heading 90 noise 6.45 LOUD, cavitating SPLASHED | hover 52 trim -0.03 pump -4/s planes 0.03 tanks 389 of 2575/102 of 656/100 of 681 drive 2069 kN
+[LT] to 60: parts 18 mass 3947 water 580 leak 0 pushes 3912 depth 43.1 order 60 pitch -3.8 roll 0.0 speed 17.1 vs -1.74 heading 90 noise 6.19 LOUD, cavitating SPLASHED | hover 47 trim -0.03 pump -3/s planes 0.03 tanks 382 of 2575/99 of 656/98 of 681 drive 2068 kN
+[LT] to 60: parts 18 mass 3938 water 571 leak 0 pushes 3912 depth 48.1 order 60 pitch -2.8 roll 0.0 speed 17.1 vs -1.46 heading 90 noise 5.97 LOUD, cavitating SPLASHED | hover 41 trim -0.02 pump -2/s planes 0.03 tanks 376 of 2575/97 of 656/98 of 681 drive 2068 kN
+[LT] to 60: parts 18 mass 3932 water 565 leak 0 pushes 3912 depth 52.2 order 60 pitch -1.9 roll 0.0 speed 17.1 vs -1.14 heading 90 noise 5.80 LOUD, cavitating SPLASHED | hover 34 trim -0.01 pump -2/s planes 0.03 tanks 372 of 2575/96 of 656/97 of 681 drive 2068 kN
+[LT] to 60: parts 18 mass 3928 water 561 leak 0 pushes 3912 depth 55.3 order 60 pitch -1.2 roll 0.0 speed 17.1 vs -0.84 heading 90 noise 5.67 LOUD, cavitating SPLASHED | hover 27 trim -0.01 pump -1/s planes 0.02 tanks 369 of 2575/95 of 656/97 of 681 drive 2068 kN
+[LT] done order 60 25
+[LT] flooding: parts 18 mass 3926 water 548 leak 11 pushes 3912 depth 56.7 order 60 pitch -0.9 roll 0.0 speed 17.1 vs -0.68 heading 90 noise 5.62 LOUD, cavitating SPLASHED | hover 24 trim 0.00 pump -7/s planes 0.02 tanks 361 of 2575/92 of 656/95 of 681 drive 2068 kN
+[LT] flooding: parts 18 mass 3925 water 536 leak 22 pushes 3912 depth 57.9 order 60 pitch -0.7 roll 0.0 speed 17.1 vs -0.53 heading 90 noise 5.57 LOUD, cavitating SPLASHED | hover 21 trim 0.00 pump -7/s planes 0.02 tanks 353 of 2575/90 of 656/93 of 681 drive 2067 kN
+[LT] flooding: parts 18 mass 3924 water 523 leak 34 pushes 3912 depth 58.8 order 60 pitch -0.5 roll 0.0 speed 17.1 vs -0.40 heading 90 noise 5.54 LOUD, cavitating SPLASHED | hover 19 trim 0.00 pump -6/s planes 0.02 tanks 344 of 2575/88 of 656/91 of 681 drive 2067 kN
+[LT] flooding: parts 18 mass 3924 water 511 leak 46 pushes 3912 depth 59.4 order 60 pitch -0.3 roll 0.0 speed 17.1 vs -0.29 heading 90 noise 5.52 LOUD, cavitating SPLASHED | hover 17 trim 0.00 pump -6/s planes 0.02 tanks 337 of 2575/86 of 656/89 of 681 drive 2067 kN
+[LT] flooding: parts 18 mass 3924 water 500 leak 57 pushes 3912 depth 59.9 order 60 pitch -0.2 roll 0.0 speed 17.1 vs -0.20 heading 90 noise 5.50 LOUD, cavitating SPLASHED | hover 16 trim 0.00 pump -6/s planes 0.02 tanks 329 of 2575/83 of 656/87 of 681 drive 2067 kN
+[LT] flooding: parts 18 mass 3924 water 488 leak 69 pushes 3912 depth 60.2 order 60 pitch -0.1 roll 0.0 speed 17.1 vs -0.12 heading 90 noise 5.49 LOUD, cavitating SPLASHED | hover 15 trim 0.01 pump -6/s planes 0.01 tanks 321 of 2575/81 of 656/85 of 681 drive 2066 kN
+[LT] flooding: parts 18 mass 3925 water 477 leak 81 pushes 3912 depth 60.3 order 60 pitch -0.1 roll 0.0 speed 17.1 vs -0.05 heading 90 noise 5.49 LOUD, cavitating SPLASHED | hover 14 trim 0.01 pump -6/s planes 0.01 tanks 314 of 2575/79 of 656/84 of 681 drive 2066 kN
+[LT] flooding: parts 18 mass 3926 water 466 leak 93 pushes 3912 depth 60.4 order 60 pitch -0.1 roll 0.0 speed 17.1 vs 0.00 heading 90 noise 5.49 LOUD, cavitating SPLASHED | hover 14 trim 0.01 pump -6/s planes 0.01 tanks 307 of 2575/78 of 656/82 of 681 drive 2066 kN
+[LT] done hole Hull 4 15
+[LT] done mend
+[LT] blow: parts 18 mass 3434 water 0 leak 67 pushes 3912 depth 39.4 order 0 pitch 9.8 roll 0.0 speed 18.2 vs 5.80 heading 90 noise 11.26 LOUD, cavitating SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1967 kN
+[LT] blow: parts 18 mass 3407 water 0 leak 40 pushes 1834 depth -0.1 order 0 pitch -0.5 roll 0.0 speed 18.1 vs -1.60 heading 90 noise 11.11 LOUD, cavitating SPLASHED | hover 0 trim 0.05 pump 0/s planes 0.41 tanks 0 of 2575/0 of 656/0 of 681 drive 0 kN
+[LT] blow: parts 18 mass 3381 water 0 leak 14 pushes 3242 depth 2.5 order 0 pitch -0.4 roll 0.0 speed 18.0 vs -1.33 heading 90 noise 10.07 LOUD, cavitating SPLASHED | hover 0 trim 0.07 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1967 kN
+[LT] blow: parts 18 mass 3367 water 0 leak 0 pushes 3560 depth 3.4 order 0 pitch -0.2 roll 0.0 speed 18.1 vs -0.13 heading 90 noise 10.02 LOUD, cavitating SPLASHED | hover 0 trim 0.07 pump 0/s planes 0.02 tanks 0 of 2575/0 of 656/0 of 681 drive 1956 kN
+[LT] blow: parts 18 mass 3367 water 0 leak 0 pushes 3376 depth 2.9 order 0 pitch -0.2 roll 0.0 speed 18.1 vs 0.34 heading 90 noise 10.17 LOUD, cavitating SPLASHED | hover 0 trim 0.08 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1949 kN
+[LT] blow: parts 18 mass 3367 water 0 leak 0 pushes 3276 depth 2.6 order 0 pitch -0.2 roll 0.0 speed 18.2 vs -0.01 heading 90 noise 10.29 LOUD, cavitating SPLASHED | hover 0 trim 0.09 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1942 kN
+[LT] blow: parts 18 mass 3367 water 0 leak 0 pushes 3356 depth 2.8 order 0 pitch -0.2 roll 0.0 speed 18.2 vs -0.12 heading 90 noise 10.29 LOUD, cavitating SPLASHED | hover 0 trim 0.09 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1938 kN
+[LT] blow: parts 18 mass 3367 water 0 leak 0 pushes 3374 depth 2.9 order 0 pitch -0.2 roll 0.0 speed 18.2 vs 0.03 heading 90 noise 10.28 LOUD, cavitating SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1938 kN
+[LT] done blow 60
+[LT] state: parts 18 mass 3367 water 0 leak 0 pushes 3374 depth 2.9 order 0 pitch -0.2 roll 0.0 speed 18.2 vs 0.03 heading 90 noise 10.28 LOUD, cavitating SPLASHED | hover 0 trim 0.10 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1938 kN
+[LT] done state
+[LT] shot subA_bow
+[LT] done cam subA_bow 26,58,11 0,4,1 42
+[LT] done all

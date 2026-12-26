@@ -1,0 +1,3 @@
+cd /d/KSP_Dev/blender/heli; B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"; G=/d/KSP_Dev/bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics; mkdir -p $G/Parts/Gunship $G/Spaces/Gunship
+for w in "${@:-body rotor cabin}"; do for q in $w; do timeout 100 "$B" -b --factory-startup --python-exit-code 1 -P export.py -- D:/KSP_Dev/blender/heli $q 2>&1 | grep -E 'MU|Error|line ' & done; done; wait
+mv HeliIVA.mu $G/Spaces/Gunship/ 2>/dev/null; mv HeliBody.mu HeliRotor.mu $G/Parts/Gunship/ 2>/dev/null; cp HeliCab*.dds $G/Spaces/Gunship/; cp HeliBody*.dds HeliRotor*.dds $G/Parts/Gunship/; rm -f $G/Parts/Gunship/Heli{Body,Rotor}{Olive,Grey}_{NRM,GLOW}.dds

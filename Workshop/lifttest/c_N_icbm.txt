@@ -1,0 +1,6 @@
+wait 2
+state landed
+cam nuke_site 9 -24 2 7 48
+fire Reckoning 80
+watch 260
+state after

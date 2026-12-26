@@ -1,0 +1,43 @@
+ship = ELE Nocturne Stealth Destroyer
+version = 1.12.5
+description = Stealth destroyer, 110 m. She moves herself from the runway to deep water when you launch. Throttle drives the propellers, A and D steer, B puts the engines astern. Action groups: 5 quiet running, 6 hangar door, 7 deck doors, 8 stern gate.
+type = SPH
+size = 15,20,110
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.StlShip_4210000001
+	partName = Part
+	pos = 0,9.8,0
+	attPos = 0,0,0
+	attPos0 = 0,9.8,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 20000
+		gunRange = 6000
+		maxMissilesOnTarget = 2
+	}
+}

@@ -1,0 +1,28 @@
+MU CargoCB 5407 triangles 857943 bytes
+MU CargoCF 1108 triangles 179423 bytes
+MU CargoCM 1108 triangles 179495 bytes
+MU CargoCA 1108 triangles 179351 bytes
+MU CargoCS 4146 triangles 658826 bytes
+MU CargoTB 5247 triangles 832359 bytes
+MU CargoTF 1028 triangles 166247 bytes
+MU CargoTM 1028 triangles 166247 bytes
+MU CargoTA 1028 triangles 166247 bytes
+MU CargoTS 3966 triangles 630218 bytes
+MU CargoSB 5007 triangles 793683 bytes
+MU CargoSM 868 triangles 141287 bytes
+MU CargoSS 3700 triangles 588076 bytes
+MU CargoBay 7400 triangles 1162556 bytes
+MU CargoShortBay 804 triangles 128536 bytes
+MU CargoTankDeck 6200 triangles 969849 bytes
+MU CargoGasTank 2840 triangles 445350 bytes
+MU CargoBulkHatch 5058 triangles 794805 bytes
+MU CargoHatchS 3778 triangles 593727 bytes
+MU CargoContainer 12 triangles 2781 bytes
+MU CargoHouse 5526 triangles 867003 bytes
+MU CargoWheelhouse 6102 triangles 972479 bytes
+MU CargoCrane 2004 triangles 315037 bytes
+MU CargoWheelIVA 5810 triangles 1032309 bytes
+EXPORT ok
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

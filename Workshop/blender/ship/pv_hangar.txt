@@ -1,0 +1,56 @@
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Registering Arma 3 Object Builder ( 'bl_ext.user_default.Arma3ObjectBuilder' )
+	Properties: object
+	Properties: material
+	Properties: scene
+	Properties: action
+	UI: action properties
+	UI: mesh properties
+	UI: material properties
+	UI: P3D Import / Export
+	UI: RTM Import / Export
+	UI: MCFG Import / Export
+	UI: Armature Import / Export
+	UI: TB TXT Import / Export
+	UI: ASC Import / Export
+	UI: PAA Import / Export
+	UI: Outliner
+	UI: Vertex Mass Editing
+	UI: Materials
+	UI: Hit Point Cloud
+	UI: Renaming
+	UI: Proxies
+	UI: Validation
+	UI: Rigging
+	UI: Utility functions
+	UI: Scripts
+Register done
+Unregistering Arma 3 Object Builder ( 'bl_ext.user_default.Arma3ObjectBuilder' )
+	UI: Scripts
+	UI: Utility functions
+	UI: Rigging
+	UI: Validation
+	UI: Proxies
+	UI: Renaming
+	UI: Hit Point Cloud
+	UI: Materials
+	UI: Vertex Mass Editing
+	UI: Outliner
+	UI: PAA Import / Export
+	UI: ASC Import / Export
+	UI: TB TXT Import / Export
+	UI: Armature Import / Export
+	UI: MCFG Import / Export
+	UI: RTM Import / Export
+	UI: P3D Import / Export
+	UI: material properties
+	UI: mesh properties
+	UI: action properties
+	Properties: action
+	Properties: scene
+	Properties: material
+	Properties: object
+Unregister done
+SHIP Hangar 5455 faces 38 colliders
+SHIP hdoor 234 faces 0 colliders
+Info: Saved as "pv_hangar.blend"

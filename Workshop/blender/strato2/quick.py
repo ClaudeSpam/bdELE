@@ -1,0 +1,5 @@
+import sys; sys.path.insert(0,'D:/KSP_Dev/blender/strato2'); import skin,parts,time; from tools import *; t=time.time(); skin.build(); parts.build()
+try: import rooms; rooms.build()
+except ImportError as e: print('no rooms yet',e)
+if 'cut' in COL: sc.collection.children.unlink(COL['cut'])
+print('took %.0f s, faces %d'%(time.time()-t,sum(len(o.data.polygons) for o in bpy.data.objects if o.type=='MESH'))); bpy.ops.wm.save_as_mainfile(filepath='D:/KSP_Dev/blender/strato2/quick.blend'); print('DONE')

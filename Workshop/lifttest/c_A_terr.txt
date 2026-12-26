@@ -1,0 +1,18 @@
+terrain t0
+cam terr0 60,-60,30 0,0,0 60
+terrain t1
+wait 5
+cam terr1 60,-60,30 0,0,0 60
+terrain t2
+wait 10
+cam terr2 60,-60,30 0,0,0 60
+terrain t3
+rebuild
+cam terr3 60,-60,30 0,0,0 60
+terrain after
+wait 8
+cam terr4 60,-60,30 0,0,0 60
+terrain after2
+man
+screens
+state

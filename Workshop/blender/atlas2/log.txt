@@ -1,0 +1,17 @@
+<string>:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+hull: open edges 0, volume 220.6
+before 4504
+pane 4714
+pane 4663
+pane 4671
+pane 4679
+pane 4692
+pane 4705
+pane 4713
+pane 4721
+hull: open edges 0, volume 91.2 glass: open edges 0, volume 0.6
+faces 16213
+Info: Saved as "quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

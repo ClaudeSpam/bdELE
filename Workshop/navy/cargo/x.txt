@@ -1,0 +1,15 @@
+CargoShipC 45421 triangles 12 meshes
+MU CargoShipC 45421 triangles 4669733 bytes
+CargoShipT 42525 triangles 12 meshes
+MU CargoShipT 42525 triangles 4012632 bytes
+CargoShipTB 36309 triangles 12 meshes
+MU CargoShipTB 36309 triangles 3567785 bytes
+CargoShipTG 32445 triangles 12 meshes
+MU CargoShipTG 32445 triangles 2918054 bytes
+CargoShipS 20301 triangles 7 meshes
+MU CargoShipS 20301 triangles 1861778 bytes
+MU CargoContainer 12 triangles 2205 bytes
+EXPORT ok
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

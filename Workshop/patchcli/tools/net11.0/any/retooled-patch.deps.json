@@ -1,0 +1,315 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "retooled-patch/1.0.1": {
+        "dependencies": {
+          "DotMake.CommandLine": "3.8.0",
+          "JetBrains.Annotations": "2026.2.0",
+          "KSP1Retooled.Patch": "1.0.1",
+          "RetooledLauncher.Common": "1.0.1",
+          "Serilog.Extensions.Logging": "11.0.1",
+          "Serilog.Sinks.Console": "6.1.2",
+          "RetooledPatch": "1.0.1.0"
+        },
+        "runtime": {
+          "retooled-patch.dll": {}
+        }
+      },
+      "DotMake.CommandLine/3.8.0": {
+        "dependencies": {
+          "System.CommandLine": "3.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/DotMake.CommandLine.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.8.0.0",
+            "localPath": "DotMake.CommandLine.dll"
+          }
+        }
+      },
+      "FastEnum/2.1.0": {
+        "dependencies": {
+          "FastEnum.Core": "2.1.0"
+        }
+      },
+      "FastEnum.Core/2.1.0": {
+        "runtime": {
+          "lib/net11.0/FastEnum.Core.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0",
+            "localPath": "FastEnum.Core.dll"
+          }
+        }
+      },
+      "JetBrains.Annotations/2026.2.0": {
+        "runtime": {
+          "lib/netstandard2.0/JetBrains.Annotations.dll": {
+            "assemblyVersion": "4242.42.42.42",
+            "fileVersion": "2026.2.0.0",
+            "localPath": "JetBrains.Annotations.dll"
+          }
+        }
+      },
+      "K4os.Compression.LZ4/1.3.10": {
+        "runtime": {
+          "lib/net11.0/K4os.Compression.LZ4.dll": {
+            "assemblyVersion": "1.3.10.0",
+            "fileVersion": "1.3.10.0",
+            "localPath": "K4os.Compression.LZ4.dll"
+          }
+        }
+      },
+      "Lzma.Net/5.8.5.1": {
+        "runtime": {
+          "lib/net11.0/LzmaNet.dll": {
+            "assemblyVersion": "5.8.5.1",
+            "fileVersion": "5.8.5.1",
+            "localPath": "LzmaNet.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Serilog/4.4.2": {
+        "runtime": {
+          "lib/net10.0/Serilog.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0",
+            "localPath": "Serilog.dll"
+          }
+        }
+      },
+      "Serilog.Extensions.Logging/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Serilog": "4.4.2"
+        },
+        "runtime": {
+          "lib/net11.0/Serilog.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.0",
+            "localPath": "Serilog.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.1.2": {
+        "dependencies": {
+          "Serilog": "4.4.2"
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.Sinks.Console.dll": {
+            "assemblyVersion": "6.1.2.0",
+            "fileVersion": "6.1.2.0",
+            "localPath": "Serilog.Sinks.Console.dll"
+          }
+        }
+      },
+      "System.CommandLine/3.0.0": {
+        "runtime": {
+          "lib/net10.0/System.CommandLine.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.26.53018",
+            "localPath": "System.CommandLine.dll"
+          }
+        }
+      },
+      "TxFileManager/1.5.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/ChinhDo.Transactions.FileManager.dll": {
+            "assemblyVersion": "1.5.0.1",
+            "fileVersion": "1.5.0.1",
+            "localPath": "ChinhDo.Transactions.FileManager.dll"
+          }
+        }
+      },
+      "ZstdSharp.Port/0.9.1": {
+        "runtime": {
+          "lib/net9.0/ZstdSharp.dll": {
+            "assemblyVersion": "0.9.1.0",
+            "fileVersion": "0.9.1.0",
+            "localPath": "ZstdSharp.dll"
+          }
+        }
+      },
+      "KSP1Retooled.Patch/1.0.1": {
+        "dependencies": {
+          "JetBrains.Annotations": "2026.2.0",
+          "K4os.Compression.LZ4": "1.3.10",
+          "Lzma.Net": "5.8.5.1",
+          "TxFileManager": "1.5.0.1",
+          "ZstdSharp.Port": "0.9.1"
+        },
+        "runtime": {
+          "RetooledPatch.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "RetooledLauncher.Common/1.0.1": {
+        "dependencies": {
+          "FastEnum": "2.1.0",
+          "JetBrains.Annotations": "2026.2.0"
+        },
+        "runtime": {
+          "RetooledLauncher.Common.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "RetooledPatch/1.0.1.0": {
+        "runtime": {
+          "RetooledPatch.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "retooled-patch/1.0.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DotMake.CommandLine/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jGxILZ1wLXBfr+/zOToPQgApmdTYKJHSL7slz5LVX7MTcYb8tVQJa36N2JPTi3VthvNH1Kcz4VhkPDVxQYg2Og==",
+      "path": "dotmake.commandline/3.8.0",
+      "hashPath": "dotmake.commandline.3.8.0.nupkg.sha512"
+    },
+    "FastEnum/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fH+61NF5lsIC7rLEy95pMs+9I4WQDeLMbSHkh9tVjlnkw1pdALGrJ6Xxtz6ooxxxKyb/oLg/qsZ0Ve7gUrnYKA==",
+      "path": "fastenum/2.1.0",
+      "hashPath": "fastenum.2.1.0.nupkg.sha512"
+    },
+    "FastEnum.Core/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F0bZDQMnYjRaXCGSB3/mJ4V2C+VJWCGyz/CC2W29Zvv43zciOnySUNtmeWdgZHzgLX7fJnKqSSci6DTOYYDl3A==",
+      "path": "fastenum.core/2.1.0",
+      "hashPath": "fastenum.core.2.1.0.nupkg.sha512"
+    },
+    "JetBrains.Annotations/2026.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-drvAEaI7Xf4wU6dx4UTB9MoZWXZlraaQ0qoeThPQ411FxNhId7QdUTukIC9I8aUHP0ycAaGwZNKqSvfOZQvUlg==",
+      "path": "jetbrains.annotations/2026.2.0",
+      "hashPath": "jetbrains.annotations.2026.2.0.nupkg.sha512"
+    },
+    "K4os.Compression.LZ4/1.3.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l3g0kcCqfBexHwKj376uqYexxXZr/w0RpnhVR/Xu0w/B3tvbFG4hF5vyXJqkd6N8y8S7mrSe+0YOm07GbLlmmg==",
+      "path": "k4os.compression.lz4/1.3.10",
+      "hashPath": "k4os.compression.lz4.1.3.10.nupkg.sha512"
+    },
+    "Lzma.Net/5.8.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7AG/6F4XPwMIu06YqgOl2JBae3X1lWEuAyYTu4pklWQB7kkfHqZpkdbFLwVJx0eDdJrdFGOVts1SdBM8hHQtDA==",
+      "path": "lzma.net/5.8.5.1",
+      "hashPath": "lzma.net.5.8.5.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA==",
+      "path": "microsoft.extensions.logging/11.0.0",
+      "hashPath": "microsoft.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Serilog/4.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EHiwlKBDv4JwehMjA9PAFyWVLAuWaxQIwj22mDsBuNC4CQlSWNld7G4b/zI945Im/sgcW+IcBzljCGg8D9kkng==",
+      "path": "serilog/4.4.2",
+      "hashPath": "serilog.4.4.2.nupkg.sha512"
+    },
+    "Serilog.Extensions.Logging/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yOHX3lLRqGeajJAGxP4/fYXhRAvKt3nLY8L5LX6GXIvTdn0vJExDuK0XKRBI5gvfPUphNLKCCeq7XGYL32f6/Q==",
+      "path": "serilog.extensions.logging/11.0.1",
+      "hashPath": "serilog.extensions.logging.11.0.1.nupkg.sha512"
+    },
+    "Serilog.Sinks.Console/6.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+TfoBGhzjA8nfC2zvhOC44RuHPHjqNzSQcmlamH0G12T5gu0uRjg3xqwbD4BbYwMkXisK89IVowBnj4R++klwQ==",
+      "path": "serilog.sinks.console/6.1.2",
+      "hashPath": "serilog.sinks.console.6.1.2.nupkg.sha512"
+    },
+    "System.CommandLine/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-swNpSTl0iYJeBuvYYfaY+VxzZ5YC8wklwkqDCNOq2aTQqJzjauJfh/O3Zw93nwxspWrxvZTjT45f8VPR0ParEA==",
+      "path": "system.commandline/3.0.0",
+      "hashPath": "system.commandline.3.0.0.nupkg.sha512"
+    },
+    "TxFileManager/1.5.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Oz7OBCl6k+/25A1V31y020vY7pJQjGuriA9HTKfESN4kW5CTos8L1DKlivU7kIs7Ak1gKVK7R3ZU7Q/C8Wgrig==",
+      "path": "txfilemanager/1.5.0.1",
+      "hashPath": "txfilemanager.1.5.0.1.nupkg.sha512"
+    },
+    "ZstdSharp.Port/0.9.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aPp8RlT857yr/2KcUs1VxeSGnsdyJVoUwxcQWl1EWlt540GJ7C8ufR+nRwUX/4M5DQScwL3FkcJxw0cE7UKrAg==",
+      "path": "zstdsharp.port/0.9.1",
+      "hashPath": "zstdsharp.port.0.9.1.nupkg.sha512"
+    },
+    "KSP1Retooled.Patch/1.0.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RetooledLauncher.Common/1.0.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RetooledPatch/1.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

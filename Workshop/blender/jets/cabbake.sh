@@ -1,0 +1,1 @@
+cd /d/KSP_Dev/blender/jets; "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -t 4 --factory-startup --python-exit-code 1 -P cockpit.py -- $1 > ../$1/cabbake.log 2>&1; grep -E "rror|line |KIT " ../$1/cabbake.log | grep -v HIP | cut -c1-200; python cabpaint.py $1

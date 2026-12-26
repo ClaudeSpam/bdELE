@@ -1,0 +1,29 @@
+STATE done after 262s
+[ELETest] flight ready
+[ELETest] crate forklift 5 parts 6.7 t, part height 0.74
+[ELETest] crate ELE Missile Crate: 1 parts, 0.64 t, type Plane, tilt 0.1, moved 0.25
+[ELETest] crate crate 2 of 2 AIM-120 AMRAAM Missile
+[ELETest] crate CHECK crate is one full part: PASS
+[ELETest] crate CHECK mass counts the weapons: PASS
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate pick up: 1.0 s, holding True, ELE Missile Crate, 0.6 t
+[ELETest] crate CHECK picked up: PASS
+[ELETest] crate hangs -0.07, tilt 0.6, truck tilt 0.6
+[ELETest] crate CHECK raised: PASS
+[ELETest] crate raised 2.40
+[ELETest] crate drove 20.7 m in 13 s, most tilt 1.0, still holding True
+[ELETest] crate CHECK drives with it: PASS
+[ELETest] crate crate off its place 0.000 m
+[ELETest] crate Putting it down
+[ELETest] crate put down: 2.1 s, holding False, Ready
+[ELETest] crate CHECK set down level on the ground: PASS
+[ELETest] crate drove -5.7 m in 6 s, most tilt 1.5, still holding False
+[ELETest] crate CHECK refresh fills it: PASS
+[ELETest] crate kinds of weapon: 0, fit here 0
+[ELETest] crate now Empty
+[ELETest] crate drove 5.0 m in 6 s, most tilt 1.8, still holding False
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate again: 1.0 s, holding True, ELE Missile Crate, 0.3 t
+[ELETest] crate CHECK held before saving: PASS
+[ELETest] flight ready
+[ELETest] ALLDONE

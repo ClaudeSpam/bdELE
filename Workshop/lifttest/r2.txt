@@ -1,0 +1,126 @@
+STATE exited -1 after 518s peak 6984 MB
+[LT] flight ready ELE Stratohaul
+[LT] state: parts 28 mass 89.9 CoM y -11.27 speed 0.1 vs 0.0 agl 3.6 pitch 0.1 bank 0.0 hdg 90 gear down 5 aoa 1.7 g 0.99
+[LT] low ELE.LiftGearMain:13 h 0.52 ELE.LiftGearMain:14 h 0.52 ELE.LiftGearMain:16 h 0.53 ELE.LiftGearMain:17 h 0.53 ELE.LiftGearNose:27 h 0.55
+[LT] done state
+[LT] done rt park 34 40 8
+[LT] a parked: parts 28 mass 89.9 CoM y -11.27 speed 0.2 vs 0.0 agl 3.6 pitch 0.1 bank 0.1 hdg 90 gear down 5 aoa 1.0 g 0.99
+[LT] a roll out stick -0.01: parts 28 mass 89.9 CoM y -11.39 speed 6.1 vs 0.0 agl 3.6 pitch 0.1 bank 0.0 hdg 90 gear down 5 aoa 0.2 g 1.05
+[LT] a roll out stick -0.02: parts 28 mass 89.8 CoM y -11.79 speed 26.1 vs 0.0 agl 3.6 pitch 0.2 bank 0.0 hdg 90 gear down 5 aoa 0.3 g 1.16
+[LT] a roll out stick -0.11: parts 28 mass 89.8 CoM y -12.29 speed 51.0 vs -0.1 agl 3.9 pitch 0.8 bank 0.0 hdg 90 gear down 4 aoa 0.9 g 1.18
+[LT] a roll out stick -0.02: parts 28 mass 89.8 CoM y -12.71 speed 71.9 vs 4.0 agl 8.3 pitch 6.1 bank 0.0 hdg 90 gear down 0 aoa 2.9 g 1.36
+[LT] a takeoff OK: 536 m, 75 m/s, 13 s, parts 28 of 28
+[LT] a climb t0 stick -0.10: parts 28 mass 89.8 CoM y -11.27 speed 75.6 vs 7.2 agl 14.4 pitch 7.9 bank 0.0 hdg 90 gear down 0 aoa 2.5 g 1.36
+[LT] a climb t4 stick -0.38: parts 28 mass 89.8 CoM y -12.99 speed 86.1 vs 19.4 agl 72.1 pitch 14.1 bank 0.0 hdg 90 gear down 0 aoa 1.1 g 1.19
+[LT] a climb t8 stick -0.61: parts 28 mass 89.7 CoM y -11.27 speed 94.3 vs 20.5 agl 154.9 pitch 12.5 bank 0.0 hdg 90 gear down 0 aoa 0.0 g 0.95
+[LT] a climb clean t0 stick -0.59: parts 28 mass 89.7 CoM y -11.27 speed 102.2 vs 17.2 agl 229.2 pitch 9.6 bank 0.0 hdg 90 gear down 0 aoa -0.1 g 0.95
+[LT] a climb clean t4 stick -0.04: parts 28 mass 89.7 CoM y -11.27 speed 119.4 vs 6.7 agl 270.6 pitch 5.4 bank 0.0 hdg 90 gear down 0 aoa 2.2 g 1.04
+[LT] a climb clean t8 stick 0.05: parts 28 mass 89.7 CoM y -11.27 speed 131.6 vs 14.5 agl 317.8 pitch 8.8 bank 0.0 hdg 90 gear down 0 aoa 2.5 g 1.29
+[LT] a climb clean t12 stick -0.06: parts 28 mass 89.6 CoM y -11.27 speed 139.2 vs 22.6 agl 425.3 pitch 11.3 bank 0.0 hdg 90 gear down 0 aoa 2.0 g 1.10
+[LT] a level t0 stick -0.11: parts 28 mass 89.6 CoM y -11.27 speed 142.5 vs 23.5 agl 503.3 pitch 11.3 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 1.00
+[LT] a level t4 stick -0.25: parts 28 mass 89.6 CoM y -11.27 speed 146.7 vs 3.0 agl 557.1 pitch 2.1 bank 0.0 hdg 90 gear down 0 aoa 0.9 g 0.49
+[LT] a level t8 stick -0.03: parts 28 mass 89.6 CoM y -11.27 speed 146.7 vs -4.4 agl 546.6 pitch 0.2 bank 0.0 hdg 90 gear down 0 aoa 2.0 g 1.02
+[LT] a level t12 stick 0.01: parts 28 mass 89.6 CoM y -11.27 speed 142.6 vs 0.9 agl 539.1 pitch 2.5 bank 0.0 hdg 90 gear down 0 aoa 2.2 g 1.13
+[LT] a bank right t0 stick -0.03: parts 28 mass 89.6 CoM y -11.27 speed 137.6 vs 3.8 agl 550.4 pitch 3.6 bank 0.0 hdg 90 gear down 0 aoa 2.0 g 1.00
+[LT] a bank right t2 stick -0.02: parts 28 mass 89.6 CoM y -11.27 speed 134.8 vs 3.3 agl 557.7 pitch 3.4 bank 16.7 hdg 91 gear down 0 aoa 2.0 g 0.97
+[LT] a bank right t4 stick 0.00: parts 28 mass 89.6 CoM y -11.27 speed 132.9 vs 2.0 agl 562.9 pitch 2.9 bank 22.9 hdg 94 gear down 0 aoa 2.1 g 0.99
+[LT] a bank left t0 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 131.2 vs 0.9 agl 565.6 pitch 2.5 bank 24.5 hdg 98 gear down 0 aoa 2.3 g 1.03
+[LT] a bank left t2 stick 0.02: parts 28 mass 89.5 CoM y -11.27 speed 127.7 vs 0.9 agl 567.0 pitch 2.7 bank -3.2 hdg 100 gear down 0 aoa 2.3 g 1.02
+[LT] a bank left t4 stick 0.04: parts 28 mass 89.5 CoM y -11.27 speed 126.2 vs 1.1 agl 569.3 pitch 2.8 bank -19.3 hdg 97 gear down 0 aoa 2.4 g 1.03
+[LT] a bank left t6 stick 0.06: parts 28 mass 89.5 CoM y -11.27 speed 125.0 vs 0.9 agl 571.2 pitch 2.7 bank -23.5 hdg 94 gear down 0 aoa 2.5 g 1.05
+[LT] a bank left t8 stick 0.07: parts 28 mass 89.5 CoM y -11.27 speed 123.9 vs 0.6 agl 572.7 pitch 2.7 bank -24.6 hdg 90 gear down 0 aoa 2.5 g 1.07
+[LT] a wings level t0 stick 0.08: parts 28 mass 89.5 CoM y -11.27 speed 123.3 vs 0.6 agl 573.3 pitch 2.7 bank -24.8 hdg 88 gear down 0 aoa 2.6 g 1.08
+[LT] a wings level t3 stick 0.04: parts 28 mass 89.5 CoM y -11.27 speed 121.2 vs 1.5 agl 576.3 pitch 3.2 bank -4.2 hdg 85 gear down 0 aoa 2.5 g 1.03
+[LT] a hands off t0 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.3 vs 2.0 agl 582.0 pitch 3.3 bank -0.6 hdg 84 gear down 0 aoa 2.4 g 0.98
+[LT] a hands off t2 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.0 vs 1.1 agl 585.1 pitch 2.8 bank -0.4 hdg 84 gear down 0 aoa 2.3 g 0.93
+[LT] a hands off t4 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.0 vs 0.0 agl 586.0 pitch 2.3 bank -0.4 hdg 84 gear down 0 aoa 2.3 g 0.93
+[LT] a hands off t6 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.1 vs -1.0 agl 584.9 pitch 1.8 bank -0.3 hdg 84 gear down 0 aoa 2.3 g 0.93
+[LT] a hands off t8 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.4 vs -2.0 agl 581.8 pitch 1.3 bank -0.3 hdg 84 gear down 0 aoa 2.3 g 0.93
+[LT] a SAS only t0 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 120.7 vs -3.0 agl 576.6 pitch 0.8 bank -0.2 hdg 84 gear down 0 aoa 2.3 g 0.94
+[LT] a SAS only t4 stick 0.03: parts 28 mass 89.5 CoM y -11.27 speed 121.4 vs -3.4 agl 563.1 pitch 0.7 bank -0.2 hdg 84 gear down 0 aoa 2.4 g 0.99
+[LT] a flight done: parts 28 of 28, loads 0
+[LT] done fly a
+[LT] a approach stick 0.03: parts 28 mass 89.4 CoM y 14674.83 speed 121.8 vs -3.3 agl 549.5 pitch 4.4 bank 0.0 hdg 90 gear down 0 aoa 8.5 g 0.99
+[LT] a approach stick -0.32: parts 28 mass 89.4 CoM y -11.27 speed 75.5 vs -5.1 agl 170.6 pitch -2.9 bank 0.0 hdg 90 gear down 0 aoa 1.0 g 0.86
+[LT] a approach stick -0.05: parts 28 mass 89.4 CoM y -12.65 speed 69.2 vs -3.9 agl 128.3 pitch -0.7 bank 0.0 hdg 90 gear down 0 aoa 2.5 g 1.08
+[LT] a approach stick -0.21: parts 28 mass 89.4 CoM y -12.66 speed 69.4 vs -3.7 agl 145.6 pitch -1.1 bank 0.0 hdg 90 gear down 0 aoa 1.9 g 0.95
+[LT] a approach stick -0.19: parts 28 mass 89.4 CoM y -11.27 speed 72.7 vs -4.4 agl 186.2 pitch -1.7 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 1.00
+[LT] a approach stick -0.20: parts 28 mass 89.4 CoM y -11.27 speed 72.3 vs -4.3 agl 167.9 pitch -1.6 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.18: parts 28 mass 89.4 CoM y -12.70 speed 71.6 vs -4.2 agl 146.5 pitch -1.5 bank 0.0 hdg 90 gear down 0 aoa 1.9 g 0.99
+[LT] a approach stick -0.20: parts 28 mass 89.4 CoM y -12.71 speed 71.7 vs -4.2 agl 125.6 pitch -1.5 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.20: parts 28 mass 89.4 CoM y -12.71 speed 72.1 vs -4.3 agl 104.4 pitch -1.6 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.20: parts 28 mass 89.3 CoM y -12.71 speed 72.0 vs -4.3 agl 83.1 pitch -1.6 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.20: parts 28 mass 89.3 CoM y -12.71 speed 72.0 vs -4.2 agl 61.9 pitch -1.6 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.20: parts 28 mass 89.3 CoM y -12.71 speed 72.0 vs -4.2 agl 40.6 pitch -1.6 bank 0.0 hdg 90 gear down 0 aoa 1.8 g 0.99
+[LT] a approach stick -0.15: parts 28 mass 89.3 CoM y -12.71 speed 71.9 vs -3.9 agl 15.7 pitch -1.2 bank 0.0 hdg 90 gear down 0 aoa 2.0 g 1.03
+[LT] a touchdown: 68.0 m/s, sink -2.1 m/s, pitch 0.5, 446 m down the runway
+[LT] a rollout stick -0.10: parts 28 mass 89.3 CoM y -12.63 speed 68.0 vs -2.1 agl 3.9 pitch 0.5 bank 0.0 hdg 90 gear down 1 aoa 2.2 g 1.02
+[LT] a rollout stick -0.09: parts 28 mass 89.3 CoM y -12.26 speed 49.6 vs -0.1 agl 3.6 pitch 0.0 bank 0.0 hdg 90 gear down 5 aoa 0.1 g 1.21
+[LT] a rollout stick -0.09: parts 28 mass 89.3 CoM y -11.81 speed 26.8 vs 0.0 agl 3.5 pitch -0.1 bank 0.0 hdg 90 gear down 5 aoa 0.0 g 1.29
+[LT] a rollout stick -0.10: parts 28 mass 89.3 CoM y -11.40 speed 6.4 vs 0.0 agl 3.5 pitch 0.0 bank 0.0 hdg 90 gear down 5 aoa -0.1 g 1.15
+[LT] a stopped: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.0 hdg 90 gear down 5 aoa 96.9 g 0.99
+[LT] a landing OK: sink -2.1, peak g 1.7, parts 28 of 28, loads 0, stop at 790 m
+[LT] done land a
+[LT] state: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.0 hdg 90 gear down 5 aoa 96.9 g 0.99
+[LT] low ELE.LiftGearMain:13 h 0.50 ELE.LiftGearMain:14 h 0.50 ELE.LiftGearMain:16 h 0.51 ELE.LiftGearMain:17 h 0.50 ELE.LiftGearNose:27 h 0.55
+[LT] done state
+[LT] done rt landed 34 220 10
+[LT] load parked: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.0 hdg 90 gear down 5 aoa -91.7 g 0.99
+[LT] ramp want 2: angle 51.5 Down
+[LT] no ELE Warhaul SAM Launcher VesselLostParts
+[LT] no ELE Warhaul Storm Shadow Launcher VesselLostParts
+[LT] all aboard: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.1 hdg 90 gear down 5 aoa -103.7 g 1.00
+[LT] done loadup 2
+[LT] done rt loaded 30 215 12
+[LT] section sees 
+[LT] section sees 
+[LT] section sees 
+[LT] section sees 
+[LT] tied 0: plane parts 28 -> 28, vessels 1
+[LT] tied: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.1 hdg 90 gear down 5 aoa 85.9 g 0.99
+[LT] done tie
+[LT] state: parts 28 mass 89.3 CoM y -11.27 speed 0.0 vs 0.0 agl 3.6 pitch 0.2 bank 0.1 hdg 90 gear down 5 aoa 85.9 g 0.99
+[LT] low ELE.LiftGearMain:13 h 0.50 ELE.LiftGearMain:14 h 0.49 ELE.LiftGearMain:16 h 0.51 ELE.LiftGearMain:17 h 0.50 ELE.LiftGearNose:27 h 0.55
+[LT] done state
+[LT] before save: 
+[LT] saved: parts 28 tied 0
+[LT] done saveload
+[LT] flight ready ELE Stratohaul
+[LT] cargo 
+[LT] done offs
+[LT] state: parts 28 mass 89.3 CoM y -11.27 speed 2.2 vs -1.7 agl 3.6 pitch -3.6 bank 11.6 hdg 39 gear down 1 aoa 84.5 g 0.53
+[LT] low ELE.LiftGearMain:13 h 0.77 ELE.LiftGearMain:14 h 0.83 ELE.LiftGearMain:16 h 2.56 ELE.LiftGearMain:17 h 2.76 ELE.LiftGearNose:27 h 0.51
+[LT] done state
+[LT] b parked: parts 28 mass 89.3 CoM y -11.27 speed 0.4 vs -0.4 agl 3.6 pitch -2.9 bank -10.9 hdg 41 gear down 2 aoa 87.3 g 0.77
+[LT] b roll out stick 0.14: parts 28 mass 89.3 CoM y -11.33 speed 3.0 vs 0.2 agl 3.6 pitch -2.2 bank -5.2 hdg 46 gear down 1 aoa -16.8 g 1.01
+[LT] b roll out stick 0.12: parts 28 mass 89.3 CoM y -11.55 speed 14.6 vs -0.1 agl 3.6 pitch -1.9 bank -3.4 hdg 54 gear down 1 aoa -14.8 g 1.06
+[LT] b roll out stick 0.50: parts 28 mass 89.2 CoM y -11.88 speed 30.7 vs -1.4 agl 3.6 pitch -6.5 bank -3.1 hdg 60 gear down 3 aoa -6.2 g 0.77
+[LT] LOST ELE.LiftTail: CRASH  by Terrain at agl 3.6
+[LT] b roll out stick 0.01: parts 21 mass 78.4 CoM y -10.47 speed 58.4 vs 0.0 agl 3.6 pitch 0.1 bank 0.4 hdg 74 gear down 5 aoa 0.4 g 1.24
+[LT] b roll out stick 1.00: parts 21 mass 78.4 CoM y -11.01 speed 85.3 vs 0.4 agl 3.6 pitch 0.3 bank 1.2 hdg 86 gear down 5 aoa 0.7 g 1.32
+[LT] b roll out stick 1.00: parts 21 mass 78.4 CoM y -11.38 speed 104.2 vs 2.5 agl 8.1 pitch 2.0 bank -1.7 hdg 92 gear down 0 aoa 1.0 g 1.12
+[LT] b takeoff OK: 1125 m, 111 m/s, 22 s, parts 21 of 28
+[LT] b climb t0 stick 1.00: parts 21 mass 78.3 CoM y -9.30 speed 110.8 vs 3.6 agl 14.1 pitch 2.5 bank -2.4 hdg 92 gear down 0 aoa 1.0 g 1.14
+[LT] b climb t4 stick 1.00: parts 21 mass 78.3 CoM y -11.73 speed 121.7 vs 9.9 agl 42.2 pitch 5.2 bank -2.8 hdg 93 gear down 0 aoa 1.9 g 1.20
+[LT] b climb t8 stick 0.74: parts 21 mass 78.3 CoM y -11.81 speed 125.9 vs 18.2 agl 111.6 pitch 9.2 bank -5.1 hdg 96 gear down 0 aoa 4.9 g 1.19
+[LT] b climb clean t0 stick 0.02: parts 21 mass 78.3 CoM y -11.70 speed 123.0 vs 25.7 agl 249.6 pitch 15.4 bank -13.2 hdg 105 gear down 0 aoa 11.9 g 1.22
+[LT] b climb clean t4 stick -0.21: parts 21 mass 78.2 CoM y -11.71 speed 126.8 vs 14.2 agl 331.6 pitch 13.7 bank -19.6 hdg 125 gear down 0 aoa 17.8 g 1.27
+[LT] b climb clean t8 stick 0.05: parts 21 mass 78.2 CoM y -11.81 speed 131.2 vs 2.6 agl 364.6 pitch 8.1 bank -20.2 hdg 143 gear down 0 aoa 17.2 g 1.27
+[LT] b climb clean t12 stick 1.00: parts 21 mass 78.2 CoM y -11.95 speed 138.1 vs -11.5 agl 345.8 pitch 1.7 bank -20.3 hdg 161 gear down 0 aoa 16.5 g 1.29
+[LT] b level t0 stick 1.00: parts 21 mass 78.2 CoM y -9.30 speed 142.2 vs -19.2 agl 313.4 pitch -1.4 bank -20.4 hdg 170 gear down 0 aoa 16.4 g 1.34
+[LT] b level t4 stick 1.00: parts 21 mass 78.2 CoM y -12.07 speed 144.6 vs -35.9 agl 202.4 pitch -8.3 bank -20.5 hdg -170 gear down 0 aoa 16.7 g 1.34
+[LT] b level t8 stick 1.00: parts 21 mass 78.1 CoM y -12.07 speed 144.3 vs -54.2 agl 20.8 pitch -16.4 bank -20.6 hdg -150 gear down 0 aoa 16.4 g 1.33
+InvalidOperationException: Sequence contains no matching element @ System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) (at <351e49e2a5bf4fd6beabb458ce2255f3>:0) | LiftFlight.Nose (Vessel v) (at <0ec1697323b94bb8902d35df8b0bd69d>:0) | LiftFlight.Pitch (Vessel v) (at <0ec1697323b94bb8902d35df8b0bd69d>:0) | LiftFlight.AP (FlightCtrlState s) (at <
+[LT] TEST ERROR in fly b: System.InvalidOperationException: Sequence contains no matching element
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <351e49e2a5bf4fd6beabb458ce2255f3>:0 
+  at LiftFlight.Nose (Vessel v) [0x00000] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+  at LiftFlight.Pitch (Vessel v) [0x00000] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+  at LiftFlight.Engage (Vessel v) [0x00065] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+  at LiftFlight+<Fly1>d__47.MoveNext () [0x0073a] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+  at LiftFlight+<Run>d__75.MoveNext () [0x00608] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+[LT] done fly b
+[LT] TEST ERROR in land b: System.NullReferenceException: Object reference not set to an instance of an object
+  at LiftFlight+<Land>d__50.MoveNext () [0x00044] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+  at LiftFlight+<Run>d__75.MoveNext () [0x00608] in <0ec1697323b94bb8902d35df8b0bd69d>:0 
+[LT] done land b
+NullReferenceException: Object reference not set to an instance of an object @ LiftFlight.Mods (Vessel v, System.String n) (at <0ec1697323b94bb8902d35df8b0bd69d>:0) | LiftFlight+<Ramp>d__59.MoveNext () (at <0ec1697323b94bb8902d35df8b0bd69d>:0) | UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <12e76cd50cc64cf19e759e981cb725af>:0) | UnityEngin

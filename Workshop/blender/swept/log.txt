@@ -1,0 +1,21 @@
+SOLID Skin open edges 0 faces 4920 volume 13
+LOST c INTERSECT 5115 112
+SOLID Flap L open edges 0 faces 112 volume 0
+LOST c INTERSECT 5051 71
+SOLID Aileron L open edges 0 faces 71 volume 0
+LOST c INTERSECT 5009 103
+SOLID Slat L open edges 0 faces 103 volume 0
+LOST c INTERSECT 4946 112
+SOLID Flap R open edges 0 faces 112 volume 0
+LOST c INTERSECT 4882 71
+SOLID Aileron R open edges 0 faces 71 volume 0
+LOST c INTERSECT 4840 103
+SOLID Slat R open edges 0 faces 103 volume 0
+LOST c INTERSECT 4777 63
+SOLID Rudder open edges 0 faces 63 volume 0
+SOLID Skin open edges 0 faces 4685 volume 9
+faces 9170
+Info: Saved as "quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

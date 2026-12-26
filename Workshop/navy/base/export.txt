@@ -1,0 +1,38 @@
+00:02.219  blend            | Read blend: "D:\KSP_Dev\navy\base\base.blend"
+MU Arms 884 triangles 87066 bytes
+MU Ball 1084 triangles 68346 bytes
+MU Barrack 1268 triangles 132003 bytes
+MU Berm 394 triangles 45186 bytes
+MU Box0 44 triangles 5562 bytes
+MU Box1 44 triangles 5562 bytes
+MU Box2 44 triangles 5562 bytes
+MU Box3 44 triangles 5562 bytes
+MU Box4 44 triangles 5562 bytes
+MU Crane 2012 triangles 222621 bytes
+MU Edge 664 triangles 61002 bytes
+MU Fence 160 triangles 16461 bytes
+MU Floor 388 triangles 45405 bytes
+MU Gate 624 triangles 66090 bytes
+MU Guard 300 triangles 35133 bytes
+MU Hall 1828 triangles 207450 bytes
+MU HQ 3076 triangles 349524 bytes
+MU Lamp 308 triangles 35226 bytes
+MU Light 858 triangles 74469 bytes
+MU LightSpin 164 triangles 13929 bytes
+MU Line 12 triangles 1722 bytes
+MU Pad 716 triangles 75687 bytes
+MU Pipes 132 triangles 13533 bytes
+MU RadarSpin 148 triangles 11721 bytes
+MU Rail 24 triangles 3018 bytes
+MU Rope 32 triangles 3882 bytes
+MU Slew 324 triangles 31674 bytes
+MU SlewTop 524 triangles 55683 bytes
+MU Spread 88 triangles 10704 bytes
+MU Store 4772 triangles 547677 bytes
+MU Tank 868 triangles 68874 bytes
+MU Tile 2 triangles 642 bytes
+MU Trolley 224 triangles 23859 bytes
+EXPORT ok 33
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

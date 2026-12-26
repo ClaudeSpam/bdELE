@@ -1,0 +1,13 @@
+00:01.890  blend            | Read blend: "D:\KSP_Dev\blender\warbase\warbase.blend"
+D:\KSP_Dev\blender\loading\site.py:5: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new('T'); m.use_nodes=True; nt=m.node_tree; b=next(n for n in nt.nodes if n.type=='BSDF_PRINCIPLED'); i=nt.nodes.new('ShaderNodeTexImage'); i.image=bpy.data.images.load(name+'.png'); i.image.alpha_mode='CHANNEL_PACKED'; nt.links.new(i.outputs[0],b.inputs['Base Color']); b.inputs['Roughness'].default_value=rough
+D:\KSP_Dev\blender\loading\site.py:22: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm=bpy.data.materials.new('g'); gm.use_nodes=True; nt=gm.node_tree; b=next(q for q in nt.nodes if q.type=='BSDF_PRINCIPLED'); b.inputs['Roughness'].default_value=.95; co=nt.nodes.new('ShaderNodeTexCoord'); no=nt.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value=.09; no.inputs['Detail'].default_value=12; no.inputs['Roughness'].default_value=.68; ra=nt.nodes.new('ShaderNodeValToRGB'); ra.color_ramp.elements[0].position=.36; ra.color_ramp.elements[0].color=(.055,.075,.028,1); ra.color_ramp.elements[1].position=.68; ra.color_ramp.elements[1].color=(.19,.165,.085,1); nt.links.new(co.outputs['Object'],no.inputs['Vector']); nt.links.new(no.outputs[0],ra.inputs[0]); nt.links.new(ra.outputs[0],b.inputs['Base Color']); bu=nt.nodes.new('ShaderNodeBump'); n2=nt.nodes.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value=2.2; n2.inputs['Detail'].default_value=8; nt.links.new(co.outputs['Object'],n2.inputs['Vector']); nt.links.new(n2.outputs[0],bu.inputs['Height']); bu.inputs['Distance'].default_value=.25; nt.links.new(bu.outputs[0],b.inputs['Normal']); me.materials.append(gm)
+D:\KSP_Dev\blender\loading\site.py:32: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('s'); w.use_nodes=True; sc.world=w; nt=w.node_tree; bg=next(q for q in nt.nodes if q.type=='BACKGROUND'); co=nt.nodes.new('ShaderNodeTexCoord'); se=nt.nodes.new('ShaderNodeSeparateXYZ'); nt.links.new(co.outputs['Generated'],se.inputs[0]); ra=nt.nodes.new('ShaderNodeValToRGB'); E=ra.color_ramp; E.elements[0].position=0; E.elements[0].color=(1.0,.36,.10,1); E.elements[1].position=1; E.elements[1].color=(.012,.03,.09,1)
+00:03.875  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:22.093  render           | Saved: 'D:\KSP_Dev\blender\loading\a.png'
+DONE
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

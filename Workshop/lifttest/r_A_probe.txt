@@ -1,0 +1,97 @@
+closing my copy 11876
+other game running: D:\KSP_Dev\KSP_Stock2\KSP_x64.exe
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stiletto Attack Sub
+[LT] done wait 6
+[LT] crew 9 of 9, controllable True, interior ELE_SubAIVA
+[LT] done man
+[LT] screens: inside True ui True map False test mouse  mode IVA count 50 alt -3
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 128.80 s ago, drawn 118.80 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 0.00 s ago, drawn -0.06 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 128.80 s ago, drawn 118.80 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 0.00 s ago, drawn -0.03 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 128.80 s ago, drawn 118.80 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 0.00 s ago, drawn -0.06 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 128.80 s ago, drawn 118.80 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 0.00 s ago, drawn -0.35 s ago, bright 0.00
+[LT] done screens
+[LT] shot slab_far
+[LT] done cam slab_far 60,-60,30 0,0,0 60
+[LT] sun mask 9077271 distance 5000 casters 2509
+[LT]   caster 121 localSpace | Kerbin Zn3010001111 | layer 15 | On | Terrain/PQS/PQS Main Shader size (1294, 1128, 1277) off (-235, -9, 378) inmask True
+[LT]   caster 1 ELE.SubAStern | Stern | layer 0 | On | KSP/Emissive/Bumped Specular size (20, 9, 24) off (0, -30, 0) inmask True
+[LT]   caster 1 ELE.SubASail | Sail | layer 0 | On | KSP/Emissive/Bumped Specular size (10, 3, 12) off (0, 6, -7) inmask True
+[LT]   caster 1 ELE.SubAHull | Hull | layer 0 | On | KSP/Emissive/Bumped Specular size (29, 9, 37) off (0, 0, 0) inmask True
+[LT]   caster 1 ELE.SubABow | Bow | layer 0 | On | KSP/Emissive/Bumped Specular size (16, 9, 17) off (0, 26, 0) inmask True
+[LT] done sun
+[LT] screens: inside False ui True map False test mouse  mode Flight count 50 alt -3
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 131.67 s ago, drawn 121.67 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 2.82 s ago, drawn 2.82 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 131.67 s ago, drawn 121.67 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 2.82 s ago, drawn 2.75 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 131.67 s ago, drawn 121.67 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 2.82 s ago, drawn 2.82 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 131.67 s ago, drawn 121.67 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 2.82 s ago, drawn 2.52 s ago, bright 0.00
+[LT] done screens
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3353 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.1 vs 0.02 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.04 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 673 kN
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3344 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.4 vs 0.02 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.04 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 1333 kN
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3343 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 0.9 vs -0.01 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.04 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 1993 kN
+[LT] done sail 0.7 0 3
+[LT] to 30: parts 18 mass 3494 water 127 leak 0 pushes 3450 depth 3.1 order 30 pitch -0.5 roll 0.0 speed 2.4 vs -0.23 heading 90 noise 0.58 Quiet SPLASHED | hover 0 trim -0.02 pump 51/s planes -0.99 tanks 84 of 2575/22 of 656/22 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3621 water 254 leak 0 pushes 3617 depth 3.6 order 30 pitch -1.0 roll 0.0 speed 3.9 vs -0.15 heading 90 noise 0.64 Quiet SPLASHED | hover 0 trim -0.14 pump 51/s planes -1.00 tanks 168 of 2575/48 of 656/38 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3748 water 381 leak 0 pushes 3703 depth 3.9 order 30 pitch -1.9 roll 0.0 speed 5.2 vs -0.19 heading 90 noise 0.71 Quiet SPLASHED | hover 0 trim -0.29 pump 51/s planes -1.00 tanks 253 of 2575/81 of 656/48 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3846 water 479 leak 0 pushes 3800 depth 4.7 order 30 pitch -3.8 roll 0.0 speed 6.4 vs -0.44 heading 90 noise 0.80 Quiet SPLASHED | hover 0 trim -0.35 pump 18/s planes -0.88 tanks 318 of 2575/106 of 656/55 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3890 water 523 leak 0 pushes 3855 depth 6.1 order 30 pitch -6.7 roll 0.0 speed 7.6 vs -0.68 heading 90 noise 0.89 Audible SPLASHED | hover 1 trim -0.35 pump 18/s planes -0.25 tanks 347 of 2575/116 of 656/60 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3933 water 566 leak 0 pushes 3909 depth 8.2 order 30 pitch -9.6 roll 0.0 speed 8.6 vs -0.99 heading 90 noise 0.74 Audible SPLASHED | hover 7 trim -0.35 pump -3/s planes 0.26 tanks 375 of 2575/125 of 656/65 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3922 water 555 leak 0 pushes 3912 depth 11.1 order 30 pitch -11.0 roll 0.0 speed 9.6 vs -1.33 heading 90 noise 0.90 Audible, cavitating SPLASHED | hover 10 trim -0.31 pump -5/s planes 0.52 tanks 368 of 2575/120 of 656/67 of 681 drive 2100 kN
+[LT] to 30: parts 18 mass 3910 water 543 leak 0 pushes 3912 depth 14.7 order 30 pitch -9.8 roll 0.0 speed 10.4 vs -1.52 heading 90 noise 1.41 Audible, cavitating SPLASHED | hover 8 trim -0.26 pump -5/s planes 0.47 tanks 359 of 2575/113 of 656/70 of 681 drive 2100 kN
+[LT] done order 30 20
+[LT] screens: inside True ui True map False test mouse  mode IVA count 50 alt -19
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 157.69 s ago, drawn 147.69 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 0.00 s ago, drawn -0.07 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 157.69 s ago, drawn 147.69 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 0.00 s ago, drawn -0.07 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 157.69 s ago, drawn 147.69 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 0.00 s ago, drawn -0.07 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 157.69 s ago, drawn 147.69 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 0.00 s ago, drawn -0.35 s ago, bright 0.00
+[LT] done screens
+[LT] moving dive: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.52 rot 0 0] needleDepth[0.65 -16.75 rot 0 145] needleSpeed[0.65 -16.75 rot 0 286] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 181] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2
+[LT] moving dive later: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.52 rot 0 0] needleDepth[0.65 -16.75 rot 0 145] needleSpeed[0.65 -16.75 rot 0 286] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 181] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] b
+[LT] done inside dive
+[LT] sun mask 9077271 distance 5000 casters 2520
+[LT]   caster 121 localSpace | Kerbin Zn3010001111 | layer 15 | On | Terrain/PQS/PQS Main Shader size (1294, 1128, 1277) off (-235, -260, 362) inmask True
+[LT]   caster 1 ELE.SubAStern | Stern | layer 0 | On | KSP/Emissive/Bumped Specular size (20, 9, 24) off (0, -30, 0) inmask True
+[LT]   caster 1 ELE.SubASail | Sail | layer 0 | On | KSP/Emissive/Bumped Specular size (10, 3, 12) off (0, 5, -7) inmask True
+[LT]   caster 1 ELE.SubAHull | Hull | layer 0 | On | KSP/Emissive/Bumped Specular size (29, 9, 37) off (0, 0, 0) inmask True
+[LT]   caster 1 ELE.SubABow | Bow | layer 0 | On | KSP/Emissive/Bumped Specular size (16, 9, 17) off (0, 26, 0) inmask True
+[LT] done sun
+[LT] to 0: parts 18 mass 3717 water 349 leak 0 pushes 3912 depth 26.6 order 0 pitch 7.4 roll 0.0 speed 13.8 vs 1.17 heading 90 noise 4.04 LOUD, cavitating SPLASHED | hover 0 trim -0.03 pump -47/s planes 0.08 tanks 230 of 2575/60 of 656/59 of 681 drive 1793 kN
+[LT] to 0: parts 18 mass 3540 water 172 leak 0 pushes 3912 depth 16.8 order 0 pitch 9.8 roll 0.0 speed 14.7 vs 4.05 heading 90 noise 5.47 LOUD, cavitating SPLASHED | hover 0 trim -0.01 pump -47/s planes 0.04 tanks 113 of 2575/29 of 656/30 of 681 drive 1693 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 2174 depth 0.4 order 0 pitch 2.7 roll 0.0 speed 14.9 vs 1.70 heading 90 noise 7.58 LOUD, cavitating SPLASHED | hover 0 trim -0.06 pump 0/s planes 0.25 tanks 0 of 2575/0 of 656/0 of 681 drive 1659 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 3911 depth 4.9 order 0 pitch -0.1 roll 0.0 speed 14.9 vs 0.46 heading 90 noise 6.63 LOUD, cavitating SPLASHED | hover 0 trim -0.05 pump 0/s planes 0.01 tanks 0 of 2575/0 of 656/0 of 681 drive 1659 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 3042 depth 2.1 order 0 pitch -0.4 roll 0.0 speed 15.3 vs -1.07 heading 90 noise 7.49 LOUD, cavitating SPLASHED | hover 0 trim -0.05 pump 0/s planes 0.04 tanks 0 of 2575/0 of 656/0 of 681 drive 1617 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 3365 depth 2.8 order 0 pitch -0.2 roll 0.0 speed 15.5 vs 0.85 heading 90 noise 7.50 LOUD, cavitating SPLASHED | hover 0 trim -0.05 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1600 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 3519 depth 3.3 order 0 pitch -0.3 roll 0.0 speed 15.7 vs -0.31 heading 90 noise 7.67 LOUD, cavitating SPLASHED | hover 0 trim -0.04 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1575 kN
+[LT] to 0: parts 18 mass 3367 water 0 leak 0 pushes 3187 depth 2.4 order 0 pitch -0.3 roll 0.0 speed 15.8 vs -0.12 heading 90 noise 7.95 LOUD, cavitating SPLASHED | hover 0 trim -0.04 pump 0/s planes 0.03 tanks 0 of 2575/0 of 656/0 of 681 drive 1563 kN
+[LT] done order 0 30
+[LT] shot slab_far2
+[LT] done cam slab_far2 60,-60,30 0,0,0 60
+[LT] sun mask 9077271 distance 5000 casters 2523
+[LT]   caster 1 ELE.SubAStern | Stern | layer 0 | On | KSP/Emissive/Bumped Specular size (20, 9, 24) off (0, -30, 0) inmask True
+[LT]   caster 1 ELE.SubASail | Sail | layer 0 | On | KSP/Emissive/Bumped Specular size (10, 3, 12) off (0, 5, -7) inmask True
+[LT]   caster 1 ELE.SubAHull | Hull | layer 0 | On | KSP/Emissive/Bumped Specular size (29, 9, 37) off (0, 0, 0) inmask True
+[LT]   caster 1 ELE.SubABow | Bow | layer 0 | On | KSP/Emissive/Bumped Specular size (16, 9, 17) off (0, 26, 0) inmask True
+[LT] done sun
+[LT] screens: inside True ui True map False test mouse  mode IVA count 50 alt -3
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 211.00 s ago, drawn 201.00 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 211.00 s ago, drawn 201.00 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 211.00 s ago, drawn 201.00 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 211.00 s ago, drawn 201.00 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 0.00 s ago, drawn -0.17 s ago, bright 0.00
+[LT] done screens
+[LT] done all

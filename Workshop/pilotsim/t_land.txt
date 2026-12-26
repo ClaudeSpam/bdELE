@@ -1,0 +1,92 @@
+== land
+  ok   Kestrel              straight in     down 255 m, side 0.0, sink 2.1, 61 m/s (plan 61), stop 1207 m, side 0.0, 211 s, tail 0, tries 0 9 m/s, cffr
+  ok   Kestrel              from the right  down 255 m, side 0.0, sink 2.1, 61 m/s (plan 61), stop 1208 m, side 0.0, 316 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Kestrel              over the field  down 256 m, side 0.0, sink 2.1, 61 m/s (plan 61), stop 1209 m, side 0.0, 297 s, tail 0, tries 0 9 m/s, cffr
+  ok   Kestrel              far side, high  down 255 m, side 0.0, sink 2.1, 61 m/s (plan 61), stop 1208 m, side 0.0, 358 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Kestrel              going away      down 256 m, side 0.0, sink 2.1, 61 m/s (plan 61), stop 1209 m, side 0.0, 293 s, tail 0, tries 0 9 m/s, cffr
+  ok   Stratohaul           straight in     down 546 m, side 0.0, sink 2.3, 96 m/s (plan 96), stop 2341 m, side 0.0, 161 s, tail 0, tries 0 9 m/s, cffr
+  ok   Stratohaul           from the right  down 545 m, side 0.0, sink 2.3, 96 m/s (plan 96), stop 2341 m, side 0.0, 359 s, tail 0, tries 0 9 m/s, cffr
+  ok   Stratohaul           over the field  down 545 m, side 0.0, sink 2.3, 96 m/s (plan 96), stop 2341 m, side 0.0, 358 s, tail 0, tries 0 9 m/s, cffr
+  ok   Stratohaul           far side, high  down 544 m, side 0.0, sink 2.3, 96 m/s (plan 96), stop 2341 m, side 0.0, 406 s, tail 0, tries 0 9 m/s, cffr
+  ok   Stratohaul           going away      down 544 m, side 0.0, sink 2.3, 96 m/s (plan 96), stop 2341 m, side 0.0, 427 s, tail 0, tries 0 9 m/s, cffr
+  ok   Meridian             straight in     down 558 m, side 0.0, sink 2.9, 100 m/s (plan 100), stop 2349 m, side 0.0, 153 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Meridian             from the right  down 558 m, side 0.0, sink 2.9, 100 m/s (plan 100), stop 2349 m, side 0.0, 359 s, tail 0, tries 0 9 m/s, cffr
+  ok   Meridian             over the field  down 557 m, side 0.0, sink 2.9, 100 m/s (plan 100), stop 2349 m, side 0.0, 363 s, tail 0, tries 0 9 m/s, cffr
+  ok   Meridian             far side, high  down 557 m, side 0.0, sink 2.9, 100 m/s (plan 100), stop 2349 m, side 0.0, 398 s, tail 0, tries 0 9 m/s, cffr
+  ok   Meridian             going away      down 558 m, side 0.0, sink 2.9, 100 m/s (plan 100), stop 2349 m, side 0.0, 437 s, tail 0, tries 0 9 m/s, cffr
+  ok   Prop trainer         straight in     down 258 m, side 0.0, sink 0.9, 35 m/s (plan 36), stop 603 m, side 0.0, 306 s, tail 0, tries 0 9 m/s, cffr
+  ok   Prop trainer         from the right  down 258 m, side 0.0, sink 0.9, 35 m/s (plan 36), stop 603 m, side 0.0, 335 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Prop trainer         over the field  down 258 m, side 0.0, sink 0.9, 35 m/s (plan 36), stop 604 m, side 0.0, 274 s, tail 0, tries 0 9 m/s, cffr
+  ok   Prop trainer         far side, high  down 258 m, side 0.0, sink 0.9, 35 m/s (plan 36), stop 603 m, side 0.0, 517 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Prop trainer         going away      down 257 m, side 0.0, sink 0.9, 35 m/s (plan 36), stop 602 m, side 0.0, 167 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Badly predicted jet  straight in     down 256 m, side 0.0, sink 2.2, 62 m/s (plan 63), stop 1298 m, side 0.0, 211 s, tail 0, tries 0 9 m/s, cffr
+  ok   Badly predicted jet  from the right  down 256 m, side 0.0, sink 2.2, 62 m/s (plan 63), stop 1297 m, side 0.0, 312 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Badly predicted jet  over the field  down 256 m, side 0.0, sink 2.2, 62 m/s (plan 63), stop 1297 m, side 0.0, 247 s, tail 0, tries 0 9 m/s, cffr
+  ok   Badly predicted jet  far side, high  down 257 m, side 0.0, sink 2.2, 62 m/s (plan 63), stop 1299 m, side 0.0, 368 s, tail 0, tries 0 9 m/s, jcffr
+  ok   Badly predicted jet  going away      down 257 m, side 0.0, sink 2.2, 62 m/s (plan 63), stop 1299 m, side 0.0, 412 s, tail 0, tries 1 9 m/s, cfgjcffr
+  ok   Under-predicted jet  straight in     down 276 m, side 0.0, sink 1.3, 56 m/s (plan 57), stop 1163 m, side 0.0, 221 s, tail 0, tries 0 9 m/s, cffr
+  ok   Under-predicted jet  from the right  down 280 m, side 0.0, sink 1.3, 56 m/s (plan 57), stop 1172 m, side 0.0, 283 s, tail 0, tries 0 9 m/s, cffr
+  ok   Under-predicted jet  over the field  down 268 m, side 0.0, sink 1.5, 56 m/s (plan 56), stop 1145 m, side 0.0, 409 s, tail 0, tries 0 9 m/s, cffr
+  ok   Under-predicted jet  far side, high  down 271 m, side 0.0, sink 1.4, 56 m/s (plan 57), stop 1152 m, side 0.0, 474 s, tail 0, tries 0 9 m/s, cffr
+  ok   Under-predicted jet  going away      down 268 m, side 0.0, sink 1.5, 56 m/s (plan 56), stop 1145 m, side 0.0, 442 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x1         straight in     down 286 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1217 m, side 0.0, 215 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x1         from the right  down 287 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1217 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x1         over the field  down 286 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1217 m, side 0.0, 296 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x1         far side, high  down 285 m, side 0.0, sink 1.6, 59 m/s (plan 60), stop 1214 m, side 0.0, 365 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x1         going away      down 286 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1216 m, side 0.0, 288 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Meridian x1        straight in     down 394 m, side 0.0, sink 2.9, 63 m/s (plan 63), stop 1206 m, side 0.0, 203 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Meridian x1        from the right  down 373 m, side 0.0, sink 2.9, 62 m/s (plan 63), stop 1185 m, side 0.0, 314 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Meridian x1        over the field  down 394 m, side 0.0, sink 2.9, 62 m/s (plan 63), stop 1206 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Meridian x1        far side, high  down 386 m, side 0.0, sink 2.9, 63 m/s (plan 63), stop 1198 m, side 0.0, 346 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Meridian x1        going away      down 394 m, side 0.0, sink 2.9, 62 m/s (plan 63), stop 1206 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x1      straight in     down 310 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 785 m, side 0.0, 239 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x1      from the right  down 314 m, side 0.0, sink 3.1, 48 m/s (plan 49), stop 789 m, side 0.0, 261 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x1      over the field  down 309 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 785 m, side 0.0, 276 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x1      far side, high  down 315 m, side 0.0, sink 3.1, 48 m/s (plan 49), stop 790 m, side 0.0, 426 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x1      going away      down 311 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 786 m, side 0.0, 390 s, tail 0, tries 1 9 m/s, cfgjcffr
+  ok   g.Kestrel x0.4       straight in     down 289 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1212 m, side 0.0, 215 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.4       from the right  down 291 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1216 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.4       over the field  down 287 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1211 m, side 0.0, 296 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.4       far side, high  down 289 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1212 m, side 0.0, 365 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.4       going away      down 287 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1212 m, side 0.0, 288 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.4      straight in     down 387 m, side 0.0, sink 3.1, 63 m/s (plan 63), stop 1200 m, side 0.0, 203 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.4      from the right  down 387 m, side 0.0, sink 3.1, 62 m/s (plan 63), stop 1199 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.4      over the field  down 387 m, side 0.0, sink 3.1, 62 m/s (plan 63), stop 1198 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.4      far side, high  down 391 m, side 0.0, sink 3.1, 63 m/s (plan 63), stop 1203 m, side 0.0, 346 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.4      going away      down 386 m, side 0.0, sink 3.1, 62 m/s (plan 63), stop 1198 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.4    straight in     down 312 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 786 m, side 0.0, 239 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.4    from the right  down 316 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 261 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.4    over the field  down 311 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 786 m, side 0.0, 277 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.4    far side, high  down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 427 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.4    going away      down 314 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 788 m, side 0.0, 390 s, tail 0, tries 1 9 m/s, cfgjcffr
+  ok   g.Kestrel x0.2       straight in     down 290 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1210 m, side 0.0, 215 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.2       from the right  down 294 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1216 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.2       over the field  down 290 m, side 0.0, sink 1.5, 59 m/s (plan 60), stop 1210 m, side 0.0, 296 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.2       far side, high  down 295 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1219 m, side 0.0, 365 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.2       going away      down 290 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1212 m, side 0.0, 288 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.2      straight in     down 384 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1195 m, side 0.0, 203 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.2      from the right  down 389 m, side 0.0, sink 3.0, 62 m/s (plan 63), stop 1200 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.2      over the field  down 383 m, side 0.0, sink 3.1, 62 m/s (plan 63), stop 1194 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.2      far side, high  down 390 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1201 m, side 0.0, 346 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.2      going away      down 382 m, side 0.0, sink 3.1, 62 m/s (plan 63), stop 1193 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.2    straight in     down 313 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 788 m, side 0.0, 239 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.2    from the right  down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 789 m, side 0.0, 261 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.2    over the field  down 314 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 788 m, side 0.0, 277 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.2    far side, high  down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 427 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.2    going away      down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 390 s, tail 0, tries 1 9 m/s, cfgjcffr
+  ok   g.Kestrel x0.1       straight in     down 294 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1214 m, side 0.0, 215 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.1       from the right  down 294 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1214 m, side 0.0, 315 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.1       over the field  down 292 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1212 m, side 0.0, 296 s, tail 0, tries 0 9 m/s, cffr
+  ok   g.Kestrel x0.1       far side, high  down 296 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1218 m, side 0.0, 365 s, tail 0, tries 0 9 m/s, jcffr
+  ok   g.Kestrel x0.1       going away      down 293 m, side 0.0, sink 1.4, 59 m/s (plan 60), stop 1212 m, side 0.0, 288 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.1      straight in     down 385 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1196 m, side 0.0, 203 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.1      from the right  down 387 m, side 0.0, sink 3.0, 62 m/s (plan 63), stop 1197 m, side 0.0, 314 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.1      over the field  down 386 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1196 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Meridian x0.1      far side, high  down 386 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1197 m, side 0.0, 346 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Meridian x0.1      going away      down 385 m, side 0.0, sink 3.0, 63 m/s (plan 63), stop 1195 m, side 0.0, 299 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.1    straight in     down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 239 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.1    from the right  down 315 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 790 m, side 0.0, 262 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.1    over the field  down 316 m, side 0.0, sink 3.1, 48 m/s (plan 49), stop 791 m, side 0.0, 277 s, tail 0, tries 0 9 m/s, cffr
+  FAIL g.Stratohaul x0.1    far side, high  down 316 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 791 m, side 0.0, 428 s, tail 0, tries 0 9 m/s, jcffr
+  FAIL g.Stratohaul x0.1    going away      down 316 m, side 0.0, sink 3.2, 48 m/s (plan 49), stop 791 m, side 0.0, 390 s, tail 0, tries 1 9 m/s, cfgjcffr
+35 failed, 7332 ms

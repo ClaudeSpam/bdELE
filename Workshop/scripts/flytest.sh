@@ -1,0 +1,4 @@
+# flytest.sh <craft> <secs> <fly args> : builds nothing, flies once in KSP_Retooled2 and prints the results
+cd /d/KSP_Dev; powershell -NoProfile -Command "Get-Process KSP_x64 -EA SilentlyContinue | select Path" | grep Retooled2 && exit 1
+S=bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics; T=KSP_Retooled2/GameData/BDArmoryAvionics; cp $S/Parts/Fighter/* $T/Parts/Fighter/; cp $S/Spaces/Fighter/* $T/Spaces/Fighter/; cp $S/Patches/ELE_Fighter.cfg $T/Patches/; bash inst_to.sh KSP_Retooled2 >/dev/null; cp eletest/out/ELETest.dll KSP_Retooled2/GameData/ELETest/; python blender/fighter/craft.py KSP_Retooled2/Ships/SPH >/dev/null
+printf "wait 4\nclear\nfly $3\n${4:+launch $4\nwait 4\nclear\nfly $5\n}quit\n" | G=KSP_Retooled2 CRAFT="$1" bash ele/run_ui_any.sh kestrel $2 > fly_out.txt 2>&1; grep -E "fly |xception" fly_out.txt | grep -vE "fly (part|surface)" | cut -c1-500 | awk '/trace/{if(n++%5)next}1' | head -120

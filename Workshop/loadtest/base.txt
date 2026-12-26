@@ -1,0 +1,24 @@
+[ELETest] flight ready
+[ELETest] load report KSC: 19 buildings, ground 1.4 m uneven
+[ELETest] load   ELE Wall 930 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Wall 1029 m away, floor 0.2 m over the ground, leaning 0.0
+[ELETest] load   ELE Wall 979 m away, floor 0.2 m over the ground, leaning 0.0
+[ELETest] load   ELE Wall 1177 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Wall 1116 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Radar 855 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Tower 1120 m away, floor 0.0 m over the ground, leaning 0.0
+[ELETest] load   ELE Tower 1269 m away, floor 0.7 m over the ground, leaning 0.0
+[ELETest] load   ELE Tower 863 m away, floor 0.0 m over the ground, leaning 0.0
+[ELETest] load   ELE Ammo 1053 m away, floor 0.2 m over the ground, leaning 0.0
+[ELETest] load   ELE Ammo 1015 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Ammo 978 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Fuel 1235 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Radar 1210 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Command 1151 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Shelter 1055 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Shelter 1006 m away, floor 0.1 m over the ground, leaning 0.0
+[ELETest] load   ELE Shelter 956 m away, floor 0.0 m over the ground, leaning 0.0
+[ELETest] load   ELE Shelter 907 m away, floor 0.2 m over the ground, leaning 0.0
+[ELETest] load CHECK buildings stand: PASS
+[ELETest] load CHECK radar turns: PASS
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9

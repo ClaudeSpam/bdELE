@@ -1,0 +1,2 @@
+cut: KSP_CarrierStock/eletest_out.txt: No such file or directory
+STATE exited after 317s

@@ -1,0 +1,32 @@
+SOLID Skin open edges 0 faces 4920 volume 13
+LOST c INTERSECT 5115 112
+SOLID Flap L open edges 0 faces 112 volume 0
+LOST c INTERSECT 5051 71
+SOLID Aileron L open edges 0 faces 71 volume 0
+LOST c INTERSECT 5009 103
+SOLID Slat L open edges 0 faces 103 volume 0
+LOST c INTERSECT 4946 112
+SOLID Flap R open edges 0 faces 112 volume 0
+LOST c INTERSECT 4882 71
+SOLID Aileron R open edges 0 faces 71 volume 0
+LOST c INTERSECT 4840 103
+SOLID Slat R open edges 0 faces 103 volume 0
+LOST c INTERSECT 4777 63
+SOLID Rudder open edges 0 faces 63 volume 0
+SOLID Skin open edges 0 faces 4754 volume 10
+FOLD roll 261 turn 91 over the well by 0.011 least depth 0.035
+SOLID MRDoorA open edges 0 faces 140 volume 0.014
+SOLID MRDoorB open edges 0 faces 150 volume 0.012
+SOLID MLDoorA open edges 0 faces 140 volume 0.014
+SOLID MLDoorB open edges 0 faces 150 volume 0.012
+SOLID NDoorR open edges 0 faces 52 volume 0.005
+SOLID NDoorL open edges 0 faces 52 volume 0.005
+nose folds to <Vector (0.0000, 5.0984, -0.1686)>
+SOLID PortLeafR open edges 0 faces 16 volume 0.001
+SOLID PortLeafL open edges 0 faces 16 volume 0.001
+SOLID Skin finished open edges 0 faces 4797 volume 7.828
+KITQ {'AileronL': 176, 'AileronR': 176, 'Body': 16924, 'FlapL': 264, 'FlapR': 264, 'Noz': 788, 'Rudder': 156, 'SlatL': 244, 'SlatR': 244, 'StabL': 300, 'StabR': 300, 'Windscreen': 1244, 'Canopy': 3242, 'MRDoorA': 352, 'MRDoorB': 400, 'MLDoorA': 352, 'MLDoorB': 398, 'MRLeg': 628, 'MRAxle': 408, 'MRTyre': 2072, 'MLLeg': 628, 'MLAxle': 408, 'MLTyre': 2072, 'NDoorR': 136, 'NDoorL': 136, 'NLeg': 604, 'LampF': 120, 'NAxle': 276, 'NTyre': 2072, 'EjSeat': 1132, 'PortLeafR': 44, 'PortLeafL': 44}
+Info: Saved as "final_quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

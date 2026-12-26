@@ -1,0 +1,129 @@
+STATE exited after 673s
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] carrier mass 15.70275 piece check True
+[ELETest] carrier CHECK four axles to begin with: PASS
+[ELETest] carrier CHECK attach points work at the start: PASS
+[ELETest] carrier scud: 1.10x10.50 x1 hatch: 14.1 m, 4 axles, 15.5 t, box (2.5, 14.3, 3.6), wheels 8, parts 10, part mass 15.70 with module 15.51, cost 34128, tris 25764, renderers 10, com (0.0, -3.4, 0.4)
+[ELETest] carrier CHECK scud wheels follow: PASS
+[ELETest] carrier CHECK scud outline follows: PASS
+[ELETest] carrier smallest: 0.60x3.00 x1 hatch: 6.6 m, 4 axles, 9.9 t, box (2.5, 6.8, 3.6), wheels 8, parts 10, part mass 10.08 with module 9.89, cost 22436, tris 16948, renderers 10, com (0.0, -0.3, 0.5)
+[ELETest] carrier CHECK smallest wheels follow: PASS
+[ELETest] carrier CHECK smallest outline follows: PASS
+[ELETest] carrier largest: 3.60x18.00 x1 blast: 21.6 m, 9 axles, 39.5 t, box (3.9, 21.8, 5.2), wheels 18, parts 20, part mass 39.68 with module 39.50, cost 90486, tris 36352, renderers 10, com (0.0, -8.6, 0.4)
+[ELETest] carrier CHECK largest wheels follow: PASS
+[ELETest] carrier CHECK largest outline follows: PASS
+[ELETest] carrier twin_long: 1.50x18.00 x2 blast: 21.6 m, 8 axles, 32.3 t, box (3.5, 21.8, 3.6), wheels 16, parts 18, part mass 32.48 with module 32.29, cost 72626, tris 47300, renderers 11, com (0.0, -8.2, 0.4)
+[ELETest] carrier CHECK twin_long wheels follow: PASS
+[ELETest] carrier CHECK twin_long outline follows: PASS
+[ELETest] carrier twin_short: 0.90x6.50 x2 hatch: 10.1 m, 4 axles, 13.8 t, box (2.5, 10.3, 3.6), wheels 8, parts 10, part mass 13.95 with module 13.77, cost 31148, tris 26428, renderers 11, com (0.0, -2.0, 0.4)
+[ELETest] carrier CHECK twin_short wheels follow: PASS
+[ELETest] carrier CHECK twin_short outline follows: PASS
+[ELETest] carrier twin_clamped: 1.50x8.00 x2 hatch: 11.6 m, 4 axles, 19.4 t, box (3.5, 11.8, 3.6), wheels 8, parts 10, part mass 19.62 with module 19.44, cost 43705, tris 27412, renderers 11, com (0.0, -3.3, 0.4)
+[ELETest] carrier CHECK twin_clamped wheels follow: PASS
+[ELETest] carrier CHECK twin_clamped outline follows: PASS
+[ELETest] carrier CHECK two tubes stop at 1.5 m: PASS
+[ELETest] carrier single_blast: 0.90x6.50 x1 blast: 10.1 m, 4 axles, 12.5 t, box (2.5, 10.3, 3.6), wheels 8, parts 10, part mass 12.66 with module 12.47, cost 27778, tris 21292, renderers 10, com (0.0, -1.7, 0.4)
+[ELETest] carrier CHECK single_blast wheels follow: PASS
+[ELETest] carrier CHECK single_blast outline follows: PASS
+[ELETest] carrier CHECK attach points work after resizing: PASS
+[ELETest] carrier for_list: 1.10x10.50 x1 hatch: 14.1 m, 4 axles, 15.5 t, box (2.5, 14.3, 3.6), wheels 8, parts 10, part mass 15.70 with module 15.51, cost 34128, tris 25764, renderers 10, com (0.0, -3.4, 0.4)
+[ELETest] carrier CHECK for_list wheels follow: PASS
+[ELETest] carrier CHECK for_list outline follows: PASS
+[ELETest] carrier 20 missiles
+[ELETest] carrier MISSILE bahaAgm86B | AGM-86C Cruise Missile | cruise 1.2 t | long 5.03 | tube 0.80x5.50 | node base | in 1.10x10.50: AGM-86C Cruise Missile: fits | fitted: AGM-86C Cruise Missile: fits
+[ELETest] carrier MISSILE ELE.StormShadow | Storm Shadow Cruise Missile | cruise 1.2 t | long 5.10 | tube 1.45x5.50 | node base | in 1.10x10.50: <color=#ff7a50>Storm Shadow Cruise Missi…: too wide, needs 1.40 m</color> | fitted: Storm Shadow Cruise Missi…: fits
+[ELETest] carrier MISSILE ELE.LRSam | LR-240 Long-Range SAM | kappa 1.1 t | long 5.81 | tube 0.70x6.25 | node bottom | in 1.10x10.50: LR-240 Long-Range SAM: fits | fitted: LR-240 Long-Range SAM: fits
+[ELETest] carrier MISSILE bahaRBS-15Cruise | RBS-15 Cruise Missile | cruise 1.2 t | long 4.33 | tube 1.15x4.75 | node base | in 1.10x10.50: RBS-15 Cruise Missile: fits | fitted: RBS-15 Cruise Missile: fits
+[ELETest] carrier MISSILE bahaRBS-15ALCruise | RBS-15 Air launched Cruise Missile | cruise 1.2 t | long 4.33 | tube 1.15x4.75 | node base | in 1.10x10.50: RBS-15 Air launched Cruis…: fits | fitted: RBS-15 Air launched Cruis…: fits
+[ELETest] carrier MISSILE ELE.ShipSAM | Kestrel Ship-to-Air Missile | aam 0.7 t | long 4.11 | tube 0.65x4.50 | node bottom | in 1.10x10.50: Kestrel Ship-to-Air Missi…: fits | fitted: Kestrel Ship-to-Air Missi…: fits
+[ELETest] carrier MISSILE ELE.ShipCruise | Longbow Ship Cruise Missile | cruise 1.4 t | long 4.97 | tube 2.75x5.25 | node bottom | in 1.10x10.50: <color=#ff7a50>Longbow Ship Cruise Missi…: too wide, needs 2.70 m</color> | fitted: Longbow Ship Cruise Missi…: fits
+[ELETest] carrier MISSILE ELE.Reckoning | Reckoning ICBM | agmballistic 34.0 t | long 16.44 | tube 3.60x16.75 | node bottom | in 1.10x10.50: <color=#ff7a50>Reckoning ICBM: too wide, needs 3.55 m; too long, needs 16.75 m</color> | fitted: Reckoning ICBM: fits
+[ELETest] carrier MISSILE ELE.Nightfall | Nightfall Nuclear Cruise Missile | cruise 1.5 t | long 5.70 | tube 1.40x6.00 | node bottom | in 1.10x10.50: <color=#ff7a50>Nightfall Nuclear Cruise …: too wide, needs 1.35 m</color> | fitted: Nightfall Nuclear Cruise …: fits
+[ELETest] carrier MISSILE ELE.Firebrand | Firebrand Ramjet Nuclear Missile | cruise 2.6 t | long 6.72 | tube 1.35x7.00 | node bottom | in 1.10x10.50: <color=#ff7a50>Firebrand Ramjet Nuclear …: too wide, needs 1.25 m</color> | fitted: Firebrand Ramjet Nuclear …: fits
+[ELETest] carrier MISSILE ELE.SubSLBM | Judgement Ballistic Missile | agmballistic 19.0 t | long 9.62 | tube 1.65x10.00 | node bottom | in 1.10x10.50: <color=#ff7a50>Judgement Ballistic Missi…: too wide, needs 1.60 m</color> | fitted: Judgement Ballistic Missi…: fits
+[ELETest] carrier MISSILE harpAAD | AAD Anti Ballistic Missile | kappa 1.2 t | long 7.04 | tube 0.90x7.50 | node bottom | in 1.10x10.50: AAD Anti Ballistic Missile: fits | fitted: AAD Anti Ballistic Missile: fits
+[ELETest] carrier MISSILE agm158 | AGM-158B Cruise missile | cruise 1.1 t | long 3.39 | tube 3.15x3.75 | node top | in 1.10x10.50: <color=#ff7a50>AGM-158B Cruise missile: too wide, needs 3.10 m</color> | fitted: AGM-158B Cruise missile: fits
+[ELETest] carrier MISSILE harpExocet | MM-40 Exocet Anti-Ship Missile | cruise 0.7 t | long 4.70 | tube 1.15x5.00 | node top | in 1.10x10.50: MM-40 Exocet Anti-Ship Mi…: fits | fitted: MM-40 Exocet Anti-Ship Mi…: fits
+[ELETest] carrier MISSILE harpMGM | MGM-140 ATACMS | agmballistic 1.7 t | long 2.73 | tube 0.75x3.00 | node bottom | in 1.10x10.50: MGM-140 ATACMS: fits | fitted: MGM-140 ATACMS: fits
+[ELETest] carrier MISSILE harpOhka | Yokosuka MXY7 Ohka | cruise 2.1 t | long 4.98 | tube 3.60x5.25 | node top | in 1.10x10.50: <color=#ff7a50>Yokosuka MXY7 Ohka: too wide, needs 4.55 m</color> | fitted: <color=#ff7a50>Yokosuka MXY7 Ohka: too wide, needs 4.55 m</color>
+[ELETest] carrier MISSILE harpScud | Scud Missile (Conventional) | agmballistic 6.5 t | long 9.54 | tube 1.45x10.00 | node bottom | in 1.10x10.50: <color=#ff7a50>Scud Missile (Conventiona…: too wide, needs 1.35 m</color> | fitted: Scud Missile (Conventiona…: fits
+[ELETest] carrier MISSILE harpScudNuclear | Scud Missile (Nuclear) | agmballistic 6.5 t | long 9.54 | tube 1.45x10.00 | node bottom | in 1.10x10.50: <color=#ff7a50>Scud Missile (Nuclear): too wide, needs 1.35 m</color> | fitted: Scud Missile (Nuclear): fits
+[ELETest] carrier MISSILE harpTomahawkConv | Tomahawk Cruise Missile (Conventional) | cruise 1.3 t | long 3.92 | tube 1.85x4.25 | node top | in 1.10x10.50: <color=#ff7a50>Tomahawk Cruise Missile (…: too wide, needs 1.80 m</color> | fitted: Tomahawk Cruise Missile (…: fits
+[ELETest] carrier MISSILE harpV1 | V-1 Flying Bomb | cruise 2.1 t | long 5.58 | tube 3.35x6.00 | node top | in 1.10x10.50: <color=#ff7a50>V-1 Flying Bomb: too wide, needs 3.30 m</color> | fitted: V-1 Flying Bomb: fits
+[ELETest] carrier scud is harpScud
+[ELETest] carrier too_small: 0.70x5.00 x2 blast: 8.5 m, 4 axles, 12.0 t, box (2.5, 8.8, 3.6), wheels 8, parts 10, part mass 12.19 with module 12.00, cost 27149, tris 23088, renderers 11, com (0.0, -1.3, 0.4)
+[ELETest] carrier CHECK too_small wheels follow: PASS
+[ELETest] carrier CHECK too_small outline follows: PASS
+[ELETest] carrier ICBM in a small tube: <color=#ff7a50>Reckoning ICBM: too wide, needs 3.55 m; too long, needs 16.75 m</color>
+[ELETest] carrier CHECK too big is told: PASS
+[ELETest] carrier fitted 20.3 m, 9 axles, 37.9 t Reckoning ICBM: fits
+[ELETest] carrier CHECK fit button: PASS
+[ELETest] carrier between: 0.60x3.00 x1 hatch: 6.6 m, 4 axles, 9.9 t, box (2.5, 6.8, 3.6), wheels 8, parts 11, part mass 10.08 with module 9.89, cost 22436, tris 16948, renderers 10, com (0.0, -0.3, 0.5)
+[ELETest] carrier CHECK between wheels follow: PASS
+[ELETest] carrier CHECK between outline follows: PASS
+[ELETest] carrier CHECK craft file keeps the setting: PASS
+[ELETest] carrier loaded 20.3 m, 9 axles, 37.9 t Reckoning ICBM: fits wheel off 0.000 missile off (0.000, -9.790, -2.410)
+[ELETest] carrier CHECK tube 2 with a missile stays: PASS
+[ELETest] carrier ==== ELE Missile Carrier Scud: 1.45x10.00x1 hatch, 13.6 m, 4 axles, 16.1 t, 11 parts 25.8 t, lean 0.1, wheels down 8, height 1.03, Scud Missile (Conventiona…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Scud stands: PASS
+[ELETest] carrier drove 121 m, top 9.4 m/s, turned -11, worst lean 5.1, stopped in 1.2 s, missile moved in its tube 0.011 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Scud drives, turns and stops: FAIL
+[ELETest] carrier CHECK ELE Missile Carrier Scud whole after driving: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] carrier after reload: 1.45x10.00x1 hatch, 13.6 m, 4 axles, 16.1 t, 11 parts, lean 0.1, Scud Missile (Conventiona…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Scud save keeps the setting: PASS
+[ELETest] carrier -- fire harpScud from tube 1, node tube1, agmballistic, drop 0 eject 0 thrust 215 mass 6.5
+[ELETest] carrier left after 12.9 s at 90 degrees, hatch 108/0, lean 0.2
+[ELETest] carrier CHECK harpScud waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 4 m, 12 m/s, Boost
+[ELETest] carrier tail out after 0.58 s at 25 m/s, 0.3 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 73 m, 57 m/s, Boost
+[ELETest] carrier   t4.0 up 231 m, 100 m/s, Boost
+[ELETest] carrier   t6.0 up 470 m, 140 m/s, Boost
+[ELETest] carrier   t8.0 up 763 m, 176 m/s, Boost
+[ELETest] carrier   t10.0 up 1103 m, 206 m/s, Boost
+[ELETest] carrier   t12.0 up 1433 m, 204 m/s, Cruise
+[ELETest] carrier missile flying, 206 m/s, 1934 m away, truck lean most 0.3, parts 10 of 10
+[ELETest] carrier CHECK harpScud leaves cleanly: PASS
+[ELETest] carrier CHECK harpScud truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.4, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Scud lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier Nightfall: 1.40x6.00x2 blast, 9.5 m, 4 axles, 16.4 t, 12 parts 22.4 t, lean 0.1, wheels down 8, height 1.04, Nightfall Nuclear Cruise …: fits / Nightfall Nuclear Cruise …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall stands: PASS
+[ELETest] carrier drove 126 m, top 9.6 m/s, turned 163, worst lean 2.2, stopped in 1.1 s, missile moved in its tube 0.002 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall whole after driving: PASS
+[ELETest] carrier after reload: 1.40x6.00x2 blast, 9.5 m, 4 axles, 16.4 t, 12 parts, lean 0.3, Nightfall Nuclear Cruise …: fits / Nightfall Nuclear Cruise …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall save keeps the setting: PASS
+[ELETest] carrier -- fire ELE.Nightfall from tube 1, node tube1, cruise, drop 0.3 eject 7 thrust 60 mass 1.5
+[ELETest] carrier left after 11.1 s at 89 degrees, hatch 0/0, lean 2.2
+[ELETest] carrier CHECK ELE.Nightfall waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 6 m, 84 m/s, Drop
+[ELETest] carrier tail out after 0.14 s at 85 m/s, 329.8 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 205 m, 124 m/s, Boost
+[ELETest] carrier   t4.0 up 455 m, 134 m/s, Boost
+[ELETest] carrier   t6.0 up 633 m, 128 m/s, Cruise
+[ELETest] carrier   t8.0 up 704 m, 131 m/s, Cruise
+[ELETest] carrier   t10.0 up 726 m, 147 m/s, Cruise
+[ELETest] carrier   t12.0 up 723 m, 162 m/s, Cruise
+[ELETest] carrier missile flying, 175 m/s, 1544 m away, truck lean most 36.8, parts 11 of 11
+[ELETest] carrier CHECK ELE.Nightfall leaves cleanly: FAIL
+[ELETest] carrier CHECK ELE.Nightfall truck unharmed: FAIL
+[ELETest] carrier -- fire ELE.Nightfall from tube 2, node tube2, cruise, drop 0.3 eject 7 thrust 60 mass 1.5
+[ELETest] carrier left after 11.0 s at 89 degrees, hatch 0/0, lean 0.7
+[ELETest] carrier CHECK ELE.Nightfall waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 3 m, 12 m/s, Drop
+[ELETest] carrier tail out after 0.53 s at 16 m/s, 0.4 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 64 m, 57 m/s, Boost
+[ELETest] carrier   t4.0 up 167 m, 98 m/s, Boost
+[ELETest] carrier   t6.0 up 219 m, 138 m/s, Cruise
+[ELETest] carrier   t8.0 up 237 m, 151 m/s, Cruise
+[ELETest] carrier   t10.0 up 241 m, 164 m/s, Cruise
+[ELETest] carrier   t12.0 up 240 m, 176 m/s, Cruise
+[ELETest] carrier missile flying, 187 m/s, 1677 m away, truck lean most 0.7, parts 10 of 10
+[ELETest] carrier CHECK ELE.Nightfall leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Nightfall truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.1, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall lowers after the shot: PASS

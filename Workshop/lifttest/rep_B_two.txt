@@ -1,0 +1,161 @@
+Wed Dec 23 18:21:53 EST 2026
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Leviathan Missile Sub
+[LT] done wait 4
+[LT] crew 9 of 9, controllable True, interior ELE_SubBIVA
+[LT] done man
+[LT] walk start (-0.95, 35.31, -0.27)
+[LT] walk 0 to (-2.0,35.3) deck -0.9: OK at (-1.85, 35.30, -0.50) in 1.3 s
+[LT] walk 1 to (-2.0,30.7) deck -0.9: OK at (-1.95, 30.79, -0.50) in 3.2 s
+[LT] walk done: 2 of 2
+[LT] hatches (-0.62, 4.48, -17.02) exit airlockBridge; (0.62, 4.48, -17.02) exit airlockDeck
+[LT] done walk Bseat -1.95,35.30,-0.90 -1.95,30.70,-0.90
+[LT] battle stations True: 9 aboard: helm 2, sonar 2, weapons 2, engines 2, loading speed 2
+[LT] done alert 1
+[LT] moving alert: wdoor0[-0.90 -23.33 rot 0 0] scope1[-1.42 -25.90 rot 0 0] yokeHelm[-0.10 -30.55 rot 0 0] yokeDive[-0.10 -30.55 rot 0 0] needleDepth[0.10 -30.75 rot 0 135] needleSpeed[0.10 -30.75 rot 0 135]  rotor1[-1.97 26.68 rot 0 114] beacon0[1.65 -28.05 rot 37 0] breech1[-1.82 -31.97 rot 0 0] breech2[-1.82 -31.97 rot 0 0] stowed 8
+[LT] moving alert later: wdoor0[-0.90 -23.33 rot 0 0] scope1[-1.42 -25.90 rot 0 0] yokeHelm[-0.10 -30.55 rot 0 0] yokeDive[-0.10 -30.55 rot 0 0] needleDepth[0.10 -30.75 rot 0 135] needleSpeed[0.10 -30.75 rot 0 135]  rotor1[-1.97 26.68 rot 0 201] beacon0[1.65 -28.05 rot 286 0] breech1[-1.82 -31.97 rot 0 0] breech2[-1.82 -31.97 rot 0 0] stowed 8
+[LT] done inside alert
+[LT] battle stations False: 9 aboard: helm 2, sonar 2, weapons 2, engines 2, loading speed 1.5
+[LT] done alert 0
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9958 depth 4.2 order 0 pitch -0.2 roll 0.0 speed 0.2 vs 0.00 heading 90 noise 0.24 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9945 depth 4.1 order 0 pitch -0.2 roll 0.0 speed 0.7 vs 0.02 heading 90 noise 0.24 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9925 depth 4.1 order 0 pitch -0.3 roll 0.0 speed 1.2 vs 0.00 heading 90 noise 0.25 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9937 depth 4.1 order 0 pitch -0.2 roll 0.0 speed 1.8 vs -0.02 heading 90 noise 0.25 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9953 depth 4.2 order 0 pitch -0.2 roll 0.0 speed 2.3 vs 0.00 heading 90 noise 0.26 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9942 depth 4.1 order 0 pitch -0.2 roll 0.0 speed 2.8 vs 0.01 heading 90 noise 0.28 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9928 depth 4.1 order 0 pitch -0.2 roll 0.0 speed 3.3 vs 0.00 heading 90 noise 0.29 Very quiet SPLASHED 
+[LT] sail 0.5/0: parts 26 mass 9991 water 0 leak 0 pushes 9937 depth 4.1 order 0 pitch -0.2 roll 0.0 speed 3.8 vs -0.01 heading 90 noise 0.31 Very quiet SPLASHED 
+[LT] done sail 0.5 0 14
+[LT] to 30: parts 26 mass 10837 water 849 leak 0 pushes 10858 depth 5.4 order 30 pitch -1.1 roll 0.0 speed 5.3 vs -0.23 heading 90 noise 0.57 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11481 water 1491 leak 0 pushes 11353 depth 6.7 order 30 pitch -2.8 roll 0.0 speed 6.6 vs -0.41 heading 90 noise 0.65 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11682 water 1691 leak 0 pushes 11571 depth 10.2 order 30 pitch -7.0 roll 0.0 speed 7.7 vs -0.86 heading 90 noise 0.53 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11648 water 1657 leak 0 pushes 11617 depth 15.9 order 30 pitch -9.8 roll 0.0 speed 8.7 vs -1.12 heading 90 noise 0.60 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11598 water 1607 leak 0 pushes 11617 depth 22.3 order 30 pitch -6.7 roll 0.0 speed 9.5 vs -1.08 heading 90 noise 0.68 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11579 water 1588 leak 0 pushes 11617 depth 27.0 order 30 pitch -2.6 roll 0.0 speed 10.2 vs -0.59 heading 90 noise 0.74 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11592 water 1602 leak 0 pushes 11617 depth 28.9 order 30 pitch -0.9 roll 0.0 speed 10.7 vs -0.10 heading 90 noise 0.79 Quiet SPLASHED 
+[LT] to 30: parts 26 mass 11621 water 1631 leak 0 pushes 11617 depth 28.5 order 30 pitch -0.8 roll 0.0 speed 11.1 vs 0.17 heading 90 noise 0.90 Audible, cavitating SPLASHED 
+[LT] done order 30 45
+[LT] launch: parts 26 mass 11621 water 1631 leak 0 pushes 11617 depth 28.5 order 30 pitch -0.8 roll 0.0 speed 11.1 vs 0.17 heading 90 noise 0.90 Audible, cavitating SPLASHED 
+[LT]   t1.8 SLBM alt -28 body 11 drag 0.0 speed 0 up 0 motor Drop to go 59.77 km parts own 25
+[LT]   t1.8 SLBM alt -27 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.8 SLBM alt -26 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.9 SLBM alt -26 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.9 SLBM alt -26 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.9 SLBM alt -26 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.9 SLBM alt -25 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t1.9 SLBM alt -25 body 28 drag 0.0 speed 28 up 26 motor Drop to go 59.77 km parts own 25
+[LT]   t2.0 SLBM alt -22 body 27 drag 0.0 speed 27 up 26 motor Drop to go 59.77 km parts own 25
+[LT] shot sub_launch1_SLBM
+[LT]   t3.0 SLBM alt 3 body 26 drag 0.0 speed 26 up 26 motor Drop to go 59.77 km parts own 25
+[LT] shot sub_launch2_SLBM
+[LT]   t4.0 SLBM alt 46 body 60 drag 0.0 speed 60 up 60 motor Boost to go 59.77 km parts own 25
+[LT]   t5.0 SLBM alt 125 body 98 drag 0.0 speed 98 up 97 motor Boost to go 59.77 km parts own 25
+[LT]   t6.0 SLBM alt 243 body 134 drag 0.0 speed 134 up 132 motor Boost to go 59.76 km parts own 25
+[LT]   t7.0 SLBM alt 387 body 168 drag 0.0 speed 168 up 161 motor Boost to go 59.73 km parts own 25
+[LT]   t8.0 SLBM alt 562 body 202 drag 0.0 speed 202 up 186 motor Boost to go 59.68 km parts own 25
+[LT]   t9.0 SLBM alt 758 body 234 drag 0.0 speed 234 up 206 motor Boost to go 59.60 km parts own 25
+[LT]   t10.0 SLBM alt 974 body 264 drag 0.0 speed 264 up 223 motor Boost to go 59.49 km parts own 25
+[LT]   t15.0 SLBM alt 2254 body 389 drag 0.0 speed 389 up 283 motor Boost to go 58.55 km parts own 25
+[LT]   t20.0 SLBM alt 3741 body 442 drag 0.0 speed 442 up 303 motor Cruise to go 57.20 km parts own 25
+[LT]   t25.0 SLBM alt 5266 body 461 drag 0.0 speed 461 up 305 motor Cruise to go 55.73 km parts own 25
+[LT]   t30.0 SLBM alt 6774 body 466 drag 0.0 speed 466 up 297 motor Cruise to go 54.22 km parts own 25
+[LT]   t35.0 SLBM alt 8222 body 462 drag 0.0 speed 462 up 281 motor Cruise to go 52.70 km parts own 25
+[LT]   t40.0 SLBM alt 9578 body 453 drag 0.0 speed 453 up 261 motor Cruise to go 51.19 km parts own 25
+[LT]   t45.0 SLBM alt 10824 body 442 drag 0.0 speed 442 up 237 motor Cruise to go 49.68 km parts own 25
+[LT]   t50.0 SLBM alt 11938 body 420 drag 0.0 speed 420 up 206 motor PostThrust to go 48.20 km parts own 25
+[LT]   t55.0 SLBM alt 12882 body 393 drag 0.0 speed 393 up 170 motor PostThrust to go 46.76 km parts own 25
+[LT]   t60.0 SLBM alt 13643 body 368 drag 0.0 speed 368 up 136 motor PostThrust to go 45.36 km parts own 25
+[LT]   t65.0 SLBM alt 14239 body 346 drag 0.0 speed 346 up 103 motor PostThrust to go 43.99 km parts own 25
+[LT]   t70.0 SLBM alt 14674 body 327 drag 0.0 speed 327 up 72 motor PostThrust to go 42.64 km parts own 25
+[LT]   t75.0 SLBM alt 14958 body 309 drag 0.0 speed 309 up 42 motor PostThrust to go 41.30 km parts own 25
+[LT]   t80.0 SLBM alt 15099 body 294 drag 0.0 speed 294 up 14 motor PostThrust to go 39.98 km parts own 25
+[LT]   t85.0 SLBM alt 15101 body 284 drag 0.0 speed 284 up -14 motor PostThrust to go 38.67 km parts own 25
+[LT]   t90.0 SLBM alt 14932 body 287 drag 0.0 speed 287 up -54 motor PostThrust to go 37.32 km parts own 25
+[LT]   t95.0 SLBM alt 14556 body 297 drag 0.0 speed 297 up -95 motor PostThrust to go 35.88 km parts own 25
+[LT]   t100.0 SLBM alt 13988 body 311 drag 0.0 speed 311 up -132 motor PostThrust to go 34.37 km parts own 25
+[LT]   t105.0 SLBM alt 13254 body 326 drag 0.0 speed 326 up -160 motor PostThrust to go 32.78 km parts own 25
+[LT]   t110.0 SLBM alt 12405 body 337 drag 0.0 speed 337 up -178 motor PostThrust to go 31.13 km parts own 25
+[LT]   t115.0 SLBM alt 11494 body 344 drag 0.0 speed 344 up -183 motor PostThrust to go 29.43 km parts own 25
+[LT]   t120.0 SLBM alt 10586 body 346 drag 0.0 speed 346 up -180 motor PostThrust to go 27.72 km parts own 25
+[LT]   t125.0 SLBM alt 9711 body 345 drag 0.0 speed 345 up -170 motor PostThrust to go 26.01 km parts own 25
+[LT]   t130.0 SLBM alt 8894 body 342 drag 0.0 speed 342 up -157 motor PostThrust to go 24.30 km parts own 25
+[LT]   t135.0 SLBM alt 8140 body 339 drag 0.0 speed 339 up -145 motor PostThrust to go 22.60 km parts own 25
+[LT]   t140.0 SLBM alt 7440 body 336 drag 0.0 speed 336 up -135 motor PostThrust to go 20.91 km parts own 25
+[LT]   t145.0 SLBM alt 6786 body 333 drag 0.0 speed 333 up -127 motor PostThrust to go 19.24 km parts own 25
+[LT]   t150.0 SLBM alt 6167 body 331 drag 0.0 speed 331 up -121 motor PostThrust to go 17.58 km parts own 25
+[LT]   t155.0 SLBM alt 5577 body 328 drag 0.0 speed 328 up -115 motor PostThrust to go 15.93 km parts own 25
+[LT]   t160.0 SLBM alt 5011 body 325 drag 0.0 speed 325 up -111 motor PostThrust to go 14.30 km parts own 25
+[LT]   t165.0 SLBM alt 4463 body 322 drag 0.0 speed 322 up -107 motor PostThrust to go 12.68 km parts own 25
+[LT] SLBM ended after 170 s, top 15118 m; own parts 26 -> 25
+[LT] done launch SLBM 60 170
+[LT] sail 0/0: parts 25 mass 11687 water 1715 leak 0 pushes 11617 depth 30.0 order 30 pitch 0.0 roll 0.2 speed 12.5 vs 0.00 heading 90 noise 1.88 LOUD, cavitating SPLASHED 
+[LT] sail 0/0: parts 25 mass 11687 water 1715 leak 0 pushes 11617 depth 30.0 order 30 pitch 0.0 roll 0.2 speed 12.4 vs 0.00 heading 90 noise 1.79 LOUD, cavitating SPLASHED 
+[LT] sail 0/0: parts 25 mass 11687 water 1715 leak 0 pushes 11617 depth 30.0 order 30 pitch 0.0 roll 0.2 speed 12.2 vs 0.00 heading 90 noise 1.65 Audible, cavitating SPLASHED 
+[LT] sail 0/0: parts 25 mass 11687 water 1715 leak 0 pushes 11617 depth 30.0 order 30 pitch 0.0 roll 0.2 speed 12.0 vs 0.00 heading 90 noise 1.52 Audible, cavitating SPLASHED 
+[LT] done sail 0 0 4
+[LT] to 60: parts 25 mass 11877 water 1905 leak 0 pushes 11617 depth 31.3 order 60 pitch -6.6 roll 0.2 speed 11.2 vs -0.68 heading 90 noise 0.86 Audible, cavitating SPLASHED 
+[LT] to 60: parts 25 mass 11825 water 1853 leak 0 pushes 11617 depth 37.1 order 60 pitch -8.9 roll 0.2 speed 10.6 vs -1.52 heading 90 noise 0.78 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11751 water 1779 leak 0 pushes 11617 depth 45.5 order 60 pitch -6.5 roll 0.2 speed 10.0 vs -1.72 heading 90 noise 0.72 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11692 water 1720 leak 0 pushes 11617 depth 53.3 order 60 pitch -4.0 roll 0.2 speed 9.5 vs -1.38 heading 90 noise 0.67 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11654 water 1682 leak 0 pushes 11617 depth 59.0 order 60 pitch -1.7 roll 0.2 speed 9.0 vs -0.88 heading 90 noise 0.62 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11635 water 1664 leak 0 pushes 11617 depth 62.1 order 60 pitch 0.1 roll 0.2 speed 8.5 vs -0.40 heading 90 noise 0.58 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11635 water 1663 leak 0 pushes 11617 depth 63.1 order 60 pitch 1.3 roll 0.2 speed 8.1 vs -0.04 heading 90 noise 0.55 Quiet SPLASHED 
+[LT] to 60: parts 25 mass 11646 water 1674 leak 0 pushes 11617 depth 62.7 order 60 pitch 1.7 roll 0.2 speed 7.7 vs 0.19 heading 90 noise 0.52 Quiet SPLASHED 
+[LT] done order 60 40
+[LT] target sub at 52 m, situation SPLASHED splashed True
+[LT] engage ELE Stiletto Attack Sub 18 parts at 1384 m
+[LT]   t0 weapon Riptide target ELE Stiletto Attack Sub range 1384 parts 18 depth 52  4 in the tubes, 8 on the racks target leak 0
+[LT]   t3.0 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT] shot sub_torpedo_away
+[LT]   t6 weapon Riptide target ELE Stiletto Attack Sub range 1357 parts 18 depth 58 [msl 1280 m, 8 m/s, deep 63] 3 in the tubes, 7 on the racks target leak 0
+[LT]   t6.1 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t12 weapon Riptide target ELE Stiletto Attack Sub range 1330 parts 18 depth 63 [msl 1198 m, 22 m/s, deep 79] [msl 1237 m, 13 m/s, deep 71] 2 in the tubes, 6 on the racks target leak 0
+[LT]   t18 weapon Riptide target ELE Stiletto Attack Sub range 1304 parts 18 depth 68 [msl 1011 m, 39 m/s, deep 93] [msl 1108 m, 31 m/s, deep 90] 2 in the tubes, 6 on the racks target leak 0
+[LT]   t24 weapon Riptide target ELE Stiletto Attack Sub range 1279 parts 18 depth 72 [msl 763 m, 43 m/s, deep 97] [msl 882 m, 42 m/s, deep 97] 2 in the tubes, 6 on the racks target leak 0
+[LT]   t30 weapon Riptide target ELE Stiletto Attack Sub range 1254 parts 18 depth 74 [msl 506 m, 43 m/s, deep 100] [msl 626 m, 43 m/s, deep 100] 4 in the tubes, 6 on the racks target leak 0
+[LT]   t36 weapon Riptide target ELE Stiletto Attack Sub range 1230 parts 18 depth 76 [msl 253 m, 42 m/s, deep 102] [msl 372 m, 43 m/s, deep 102] 4 in the tubes, 6 on the racks target leak 0
+[LT]   t42 weapon Riptide target ELE Stiletto Attack Sub range 1207 parts 18 depth 77 [msl 33 m, 33 m/s, deep 102] [msl 123 m, 41 m/s, deep 103] 4 in the tubes, 6 on the racks target leak 0
+[LT]   t45.9 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t48 weapon Riptide target ELE Stiletto Attack Sub range 1182 parts 18 depth 76 [msl 1105 m, 14 m/s, deep 64] 3 in the tubes, 5 on the racks target leak 182
+[LT]   t48.9 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t54 weapon Riptide target ELE Stiletto Attack Sub range 1157 parts 18 depth 80 [msl 1034 m, 19 m/s, deep 86] [msl 1065 m, 11 m/s, deep 74] 2 in the tubes, 4 on the racks target leak 598
+[LT]   t60 weapon Riptide target ELE Stiletto Attack Sub range 1135 parts 18 depth 93 [msl 868 m, 36 m/s, deep 112] [msl 956 m, 28 m/s, deep 104] 2 in the tubes, 4 on the racks target leak 1042
+[LT]   t66 weapon Riptide target ELE Stiletto Attack Sub range 1115 parts 18 depth 116 [msl 624 m, 43 m/s, deep 132] [msl 746 m, 41 m/s, deep 132] 2 in the tubes, 4 on the racks target leak 1537
+[LT]   t72 weapon Riptide target ELE Stiletto Attack Sub range 1096 parts 18 depth 147 [msl 361 m, 44 m/s, deep 160] [msl 488 m, 44 m/s, deep 160] 4 in the tubes, 4 on the racks target leak 1747
+[LT]   t78 weapon Riptide target ELE Stiletto Attack Sub range 1079 parts 18 depth 180 [msl 106 m, 41 m/s, deep 193] [msl 228 m, 43 m/s, deep 193] 4 in the tubes, 4 on the racks target leak 1760
+[LT] engage over at 80 s: target alive, parts 18 of 18; launched 4, nearest 30 m; own parts 25 of 25
+[LT]    ELE.SubAHull hitpoints 12046 of 30000
+[LT]    ELE.SubABow hitpoints 4504 of 18000
+[LT]    ELE.SubAStern hitpoints 14248 of 18000
+[LT]    ELE.SubASail hitpoints 6967 of 7000
+[LT] done engage 1.8 80 70 ELE Stiletto Attack Sub
+[LT] engage Target Ship 49 parts at 1778 m
+[LT]   t0 weapon Riptide target Target Ship range 1778 parts 49 depth 0  4 in the tubes, 4 on the racks
+[LT]   t3.0 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT] shot sub_torpedo_away
+[LT]   t6 weapon Riptide target Target Ship range 1759 parts 49 depth 0 [msl 1683 m, 7 m/s, deep 54] 3 in the tubes, 3 on the racks
+[LT]   t6.1 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t9.1 launched ELE Leviathan Missile Sub's Riptide depth 61
+[LT]   t12 weapon Riptide target Target Ship range 1741 parts 49 depth 0 [msl 1602 m, 23 m/s, deep 43] [msl 1646 m, 13 m/s, deep 50] [msl 1666 m, 7 m/s, deep 56] 1 in the tubes, 1 on the racks
+[LT]   t18 weapon Riptide target Target Ship range 1723 parts 49 depth 0 [msl 1404 m, 40 m/s, deep 31] [msl 1510 m, 33 m/s, deep 36] [msl 1587 m, 22 m/s, deep 44] 1 in the tubes, 1 on the racks
+[LT]   t24 weapon Riptide target Target Ship range 1706 parts 49 depth 0 [msl 1152 m, 43 m/s, deep 29] [msl 1274 m, 43 m/s, deep 29] [msl 1394 m, 40 m/s, deep 31] 1 in the tubes, 1 on the racks
+[LT]   t30 weapon Riptide target Target Ship range 1689 parts 49 depth 0 [msl 895 m, 43 m/s, deep 29] [msl 1017 m, 43 m/s, deep 29] [msl 1141 m, 43 m/s, deep 29] 3 in the tubes, 1 on the racks
+[LT]   t36 weapon Riptide target Target Ship range 1672 parts 49 depth 0 [msl 639 m, 43 m/s, deep 29] [msl 761 m, 43 m/s, deep 29] [msl 885 m, 43 m/s, deep 29] 4 in the tubes, 1 on the racks
+[LT]   t42 weapon Riptide target Target Ship range 1655 parts 49 depth 0 [msl 384 m, 42 m/s, deep 29] [msl 505 m, 42 m/s, deep 29] [msl 629 m, 43 m/s, deep 29] 4 in the tubes, 1 on the racks
+[LT]   t48 weapon Riptide target Target Ship range 1639 parts 49 depth 0 [msl 137 m, 40 m/s, deep 29] [msl 253 m, 42 m/s, deep 29] [msl 373 m, 42 m/s, deep 29] 4 in the tubes, 1 on the racks
+[LT]   t54 weapon Riptide target Target Ship range 1623 parts 49 depth 0 [msl 31 m, 37 m/s, deep 28] [msl 125 m, 41 m/s, deep 29] 4 in the tubes, 1 on the racks
+[LT]   t58.1 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t60 weapon Riptide target Target Ship range 1604 parts 48 depth 0 [msl 1534 m, 15 m/s, deep 57] 3 in the tubes, 0 on the racks
+[LT]   t61.1 launched ELE Leviathan Missile Sub's Riptide depth 59
+[LT]   t64.2 launched ELE Leviathan Missile Sub's Riptide depth 61
+[LT]   t66 weapon Riptide target Target Ship range 1587 parts 48 depth 0 [msl 1464 m, 19 m/s, deep 45] [msl 1499 m, 10 m/s, deep 52] [msl 1519 m, 14 m/s, deep 60] 1 in the tubes, 0 on the racks
+[LT]   t72 weapon Riptide target Target Ship range 1572 parts 48 depth 0 [msl 1287 m, 39 m/s, deep 32] [msl 1385 m, 30 m/s, deep 38] [msl 1451 m, 18 m/s, deep 47] 1 in the tubes, 0 on the racks
+[LT] engage over at 75 s: target alive, parts 48 of 49; launched 6, nearest 27 m; own parts 25 of 25
+[LT]    ELE.ShipHullMid hitpoints 21336 of 45000
+[LT]    ELE.ShipHullFore hitpoints 10766 of 34000
+[LT]    ELE.ShipHullBow hitpoints 5180 of 26000
+[LT]    ELE.ShipHullAft hitpoints 18090 of 42000
+[LT] done engage 1.8 75 0 Target Ship
+[LT] state: parts 25 mass 11679 water 1707 leak 0 pushes 11617 depth 60.1 order 60 pitch 0.0 roll 0.2 speed 2.4 vs 0.00 heading 90 noise 0.27 Very quiet SPLASHED 
+[LT] done state
+[LT] done all

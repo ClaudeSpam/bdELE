@@ -1,0 +1,30 @@
+def ed(p,*R):
+    s=open(p,encoding='utf-8').read()
+    for a,b in R: assert s.count(a)==1,(p,s.count(a),a[:60]); s=s.replace(a,b)
+    open(p,'w',encoding='utf-8',newline='\n').write(s)
+ed('jets/common.py',("ya=yn+.215; wa,ha=half(ya+.06); ra=min(wa,ha)-.045;","ya=yn+.185; wa,ha=half(ya+.06); ra=min(wa,ha)-.034;"))
+# inside: a second place behind the first
+ed('jets/cockpit.py',
+ ("SCR.append((kind[i],tuple(c+n_*.004),(math.sin(a/2),0,0,math.cos(a/2)),s))","SCR.append((kind[i],tuple(c+n_*.004),(math.sin(a/2),0,0,math.cos(a/2)),s))\nS2=C.get('seat2')\nif S2:   # the weapons officer: two large pictures, the same side consoles, no head-up display\n    d2=cab.Dash(*S2,hw,lambda x,y:9,mode,False); cab.chair('Seat',*S2); d2.body(T)\n    for i,(x,z,s) in enumerate(cab.screens(d2)):\n        c=d2.on(x,z); h=.105*s\n        for dx,dz,a,b in((0,h+.007,.236*s,.016),(0,-h-.007,.236*s,.016),(h+.007,0,.016,.236*s),(-h-.007,0,.016,.236*s)): FB(c+v_*dz+u_*dx+n_*.004,(a,b,.014),'metal2')\n        for k in range(5):\n            e=(k-2)*.038*s\n            for q in(1,-1): FB(c+v_*(q*(h+.007))+u_*e+n_*.012,(.015*s,.010*s,.005),'button',.001)\n        a=math.acos(max(-1,min(1,n_[2]))); SCR.append((('ELE_MFD_WALL_RDR','ELE_MFD_WALL_CAM','ELE_MFD')[i],tuple(c+n_*.004),(math.sin(a/2),0,0,math.cos(a/2)),s))\n    y2,z2=S2; FB(d2.on(0,z2+.415)+n_*.006,(.205,.092,.018),'panel'); [FB(d2.on(-.060+.030*i,z2+.390+.024*j)+n_*.017,(.022,.017,.006),'key',.002) for i in range(5) for j in range(3)]; [FB(d2.on(-.175+.05*i,z2+.4665)+n_*.004,(.040,.010,.008),('lampG','dark','lampA','lampG','dark','lampG','lampA','dark')[i],.0015) for i in range(8)]\n    cyl(T,(0,y2+.30,zf+.005),(0,y2+.30,z2-.10),.055,'rubber',18,r2=.030); cyl(T,(0,y2+.30,z2-.12),(0,y2+.285,z2+.09),.014,'metal',12); cyl(T,(0,y2+.285,z2+.06),(0,y2+.30,z2+.215),.026,'rubber',14,r2=.022); cyl(T,(-.010,y2+.30,z2+.213),(-.010,y2+.302,z2+.222),.006,'red',10)\n    for q in(1,-1):\n        cyl(T,(q*.10,y2+.62,zf+.13),(q*.10,y2+.70,zf+.03),.012,'steel',8); box(T,(q*.10,y2+.60,zf+.13),(.10,.025,.14),'metal2',.006,rot=('X',-22))\n        for y in(-.26,-.16,-.06,.05,.15,.25,.35):\n            xc_=q*(.215+hw(y2+y)-.012)/2; w=min(hw(y2+y+.05),hw(y2+y-.05))-.012-.218; zt_=z2+.1125\n            if w<.06: continue\n            box('Plate',(xc_,y2+y,z2+.106),(w,.092,.012),'panel',.003)\n            for i in range(4):\n                x_=xc_+(i-1.5)*w/4.6\n                if (i+int(y*20))%3==0: cyl(T,(x_,y2+y-.02,zt_),(x_,y2+y-.02,zt_+.018),.010,'black',14)\n                else: box(T,(x_,y2+y-.02,zt_+.005),(.020,.022,.010),'key',.002)\n                box(T,(x_,y2+y+.022,zt_+.004),(.018,.012,.008),('cream','lampG','red')[(i+int(y*20))%3],.002)\n    box(T,(-.285,y2+.12,z2+.15),(.05,.09,.07),'rubber',.012); [box(T,(q*.285,y2+.45,z2+.30),(.014,.03,.16),'hazard',.004) for q in(1,-1)]"),
+ ("seat=(0,sy,sz)","seat=(0,sy,sz),seat2=(0,*S2) if S2 else None"))
+ed('jets/iva.py',("layer=16); m.end()\nfor g","layer=16); m.end()\nif J.get('seat2'): m.node('SeatB',f(J['seat2']),look((0,0,-1),(0,1,0)),layer=16); m.end(); m.light('cabinLightB',f((0,J['seat2'][1]+.12,J['seat2'][2]+.85)),(0,0,0,1),.7,1.5,(1,.95,.86,1),0)\nfor g"))
+# outside: every pane becomes its own see-through piece, the nose swings
+ed('jets/export.py',
+ ("add(m,'Body',f); add(m,'EjSeat',f)","""def panes(g,new,ids):
+    \"\"\"takes the glass out of a piece and keeps it as a piece of its own\"\"\"
+    o=bpy.data.objects[g]; k=[i for i,q in enumerate(o.data.materials) if q and q.name.split('.')[0] in ids]; n=o.copy(); n.data=o.data.copy(); n.name=new; bpy.context.scene.collection.objects.link(n); c=[]
+    for ob,keep in((o,False),(n,True)): b=bmesh.new(); b.from_mesh(ob.data); bmesh.ops.delete(b,geom=[x for x in b.faces if (x.material_index in k)!=keep],context='FACES'); c.append(len(b.faces)); b.to_mesh(ob.data); b.free()
+    print('panes',g,c); assert c[1]
+panes('Body','GlassHud',('hudglass',)); panes('Canopy','GlassCan',('glass',)); panes('Windscreen','GlassWind',('glass',))
+def pane(g,p=(0,0,0)): m.node('CanGlass'); m.n+=m.mesh(M(g),f,0,p); m.end()
+add(m,'Body',f); add(m,'EjSeat',f)"""),
+ ("m.n+=0; add(m,'Windscreen',f); leaf('Canopy',f,'CanopyMove'); m.end()","m.n+=0; add(m,'Windscreen',f); pane('GlassWind'); pane('GlassHud'); p_=f(HI['Canopy'][0]); m.node('CanopyMove',p_); m.n+=m.mesh(M('Canopy'),f,0,p_); pane('GlassCan',p_); m.end(); m.end()\nif 'Nose' in HI: m.node('noseAnim'); clip(m,'NoseOpen',swing('Nose',f,3.2,ee)); leaf('Nose',f); m.end(); add(m,'Radar',f)"),
+ ("pts('Canopy')+pts('Windscreen')","pts('GlassCan')+pts('GlassWind')"))
+ed('jets/paint.py',(",cut=((90,90,90),.1,0)",",cut=((90,90,90),.1,0),aplate=((58,64,54),.35,.4),aesa=((186,152,92),.5,.3),cool=((52,104,170),.25,.4),radin=((176,160,124),.10,.10)"))
+# config: seats, nose, crew display
+ed('jets/cfgbase.py',
+ ("node('INTERNAL',name=f'ELE_{N}IVA')","*([an('NoseOpen','Open nose','Close nose','Toggle nose',defaultActionGroup='Custom03',layer=3)] if 'Nose' in R['hinge'] else []),mod('ModuleELECrewView',seatA=f3((0,R['cab']['sy'],R['cab']['sz'])),seatB=f3((0,*(R['cab'].get('seat2') or (0,0)))),tint=f3(T.get('tint',(.16,.21,.24))),sheet=T.get('sheet',.20)),node('INTERNAL',name=f'ELE_{N}IVA')"),
+ ("CrewCapacity=1","CrewCapacity=2 if R['cab'].get('seat2') else 1"),
+ ("displayseatName='Pilot')","displayseatName='Pilot'),*([mod('InternalSeat',seatTransformName='SeatB',allowCrewHelmet='true',displayseatName='Weapons officer')] if J.get('seat2') else [])"))
+ed('twin45/gen_cfg.py',("mass=9.4","mass=9.6"),("A twin-engine multirole fighter of the 4.5 generation, the whole plane in one part.","A two-seat twin-engine multirole fighter of the 4.5 generation, the whole plane in one part. The nose swings open to show the flat radar array."),("Single-seat twin-engine fighter.","Two-seat twin-engine fighter: pilot in front, weapons officer behind."),("2 the afterburners,","2 the afterburners, 3 the nose with the radar behind it,"),("twin engine',","twin engine two seat aesa',"),("radar, infrared search ball","AESA radar, infrared search ball"))
+print('edited')

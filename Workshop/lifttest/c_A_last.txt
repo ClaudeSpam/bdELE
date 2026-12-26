@@ -1,0 +1,22 @@
+wait 6
+state afloat
+man
+walk Aseat -1.95,19.30,-0.35 -1.95,14.70,-0.35
+masts 0
+cam subA_down 11,22.4,9 0,8,5 45
+masts 1
+cam subA_up 11,22.4,9 0,8,5 45
+masts 0
+sail 1 0 20
+cam subA_wake 28,-34,12 0,-14,0 50
+cam subA_spray 14,40,7 0,24,1 48
+order 40 40
+stick 0.7 3
+inside dive
+stickoff 4
+order 60 25
+hole Hull 4 15
+mend
+blow 60
+state
+cam subA_bow 26,58,11 0,4,1 42

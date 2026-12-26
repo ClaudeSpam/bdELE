@@ -1,0 +1,5 @@
+KITQ {'Anchor': 180, 'Boat': 124, 'Boll': 220, 'Box0': 12, 'Box1': 12, 'Box2': 12, 'Box3': 12, 'Box4': 12, 'Coam': 136, 'CraneBase': 608, 'CraneTop': 336, 'Dome': 1304, 'Flood': 56, 'ForeMast': 364, 'FunnelS': 110, 'Guide': 12, 'Hawse': 96, 'Hook': 248, 'Hose': 192, 'House': 5214, 'Jib': 796, 'LampBox': 44, 'LampG': 44, 'LampR': 44, 'LampW': 44, 'Manifold': 2156, 'Ore': 930, 'Panel': 440, 'Pipes': 288, 'Plate': 12, 'Post': 88, 'Prop': 276, 'Radar': 80, 'Rail': 40, 'Ramp': 136, 'Rope': 16, 'Rudder': 44, 'Spread': 88, 'Strip': 44, 'Vent': 216, 'Walk': 388, 'Wheel': 5810, 'WheelGlass': 80, 'Winch': 356}
+Info: Saved as "quick_kit.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

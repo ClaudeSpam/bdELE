@@ -1,0 +1,27 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] load ELE Fuel Tanker: 9 parts, 29.4 t, landed True, stock -
+[ELETest] load spawned ELE Kestrel Armed 20 parts None
+[ELETest] load tanker 9 parts 29.4 t, plane fuel 246/820, tanker 2400
+[ELETest] load fuel 0.0: Ready
+[ELETest] load fuel 0.0: Crew getting out
+[ELETest] load   at 1.0,1.1 goal 1.9,1.1 hose False plugged False; hose 0.0 m
+[ELETest] load fuel 5.7: Running out the hose
+[ELETest] load   at 0.4,-6.7 goal 3.9,-10.2 hose True plugged False; at 0.9,-6.3 goal 0.9,-6.5 hose False plugged False; hose 2.3 m
+[ELETest] load fuel 9.9: Plugging in
+[ELETest] load fuel 11.3: Pumping
+[ELETest] load   at 3.8,-10.1 goal 3.9,-10.2 hose True plugged True; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 7.9 m
+[ELETest] load   at 3.8,-10.1 goal 3.9,-10.2 hose True plugged True; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 7.9 m
+[ELETest] load fuel 24.1: Taking the hose in
+[ELETest] load   at 3.8,-10.1 goal 3.9,-10.2 hose True plugged False; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 7.9 m
+[ELETest] load fuel 28.2: Crew getting in
+[ELETest] load   at 1.1,-3.7 goal 1.9,1.1 hose False plugged False; at 1.3,-3.2 goal 1.9,1.1 hose False plugged False; hose 0.0 m
+[ELETest] load plane 820/820, tanker 1826, given 574, hose 7.9 m, took 35 s, Ready
+[ELETest] load CHECK started by itself: PASS
+[ELETest] load CHECK plane full: PASS
+[ELETest] load CHECK nothing made up: PASS
+[ELETest] load CHECK two crew out: PASS
+[ELETest] load CHECK crew back in: PASS
+[ELETest] load drive ELE Fuel Tanker: top 19.4 m/s, went 189 m, turned 111 deg, most lean 7.4 deg, speed after braking 0.0, parts 9 -> 9
+[ELETest] load CHECK drives and stops ELE Fuel Tanker: PASS
+[ELETest] ALLDONE

@@ -1,0 +1,129 @@
+STATE done after 794s
+[ELETest] flight ready
+[ELETest] crate heavy loader 17 parts 22.9 t lean 0.3 rails 4 rail1(-0.96, -10.40, -0.47)bahaPac-3 rail2(-0.32, -10.40, -0.47)bahaPac-3 rail3(0.32, -10.40, -0.47)bahaPac-3 rail4(0.96, -10.40, -0.47)bahaPac-3
+[ELETest] crate CHECK four rails loaded: PASS
+[ELETest] crate Empty the rails first
+[ELETest] crate CHECK rails refuse to move while loaded: PASS
+[ELETest] crate ELE Warhaul SAM Launcher: 20 parts, 12.76 t, type Base, tilt 1.2, moved 0.14
+[ELETest] crate CHECK sees four empty tubes: PASS
+[ELETest] crate Loading 4
+[ELETest] crate fill tubes: Raising launcher
+[ELETest] crate fill tubes took 104 s, Ready, rack -,-,-,-, slots bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate CHECK four tubes filled: PASS
+[ELETest] crate ELE Long Missile Crate: 1 parts, 3.98 t, type Plane, tilt 0.1, moved 0.49
+[ELETest] crate crate 3 of 3 LR-240 Long-Range SAM gap -13.0
+[ELETest] crate Taking 3 from the crate
+[ELETest] crate restock LR: Taking LR-240 Long-Range SAM
+[ELETest] crate restock LR took 20 s, Ready, rack ELE.LRSam,ELE.LRSam,ELE.LRSam,-, slots bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate Taking 1 from the crate
+[ELETest] crate the fourth: Taking LR-240 Long-Range SAM
+[ELETest] crate the fourth took 8 s, Ready, rack ELE.LRSam,ELE.LRSam,ELE.LRSam,ELE.LRSam, slots bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate CHECK four LR-240 on four rails: PASS
+[ELETest] crate rail1(-0.96, -10.40, -0.49)ELE.LRSam rail2(-0.32, -10.40, -0.49)ELE.LRSam rail3(0.32, -10.40, -0.49)ELE.LRSam rail4(0.96, -10.40, -0.49)ELE.LRSam
+[ELETest] crate 4 put back
+[ELETest] crate 3 rails, missiles up to 0.8 m wide
+[ELETest] crate CHECK rails 3: PASS
+[ELETest] crate 1 rail, missiles up to 3.2 m wide
+[ELETest] crate CHECK rails 1: PASS
+[ELETest] crate 2 rails, missiles up to 1.4 m wide
+[ELETest] crate CHECK rails 2: PASS
+[ELETest] crate 4 rails, missiles up to 0.6 m wide
+[ELETest] crate CHECK rails 4: PASS
+[ELETest] crate Storm Shadow with 4 rails: Those need fewer rails
+[ELETest] crate CHECK too wide is refused: PASS
+[ELETest] crate Taking 2 from the crate
+[ELETest] crate two Storm Shadow: Taking Storm Shadow Cruise Missile
+[ELETest] crate two Storm Shadow took 14 s, Ready, rack ELE.StormShadow,ELE.StormShadow, slots bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate CHECK two on two rails: PASS
+[ELETest] crate rail1(-0.70, -10.05, -0.63)ELE.StormShadow rail2(0.70, -10.05, -0.63)ELE.StormShadow rail3(0.70, -10.40, -0.70)- rail4(0.70, -10.40, -0.70)-
+[ELETest] flight ready
+[ELETest] crate heavy loader 14 parts 55.5 t lean 0.4 rails 1 rail1(0.00, -18.60, -1.24)ELE.Reckoning rail2(0.00, -10.40, -0.70)- rail3(0.00, -10.40, -0.70)- rail4(0.00, -10.40, -0.70)-
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.80, 1.50, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.80, 1.50, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.80, 0.30, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.80, 0.30, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (-0.80, -7.00, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (0.80, -7.00, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (-0.80, -8.40, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (0.80, -8.40, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.80, -9.80, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.80, -9.80, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.80, -11.20, 0.60) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.80, -11.20, 0.60) grounded True
+[ELETest] crate drove at 9.6 m/s, turned 111, most lean 3.0, stopped in 16.4 m, parts 14 -> 14, mass 55.5
+[ELETest] crate CHECK drives and stays whole: PASS
+[ELETest] crate lean 4.9
+[ELETest] crate CHECK ICBM on one rail: PASS
+[ELETest] crate   lowest -0.77
+[ELETest] crate ELE Reckoning Launch Site: 3 parts, 48.00 t, type Base, tilt 90.0, moved 1.08
+[ELETest] crate slots 1, near 1, tilt 0.0
+[ELETest] crate Loading 1
+[ELETest] crate stand it up: Loading Reckoning ICBM
+[ELETest] crate stand it up took 23 s, Ready, rack -, slots ELE.Reckoning
+[ELETest] crate CHECK ICBM stands on its table: PASS
+[ELETest] crate tilt 0.0, joint True
+[ELETest] crate truck now 21.5 t lean 0.2
+[ELETest] crate Unloading 1
+[ELETest] crate take it down: Unloading Reckoning ICBM
+[ELETest] crate take it down took 18 s, Ready, rack ELE.Reckoning, slots -
+[ELETest] crate CHECK ICBM back on the truck: PASS
+[ELETest] flight ready
+[ELETest] crate after reload: rails 1 rail1(0.00, -18.64, -1.22)ELE.Reckoning rail2(0.00, -10.40, -0.70)- rail3(0.00, -10.40, -0.70)- rail4(0.00, -10.40, -0.70)- lean 0.6 parts 14
+[ELETest] crate CHECK rails and missile kept in the save: PASS
+[ELETest] crate target ELE.ReckoningStand (ELE Reckoning Launch Site) (Vessel)
+[ELETest] crate Loading 1
+[ELETest] crate stand it up again: Loading Reckoning ICBM
+[ELETest] crate stand it up again took 22 s, Ready, rack -, slots ELE.Reckoning
+[ELETest] crate CHECK stands again after reload: PASS
+[ELETest] flight ready
+[ELETest] crate heavy loader 13 parts 21.5 t lean 0.3 rails 2 rail1(-0.70, -10.40, -0.70)- rail2(0.70, -10.40, -0.70)- rail3(0.70, -10.40, -0.70)- rail4(0.70, -10.40, -0.70)-
+[ELETest] crate   harpScud wide 0.96
+[ELETest] crate   ELE.Reckoning wide 2.90
+[ELETest] crate   bahaPac-3 wide 0.44
+[ELETest] crate   ELE.LRSam wide 0.62
+[ELETest] crate   ELE.StormShadow wide 1.34
+[ELETest] crate   tsarBomba wide 2.94
+[ELETest] crate   ELE.Nightfall wide 1.12
+[ELETest] crate   ELE.Firebrand wide 0.98
+[ELETest] crate   harpMGM wide 0.68
+[ELETest] crate   lowest -4.39
+[ELETest] crate test scud: 2 parts, 10.25 t, type Plane, tilt 89.2, moved 0.91
+[ELETest] crate slots 1 harpScud (Part), near 1
+[ELETest] crate Unloading 1
+[ELETest] crate unload Scud: Unloading Scud Missile (Conventional)
+[ELETest] crate unload Scud took 8 s, Ready, rack harpScud,-, slots -
+[ELETest] crate CHECK Scud taken onto the rails: PASS
+[ELETest] crate rail1(-0.70, -12.27, -0.67)harpScud rail2(0.70, -10.40, -0.70)- rail3(0.70, -10.40, -0.70)- rail4(0.70, -10.40, -0.70)-
+[ELETest] crate lean 2.3
+[ELETest] crate Loading 1
+[ELETest] crate load Scud back: Loading Scud Missile (Conventional)
+[ELETest] crate load Scud back took 10 s, Ready, rack -,-, slots harpScud
+[ELETest] crate CHECK Scud back on its launcher: PASS
+[ELETest] crate Scud off its place 0.002 m, joint True
+[ELETest] crate Unloading 1
+[ELETest] crate unload again: Unloading Scud Missile (Conventional)
+[ELETest] crate unload again took 8 s, Ready, rack harpScud,-, slots -
+[ELETest] crate drove at 10.8 m/s, turned 175, most lean 2.4, stopped in 5.4 m, parts 14 -> 14, mass 28.0
+[ELETest] crate CHECK drives and stays whole: PASS
+[ELETest] crate CHECK Scud still aboard: PASS
+[ELETest] flight ready
+[ELETest] crate ELE Warhaul Reload Crane rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate ELE Long Missile Crate: 1 parts, 3.98 t, type Plane, tilt 0.1, moved 4.54
+[ELETest] crate crate 11 of 11 PAC-3 Intercept Missile, gap -2.3, in reach 1
+[ELETest] crate 3 put back
+[ELETest] crate CHECK rack cleared: PASS
+[ELETest] crate Taking 4 from the crate
+[ELETest] crate took 34 s, status Ready, rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3, crate 7 of 11 PAC-3 Intercept Missile
+[ELETest] crate CHECK rack filled from the crate: PASS
+[ELETest] crate CHECK crate went down by as many: PASS
+[ELETest] crate CHECK they are part of the truck: PASS
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate 4 put back
+[ELETest] crate second time: Taking 4 from the crate
+[ELETest] crate CHECK filled again after refresh: PASS
+[ELETest] crate drove 8.6 m in 7 s, most tilt 0.4, still holding 
+[ELETest] crate CHECK truck still whole after driving: PASS
+[ELETest] ALLDONE

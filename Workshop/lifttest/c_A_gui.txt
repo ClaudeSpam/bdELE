@@ -1,0 +1,11 @@
+wait 3
+man
+screens
+gui
+cam slab_far 60,-60,30 0,0,0 60
+cam slab_far2 60,-60,30 0,0,0 60
+cam slab_far3 60,-60,30 0,0,0 60
+real slab_real
+real slab_real2
+inside calm
+state

@@ -1,0 +1,9 @@
+import bpy,sys,os,math,json; from mathutils import Vector,Matrix; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H]; from shape import *
+J=json.load(open(H+'/cockpit.json')); bpy.ops.wm.open_mainfile(filepath=H+'/cockpit.blend'); sc=bpy.context.scene; O=bpy.data.objects; src=open(H+'/../truck/mock.py').read(); F=0; exec(src[src.index('def mat('):src.index('M,b=mat')]); T=lambda *p:Matrix.Translation(p); cab=[o for o in O if o.type=='MESH']
+M,b=mat('cab',(1,1,1),.6); nt=M.node_tree; t=nt.nodes.new('ShaderNodeTexImage'); t.image=bpy.data.images.load(H+'/HeliCab.png'); t.image.alpha_mode='CHANNEL_PACKED'; nt.links.new(t.outputs[0],b.inputs['Base Color']); M.use_backface_culling=True
+for o in cab: o.data.materials.clear(); o.data.materials.append(M)
+for n in('stickP','stickG'): O[n].matrix_world=T(*J['place'][n][0])
+exec(src[src.index("G=mat('skin'"):src.index('people=')]); [kerbal(p[0],p[1],0,p[2]) for p in(J['PP'],J['PG'])]; R=lambda d,ax:Matrix.Rotation(math.radians(d),4,ax)
+sc.render.engine='BLENDER_EEVEE'; sc.eevee.taa_render_samples=16; w=bpy.data.worlds.new('s'); w.use_nodes=True; sc.world=w; bg=next(x for x in w.node_tree.nodes if x.type=='BACKGROUND'); bg.inputs[0].default_value=(.8,.84,.9,1); bg.inputs[1].default_value=1
+c=O.new('c',bpy.data.cameras.new('c')); sc.collection.objects.link(c); sc.camera=c; c.data.clip_start=.02; sc.render.resolution_x,sc.render.resolution_y=960,640; P,G=J['PP'],J['PG']
+for n,p,t,l in(('a',(.02,P[1]+.12,P[2]+.66),(0,P[1]+.62,P[2]+.28),14),('b',(.02,G[1]+.12,G[2]+.66),(0,G[1]+.62,G[2]+.28),14),('c',(-2.2,3.9,3.6),(0,1.95,1.6),40),('d',(-3.2,1.2,2.8),(0,1.9,1.7),40)): p,t=Vector(p),Vector(t); c.location=p; c.rotation_euler=(t-p).to_track_quat('-Z','Y').to_euler(); c.data.lens=l; sc.render.filepath=f'{H}/c_{n}.png'; bpy.ops.render.render(write_still=True)

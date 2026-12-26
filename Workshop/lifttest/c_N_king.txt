@@ -1,0 +1,9 @@
+wait 2
+air 7500 210
+wait 3
+cam nuke_bomber_air2 -20 24 -6 -2 50
+fire OldKing 2
+watch 110
+fire Firebrand 38
+watch 70
+state end

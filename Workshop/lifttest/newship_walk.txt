@@ -1,0 +1,7 @@
+clear
+state start
+man
+wait 3
+iva
+walk
+state end

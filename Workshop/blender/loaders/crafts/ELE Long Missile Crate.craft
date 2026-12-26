@@ -1,0 +1,35 @@
+ship = ELE Long Missile Crate
+version = 1.12.5
+description = Right-click to choose the weapon inside and to refresh it.
+type = SPH
+size = 2.06,1.55,6.9
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Base
+PART
+{
+	part = ELE.CrateLong_4200000001
+	partName = Part
+	pos = 0,0.55,0
+	attPos = 0,0,0
+	attPos0 = 0,0.55,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+}

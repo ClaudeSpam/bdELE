@@ -1,0 +1,13 @@
+"""Writes both ready-made craft, prints weight, trim and stability, and checks the result."""
+import os; H=os.path.dirname(os.path.abspath(__file__)).replace('\\','/'); from cfgkit import *; from plan import *
+E='ELE.Amp'; h=lambda n:dict(m=whole(n,True)[0],com=whole(n,True)[1]); R='D:/KSP_Dev/bdELE'; DIRS=[H+'/mod/ELEAmphib',R+'/BDArmoryAvionics/GameData/BDArmoryAvionics',R+'/BDArmory/Distribution/GameData/BDArmory']
+c=Craft('ELE Sirocco Assault Ship','Amphibious assault ship, 160 m, with one landing craft in her well. She moves herself from the runway to deep water when you launch. Throttle drives the propellers, A and D steer, B puts the engines astern. Action groups: 6 flood or drain the well, 7 stern gate, 8 deck doors. The two deck lifts are worked by right-click.','32,28,160',5.6)
+T_=open(H+'/mod/ELEAmphib/Parts/Amphib.cfg').read(); COM=[float(q) for q in re.search(r'CoMOffset = (.*)',T_)[1].split(',')]; MASS=float(re.search(r'\tmass = (.*)',T_)[1])
+_w=[(MASS,(COM[0],COM[1],-COM[2])),(FUEL*.005,(0,COM[1],-COM[2]))]+[(8*MS,(COM[0],COM[1],-COM[2]))]*2; _m=sum(m for m,_ in _w)          # fuel and missiles weigh at the part's weight centre
+c.put('Ship',E+'Ship',(0,0,ZD),_m,com=(COM[0],COM[1],-COM[2])); c.P['Ship']['mods']=WM%(18000,3000)
+c.put('LC',E+'Craft',LC,LCM,parent='Ship',com=(0,-1.9,.2),); c.P['LC']['mods']='\tMODULE\n\t{\n\t\tname = ModuleELEShipyard\n\t\tisEnabled = True\n\t\tautoSea = False\n\t\tdone = True\n\t}\n';
+f=H+'/mod/Craft/ELE Sirocco Assault Ship.craft'; write(f,c.text()); M,g=c.total(); V,by,bz,bm=displacement(0)
+print(f'SHIP {len(c.P)} parts, {M:.0f} t; water moved at the planned waterline {V:.0f} t; weight centre x {g[0]:.3f} y {g[1]:.2f} z {g[2]:.2f}; lift centre y {by:.2f}; righting height {bz+bm-g[2]:.2f} m'); check(f,DIRS,V)
+d=2.0; T=FW+d; V2,b2,z2,m2=displacement(T); W=12*50*d*1.0; need=V2-M-W; print(f'FLOODED {d} m over the sill: draught {4.7+T:.1f} m, {W:.0f} t in the well, {need:.0f} t of ballast of {6*1600} t; {need/100:.0f} s of pumping; righting height {z2+m2-g[2]:.2f} m; flight deck {ZD-T:.1f} m above the sea')
+c=Craft('ELE Sirocco Landing Craft','Landing craft, 24 m. Drive a tank on over the bow ramp (action group 1), brakes on, wait for "tied down". Throttle, A and D steer, B astern.','8,8,24',2.5); c.put('LC',E+'Craft',(0,0,0),LCM,com=(0,-1.9,.2)); f=H+'/mod/Craft/ELE Sirocco Landing Craft.craft'; write(f,c.text())
+z=float(np.interp(LCM,[boat_vol(q)[0] for q in np.linspace(-.9,.4,40)],np.linspace(-.9,.4,40))); print(f'BOAT {LCM:.0f} t floats {-z:.2f} m high of her loaded line; lift centre y {boat_vol(z)[1]:.2f}, weight y -1.90; with 60 t at y {(boat_vol(0)[1]*120+1.9*60)/60:.2f} she lies level'); check(f,DIRS,LCM)

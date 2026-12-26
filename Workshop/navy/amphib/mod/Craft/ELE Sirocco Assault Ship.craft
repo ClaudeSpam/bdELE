@@ -1,0 +1,77 @@
+ship = ELE Sirocco Assault Ship
+version = 1.12.5
+description = Amphibious assault ship, 160 m, with one landing craft in her well. She moves herself from the runway to deep water when you launch. Throttle drives the propellers, A and D steer, B puts the engines astern. Action groups: 6 flood or drain the well, 7 stern gate, 8 deck doors. The two deck lifts are worked by right-click.
+type = SPH
+size = 32,28,160
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.AmpShip_4210000001
+	partName = Part
+	pos = 0,14.6,0
+	attPos = 0,0,0
+	attPos0 = 0,14.6,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.AmpCraft_4210000002
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 18000
+		gunRange = 3000
+		maxMissilesOnTarget = 2
+	}
+}
+PART
+{
+	part = ELE.AmpCraft_4210000002
+	partName = Part
+	pos = 0,7.18,-56
+	attPos = 0,0,0
+	attPos0 = 0,7.18,-56
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.AmpShip_4210000001
+	MODULE
+	{
+		name = ModuleELEShipyard
+		isEnabled = True
+		autoSea = False
+		done = True
+	}
+}

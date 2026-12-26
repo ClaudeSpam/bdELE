@@ -1,0 +1,105 @@
+using System; using System.Collections.Generic; using System.Diagnostics; using System.IO; using System.Linq; using ELEFleet.Core;
+static class T
+{
+    static int bad, good; static void Ok(bool c, string what) { if (c) good++; else bad++; Console.WriteLine((c ? "ok   " : "FAIL ") + what); }
+    // a planet of noise: about 60 % sea, continents, islands, a wall of land with one strait, a closed lake
+    static double Ground(double lat, double lon)
+    {
+        double a = lat * Nav.D2R, o = lon * Nav.D2R, x = Math.Cos(a) * Math.Cos(o), y = Math.Cos(a) * Math.Sin(o), z = Math.Sin(a);
+        double h = -300 + 900 * (Math.Sin(3 * x + 1) * Math.Cos(4 * y) + .6 * Math.Sin(5 * z + 2 * x) + .3 * Math.Sin(13 * y + 7 * z) * Math.Cos(11 * x) + .1 * Math.Sin(40 * x) * Math.Sin(37 * y + 20 * z));
+        if (Math.Abs(lon - 20) < 1.5 && Math.Abs(lat) < 50) h = Math.Abs(lat - 10) < 1.6 ? -80 : 500; if (Nav.Dist(new Geo(lat, lon), new Geo(-20, 100)) < 60000) h = 400; if (Nav.Dist(new Geo(lat, lon), new Geo(-20, 100)) < 25000) h = -200; return h;
+    }
+    static ShipClass C(string n, Role r, bool civ, double len, double cr, double fl, double st, double ad, double sh) => new ShipClass { craft = n, name = n, role = r, civil = civ, length = len, cruise = cr, flank = fl, strength = st, airDefence = ad, antiShip = sh };
+    static SeaGrid grid; static List<Geo> coasts;
+    static World Make(double traffic = 24)
+    {
+        var w = new World { grid = grid, sync = true, player = "Blue" }; foreach (var c in new[] { C("DD", Role.Destroyer, false, 84, 9, 16, 10, 8, 6), C("CV", Role.Carrier, false, 220, 9, 15, 30, 10, 12), C("SS", Role.Submarine, false, 73, 7, 12, 7, 0, 7), C("Box", Role.Container, true, 170, 8, 11, 3, 0, 0), C("Tank", Role.Tanker, true, 150, 7, 9, 3, 0, 0) }) w.classes[c.craft] = c;
+        w.teams["Blue"] = "A"; w.teams["Red"] = "B"; var pts = coasts ??= grid.Coasts(12, 25, new Geo[0]); for (int i = 0; i < pts.Count; i++) w.ports.Add(new Port { name = "P" + i, pos = pts[i], faction = i < 2 ? "Blue" : i < 4 ? "Red" : "", civil = i >= 4 }); w.set.traffic = (int)traffic; return w;
+    }
+    static void Main(string[] args)
+    {
+        string part = args.Length > 0 ? args[0] : "all"; bool Do(string q) => part == "all" || part == q;
+        // chart
+        var sw = Stopwatch.StartNew(); var mk = new SeaGrid.Maker(Ground); int bites = 0; while (!mk.Work(3)) bites++; grid = mk.grid; grid.mark = SeaGrid.Mark(Ground); Console.WriteLine($"     chart: {mk.samples} ground samples in {bites} bites, {sw.ElapsedMilliseconds} ms");
+        if (Do("chart")) {
+        string f = Path.Combine(Path.GetTempPath(), "elefleet_test", "g.bin"); grid.Save(f); var g2 = SeaGrid.Load(f, grid.mark); Ok(g2 != null && g2.alt.SequenceEqual(grid.alt), "chart file reads back the same"); Ok(SeaGrid.Load(f, 5) == null, "chart of another planet is refused"); File.WriteAllBytes(f, new byte[100]); Ok(SeaGrid.Load(f, grid.mark) == null, "broken chart file is refused");
+        double sea = grid.Main(25).Count(b => b) / (double)(SeaGrid.W * SeaGrid.H); Console.WriteLine($"     open sea {sea:P0}");
+        // harbour: the real plan of the naval base; offsets in metres from KSC
+        var plan = File.ReadAllLines(@"D:\KSP_Dev\bdELE\BDArmoryAvionics\GameData\BDArmoryAvionics\Harbour\Base\Base.cfg").Select(l => l.Trim()).Where(l => l.StartsWith("berth ") || l.StartsWith("berth=")).Select(l => l.Substring(l.IndexOf('=') + 1).Split(',').Select(q => q.Trim()).ToArray()).ToList(); double Num(string q) => double.Parse(q, System.Globalization.CultureInfo.InvariantCulture); var ksc = new Geo(-.05, -74.6);
+        foreach (double head in new[] { 0.0, 90, 200 }) { Geo Put(string[] q) => Nav.Slot(ksc, head, new V2(Num(q[2]), Num(q[3]))); var gates = plan.Where(q => q[1] == "SeaGate").ToList(); var at = gates.Select(Put).ToList(); var spots = plan.Where(q => q[1] != "SeaGate" && q[1] != "Helipad" && q[1] != "Spawn").ToList(); Ok(spots.Count == 7 && gates.Count == 7 && spots.All(q => { int i = Nav.Gate(Put(q), at); return Math.Abs(Num(gates[i][2]) - Num(q[2])) < 1 && Math.Abs(Nav.Turn(head, Nav.Bearing(Put(q), at[i]))) < 1; }), $"all 7 berths use the gate straight ahead, base facing {head:0}");
+            Ok(!spots.Any(a => spots.Any(b => a != b && Nav.InLane(Put(a), head, Put(b), 25, -400, 900))), "no berth lies in the fairway of another"); }
+        Ok(Nav.Gate(ksc, new Geo[0]) == -1 && Nav.Gate(ksc, new[] { ksc }) == 0, "harbour without a gate, harbour with one");
+        // navigation
+        var rnd = new Random(4); bool nav = true; for (int i = 0; i < 2000; i++) { var a = new Geo(rnd.NextDouble() * 160 - 80, rnd.NextDouble() * 360 - 180); double b = rnd.NextDouble() * 360, d = rnd.NextDouble() * 900000 + 10; var q = Nav.Go(a, b, d); if (Math.Abs(Nav.Dist(a, q) - d) > .01 || Math.Abs(Nav.Turn(Nav.Bearing(a, q), b)) > .01) nav = false; } Ok(nav, "bearing, distance and position agree");
+        // routes
+        var main = Enumerable.Range(0, SeaGrid.W * SeaGrid.H).Where(i => grid.Main(25)[i]).ToList(); int none = 0, dry = 0, shortest = 0; double worst = 0, sum = 0, ratio = 0; int n = 150;
+        var pairs = Enumerable.Range(0, n).Select(_ => (SeaGrid.Mid(main[rnd.Next(main.Count)]), SeaGrid.Mid(main[rnd.Next(main.Count)]))).ToList(); object key = new object(); foreach (var (a, b) in pairs.Take(20)) { sw.Restart(); grid.Route(a, b, 25); sum += sw.Elapsed.TotalMilliseconds; worst = Math.Max(worst, sw.Elapsed.TotalMilliseconds); }
+        System.Threading.Tasks.Parallel.ForEach(pairs, new System.Threading.Tasks.ParallelOptions { MaxDegreeOfParallelism = 3 }, q => { var (a, b) = q; var r = grid.Route(a, b, 25); if (r == null) { lock (key) none++; return; } int dr = 0; var t = new Track(r, 0, 10); for (double s = 0; s < t.Length; s += 400) { var p = t.Pos(s); if (Ground(p.lat, p.lon) > -15) dr++; } lock (key) { dry += dr; if (t.Length < Nav.Dist(a, b) - 1) shortest++; ratio += t.Length / Math.Max(1, Nav.Dist(a, b)); if (Nav.Dist(t.End, b) > 1) none++; } });
+        Ok(none == 0, "a route between any two places of the same sea"); Ok(dry == 0, $"no route crosses land or shoals ({dry} bad points)"); Ok(shortest == 0, "no route is shorter than the great circle"); Console.WriteLine($"     route: mean {sum / 20:0} ms, worst {worst:0} ms (in another thread), length x{ratio / n:0.00} of the direct line");
+        var st = grid.Route(new Geo(10, 15), new Geo(10, 26), 25); Console.WriteLine($"     strait route {(st == null ? "none" : string.Join(" / ", st))}"); grid.Nearest(new Geo(-20, 100), 25, 300000, out var lake); Ok(Nav.Dist(lake, new Geo(-20, 100)) > 50000, "a closed lake is not part of the sea"); Ok(grid.Nearest(new Geo(10, 179.9), 25, 400000, out var e1) && grid.Route(e1, Nav.Go(e1, 90, 100), 25) != null, "date line");
+        { Geo a = default, b = default; bool ok = grid.Nearest(new Geo(0, 178), 25, 300000, out a) && grid.Nearest(new Geo(0, -178), 25, 300000, out b); var r = ok ? grid.Route(a, b, 25) : null; Ok(r != null && new Track(r, 0, 1).Length < 3 * Nav.Dist(a, b) + 200000, "routes cross the date line"); }
+        // track
+        { var t = new Track(new List<Geo> { new Geo(0, 0), new Geo(0, 10), new Geo(10, 10) }, 1000, 10); Ok(Math.Abs(Nav.Dist(t.Pos(t.S(2000)), new Geo(0, 0)) - 10000) < 1 && t.S(0) == 0 && Nav.Dist(t.Pos(t.S(1e9)), t.End) < 1, "place on the way is a function of time"); Ok(Math.Abs(t.Course(5) - 90) < .1 && (t.Course(t.Length - 5) < .1 || t.Course(t.Length - 5) > 359.9), "course on the way"); double s = t.Project(Nav.Go(t.Pos(40000), 0, 300), 38000); Ok(Math.Abs(s - 40000) <= 200, "a real ship finds her place on the way"); t.Sync(s, 5000, 12); Ok(Math.Abs(t.S(5010) - s - 120) < .1, "way goes on from a real ship's place"); }
+        }
+        if (Do("sail")) {
+        bool apart = true; foreach (Shape sh in Enum.GetValues(typeof(Shape))) for (int k = 2; k <= 14; k++) { var h = Enumerable.Range(0, k).Select(i => new Formation.Hull { escort = i > 1 && i % 5 != 4 || sh != Shape.Convoy && i == 1, sub = i > 1 && i % 5 == 4, length = i < 2 ? 220 : 84 }).ToArray(); var s = Formation.Slots(sh, h, 350); for (int i = 0; i < k; i++) for (int j = 0; j < i; j++) if ((s[i] - s[j]).Len < 250) { apart = false; Console.WriteLine($"     {sh} {k}: {i},{j} {(s[i] - s[j]).Len:0} m"); } } Ok(apart, "slots of every shape lie at least 250 m apart, 2 to 14 ships");
+        foreach (Shape sh in Enum.GetValues(typeof(Shape))) Sail(sh, 7, false); Sail(Shape.Screen, 7, true); Sail(Shape.Screen, 5, false, lose: true); Meet();
+        { double s = 0; for (int i = 0; i < 10; i++) s += Formation.ZigZag(i * 180 + 5); Ok(s == 0, "zig-zag keeps the base course"); }
+        // fire control
+        { var guns = Enumerable.Range(0, 4).Select(i => new Fire.Gun { id = i, pos = new V2(i * 500, 0), range = 30000, power = 6 }).ToList(); var aims = Enumerable.Range(0, 3).Select(i => new Fire.Aim { id = 10 + i, pos = new V2(i * 800, 15000), worth = 10, defence = i == 1 ? 15 : 4 }).ToList(); var o = Fire.Share(guns, aims); Ok(o.Count == 4 && o.Values.Select(s => s.target).Distinct().Count() == 3, "every target gets a ship"); Ok(o.Values.Count(s => s.target == 11) == 2 && o.Values.First(s => s.target == 11).salvo > o.Values.First(s => s.target == 10).salvo, "the best defended one gets two and bigger salvoes"); aims.Add(new Fire.Aim { id = 99, pos = new V2(0, 90000), worth = 100 }); Ok(Fire.Share(guns, aims).Values.All(s => s.target != 99), "nobody shoots out of range"); var again = Fire.Share(guns, aims, o); Ok(again.All(k => o[k.Key].target == k.Value.target), "targets stay with their ships"); Ok(Fire.Sector(new[] { new V2(0, 0), new V2(0, 900), new V2(900, 0), new V2(0, -900) }, default, new V2(9000, 500)) == 2, "air defence by sector"); }
+        }
+        if (Do("battle")) Battles(); if (Do("life")) Life(); if (Do("orders")) Orders();
+        Console.WriteLine($"{part}: {good} ok, {bad} failed, {Process.GetCurrentProcess().TotalProcessorTime.TotalSeconds:0} s of processor"); Environment.Exit(bad);
+    }
+
+    class Hull { public V2 p; public double h, v, max; }
+    static void Sail(Shape sh, int k, bool turn, bool lose = false)
+    {
+        var rnd = new Random(7); var hl = Enumerable.Range(0, k).Select(i => new Formation.Hull { escort = i > 0 && sh != Shape.Convoy || i > 3, length = i == 0 ? 220 : 84 }).ToList(); var s = Enumerable.Range(0, k).Select(i => new Hull { p = i == 0 ? default : new V2((i % 4) * 500 - 900, -(i / 4) * 450 - 500), h = rnd.Next(-40, 40), max = i == 0 ? 13 : 16 }).ToList();
+        var slots = Formation.Slots(sh, hl, 350); double course = 0, speed = 8, near = 1e9, inside = 0; V2[] At() { return s.Select(q => q.p - s[0].p).ToArray(); } void Re() { slots = Formation.Slots(sh, hl, 350); V2 f = V2.Head(course), r = V2.Head(course + 90); Formation.Reform(slots, hl, At().Select(q => new V2(V2.Dot(q, r), V2.Dot(q, f))).ToList()); } Re(); int end = turn ? 5400 : 3600;
+        for (int t = 0; t < end; t++)
+        {
+            if (turn && t == 2000) { course = 90; Re(); } if (lose && t == 1500) { s.RemoveAt(2); hl.RemoveAt(2); s.RemoveAt(2); hl.RemoveAt(2); Re(); } inside = 0;
+            var want = new (double h, double v)[s.Count];
+            for (int i = 0; i < s.Count; i++)
+            {
+                double h = course, v = speed; if (i > 0) { V2 at = s[0].p + V2.Head(s[0].h) * slots[i].y + V2.Head(s[0].h + 90) * slots[i].x; Formation.Keep(s[i].p, at, s[0].h, s[0].v, s[i].max, out h, out v); inside = Math.Max(inside, (at - s[i].p).Len); var o = s.Where((q, j) => j != i).Select((q, j) => new Formation.Other { pos = q.p, vel = V2.Head(q.h) * q.v, room = (q == s[0] ? 110 : 42) + 40, standsOn = q == s[0] }).ToList(); Formation.Avoid(s[i].p, o, 82, ref h, ref v); } want[i] = (h, v);
+            }
+            for (int i = 0; i < s.Count; i++) { var q = s[i]; double d = Nav.Turn(q.h, want[i].h); q.h = Nav.Norm(q.h + Math.Max(-1.0, Math.Min(1.0, d)) * Math.Min(1, q.v / 6)); q.v += Math.Max(-.08, Math.Min(.06, want[i].v - q.v)); q.p += V2.Head(q.h) * q.v; }
+            if (t > 60) for (int i = 0; i < s.Count; i++) for (int j = 0; j < i; j++) near = Math.Min(near, (s[i].p - s[j].p).Len);
+        }
+        Ok(inside < 90 && near > 110, $"{sh} of {k}{(turn ? ", turn of 90 degrees" : lose ? ", two lost on the way" : "")}: all in station within {inside:0} m, never nearer than {near:0} m");
+    }
+    static void Meet()
+    {
+        double worst = 1e9; for (int c = 30; c <= 330; c += 15) { var a = new Hull { p = default, h = 0, v = 9, max = 15 }; var m = V2.Head(0) * 3000; var b = new Hull { h = c, v = 9, p = m - V2.Head(c) * 3000 }; for (int t = 0; t < 900; t++) { foreach (var (x, y, w) in new[] { (a, b, 0.0), (b, a, (double)c) }) { double h = w, v = 9; Formation.Avoid(x.p, new[] { new Formation.Other { pos = y.p, vel = V2.Head(y.h) * y.v, room = 100 } }, 100, ref h, ref v); x.h = Nav.Norm(x.h + Math.Max(-1, Math.Min(1, Nav.Turn(x.h, h)))); x.v += Math.Max(-.08, Math.Min(.06, v - x.v)); } a.p += V2.Head(a.h) * a.v; b.p += V2.Head(b.h) * b.v; worst = Math.Min(worst, (a.p - b.p).Len); } } Ok(worst > 120, $"two ships on crossing courses always clear each other (nearest {worst:0} m)");
+    }
+    static (double a, double b, double left) Fight(int na, string ca, int nb, string cb, int runs = 200)
+    {
+        double wa = 0, wb = 0, left = 0; for (int r = 0; r < runs; r++) { var w = Make(0); for (int i = 0; i < r * 3; i++) w.Rnd(); var p = w.ports[5].Sea(grid, 25); Ship[] S(int n, string c) => Enumerable.Range(0, n).Select(_ => w.New(w.classes[c])).ToArray(); var a = w.Add("a", "Blue", false, p, S(na, ca)); var b = w.Add("b", "Red", w.classes[cb].civil, Nav.Go(p, 90, 5000), S(nb, cb)); a.next = b.next = 1e18; w.nextFill = 1e18; w.last = 0; w.Tick(6000); double la = a.ships.Count, lb = b.ships.Count; if (lb < nb && la == na || lb / nb < la / na) wa++; else if (la / na < lb / nb) wb++; left += la; } return (wa / runs, wb / runs, left / runs);
+    }
+    static void Battles()
+    {
+        var e = Fight(3, "DD", 3, "DD"); Console.WriteLine($"     3 against 3 destroyers: {e.a:P0} / {e.b:P0}, {e.left:0.0} of the first side left"); Ok(Math.Abs(e.a - e.b) < .15, "even fight is even"); var o = Fight(4, "DD", 1, "DD"); Console.WriteLine($"     4 against 1: {o.a:P0} / {o.b:P0}, left {o.left:0.0}"); Ok(o.a > .8 && o.b < .05, "four beat one"); var m = Fight(1, "DD", 1, "Box"); Ok(m.a > .95 && m.left == 1, "a merchant has no chance against a destroyer"); var s = Fight(1, "SS", 3, "DD"); Console.WriteLine($"     submarine against 3 destroyers: {s.a:P0} / {s.b:P0}");
+        var w = Make(0); w.nextFill = 1e18; var p = w.ports[5].Sea(grid, 25); var x = w.Add("x", "Blue", false, p, w.New(w.classes["DD"])); var y = w.Add("y", "Red", false, Nav.Go(p, 90, 5000), w.New(w.classes["DD"])); x.next = y.next = 1e18; x.roe = Roe.Return; y.roe = Roe.Hold; w.last = 0; w.Tick(9000); Ok(x.ships[0].hp == 1 && y.ships[0].hp == 1, "return fire and hold fire do not start a battle"); y.roe = Roe.Free; w.Tick(18000); Ok(x.ships.Count == 0 || x.ships[0].ammo < 1, "return fire answers");
+    }
+    static string Dump(World w) { var b = new Bag("W"); w.Save(b); var s = new System.Text.StringBuilder(); void P(Bag q) { s.Append(q.name).Append('{'); foreach (var v in q.vals) s.Append(v.Key).Append('=').Append(v.Value).Append(';'); foreach (var k in q.kids) P(k); s.Append('}'); } P(b); return s.ToString(); }
+    static World Copy(World w) { var b = new Bag("W"); w.Save(b); var o = Make(); o.Load(b); return o; }
+    static void Life()
+    {
+        var w = Make(); w.Tick(0); w.Tick(2); int ships = w.groups.Where(g => g.civil).Sum(g => g.ships.Count(s => s.c.civil)); Ok(ships == 24, $"traffic starts with the wanted number ({ships})"); Ok(w.groups.Count(g => !g.civil && g.faction == "Blue") == 3 && w.groups.Count(g => !g.civil && g.faction == "Red") == 3, "three fleets on each side"); Ok(w.groups.Count(g => g.track != null) > w.groups.Count / 2, "most are under way at once");
+        int dry = 0; var a = w; int sunk = 0; a.Sunk = (g, s, by) => sunk++; var sw = Stopwatch.StartNew(); int ticks = 0; for (double t = 60; t < World.Day * 30; t += 900) { a.Tick(t); ticks++; foreach (var g in a.groups) { var p = a.Where(g, t); if (Ground(p.lat, p.lon) > -15) dry++; } }
+        Ok(dry == 0, $"30 days at sea and nobody on land ({dry})"); int now = w.groups.Where(g => g.civil).Sum(g => g.ships.Count(s => s.c.civil)); Console.WriteLine($"     30 days: {sw.ElapsedMilliseconds} ms with routes for {ticks} steps, {sunk} ships sunk, {now} merchants, {w.groups.Count(g => !g.civil)} fleets, {w.routed} routes"); foreach (var l in w.log.Take(5)) Console.WriteLine("       " + l); Ok(now >= 15 && now <= 27, "losses are replaced"); Ok(w.groups.Select(g => g.id).Distinct().Count() == w.groups.Count, "numbers are unique");
+        var c = Copy(w); Ok(Dump(c) == Dump(w), "save and load give the same world"); double u = w.last; for (int i = 1; i < 400; i++) { w.Tick(u + i * 600); c.Tick(u + i * 600); } Ok(Dump(c) == Dump(w), "a loaded world goes on exactly like the first");
+        sw.Restart(); w.Tick(w.last + World.Day * 100); Console.WriteLine($"     100 days in one jump: {sw.ElapsedMilliseconds} ms"); w.Tick(w.last + 1); double last = w.last; w.Tick(last - 5000); Ok(w.last == last - 5000, "time may go back (revert)"); sw.Restart(); for (int i = 0; i < 20000; i++) w.Tick(w.last + 2); Console.WriteLine($"     ordinary step (every 2 s, {w.groups.Count} groups): {sw.Elapsed.TotalMilliseconds * 1000 / 20000:0} microseconds");
+    }
+    static void Orders()
+    {
+        var z = Make(6); z.Tick(0); z.Tick(1); var f = z.groups.First(g => !g.civil && g.faction == "Blue" && !g.ships.Any(s => s.c.Sub)); z.set.battles = false; grid.Nearest(Nav.Go(f.pos, 45, 90000), 25, 200000, out var goal); void Run(double sec) { for (double t = 0; t < sec; t += 300) z.Tick(z.last + 300); }
+        z.Give(f, Order.Move, z.last, new[] { goal }); Run(60000); Ok(f.order == Order.Station && Nav.Dist(f.pos, goal) < 10, "move order arrives and stays"); z.Give(f, Order.Patrol, z.last, new[] { goal }); Run(40000); Ok(f.order == Order.Patrol && f.track != null && Nav.Dist(f.pos, goal) < 60000, "patrol goes round and round"); var mer = z.groups.First(g => g.civil && g.track != null); z.Give(f, Order.Escort, z.last, target: mer.id); Run(400000); Ok(f.order == Order.Escort && Nav.Dist(z.Where(f, z.last), z.Where(mer, z.last)) < 7000, $"escort stays with her charge ({Nav.Dist(f.pos, mer.pos):0} m)"); z.groups.Remove(mer); Run(900); Ok(f.order == Order.Station, "escort ends with the convoy");
+        z.Give(f, Order.Blockade, z.last, port: "P2"); Run(900000); var red = z.Add("Trader", "Red", true, z.ports[8].Sea(grid, 25), z.New(z.classes["Box"])); red.auto = true; red.order = Order.Trade; z.Give(red, Order.Trade, z.last, port: "P2", auto: true); Run(40000); Ok(red.dest != "P2", "a merchant turns away from a blockaded port"); double hit = 0; z.Shell = (g, p, d) => hit += d; z.Give(f, Order.Strike, z.last, port: "P3"); foreach (var s in f.ships) s.ammo = 1; Run(900000); Ok(hit > 0, $"strike on a base does damage ({hit:0})"); Ok(f.InPort || f.order == Order.Return, "out of ammunition: goes home"); Run(World.Day * 40); Ok(f.InPort && f.ships.All(s => s.ammo > .99), "is supplied in port"); f.ships[0].hp = .5; f.ships[0].ammo = .3; double v = f.Cruise; Ok(v < 9 * .75, "a damaged ship slows the fleet"); 
+        var mine = z.Add("TF", "Blue", false, goal, new Ship { id = 9001, name = "My boat", own = true }); z.Give(mine, Order.Move, z.last, new[] { Nav.Go(goal, 0, 50000) }); Run(9000); Ok(Nav.Dist(mine.pos, goal) < 1, "craft of the player are never moved as numbers"); z.set.traffic = 6; var bg = Make(6); bg.sync = false; bg.Tick(0); bg.Tick(1); int waits = 0; while (bg.Pending > 0 && waits++ < 600) { System.Threading.Thread.Sleep(50); bg.Tick(bg.last + .1); } Ok(bg.Pending == 0 && bg.groups.Count(g => g.track != null) > 0, "routes come back from the other thread");
+        { var y = Make(0); y.Tick(0); var a = y.Add("TF A", "Blue", false, goal, y.New(y.classes.Values.First(c => !c.civil)), y.New(y.classes.Values.First(c => !c.civil)), y.New(y.classes.Values.First(c => !c.civil))); var b = y.Split(a, new[] { a.ships[2] }, "TF B", y.last); Ok(a.ships.Count == 2 && b.ships.Count == 1 && y.groups.Contains(b) && Nav.Dist(a.pos, b.pos) < 1, "a ship is detached"); Ok(y.Merge(b, a, y.last) && a.ships.Count == 3 && !y.groups.Contains(b), "and joins again"); b = y.Split(a, new[] { a.ships[2] }, "TF C", y.last); b.pos = Nav.Go(goal, 0, 60000); b.track = null; Ok(!y.Merge(b, a, y.last), "but not from 60 km away"); }
+        var none = Make(0); none.classes.Clear(); none.Tick(0); none.Tick(1); Ok(none.groups.Count == 0, "no ship mods installed: empty sea, no error"); var off = Make(); off.set.on = false; off.Tick(0); off.Tick(900); Ok(off.groups.Count == 0, "switched off: nothing happens"); var dead = Make(); dead.ports.Clear(); dead.Tick(0); dead.Tick(900); Ok(dead.groups.Count == 0, "no ports: no error");
+    }
+}

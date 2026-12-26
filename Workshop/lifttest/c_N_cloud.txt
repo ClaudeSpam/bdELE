@@ -1,0 +1,7 @@
+wait 2
+nuke big 3000 14 0 6 20
+shell 9000
+time 10800
+nuke night 2000 10 0 1 6 25
+fire Reckoning 25
+watch 170

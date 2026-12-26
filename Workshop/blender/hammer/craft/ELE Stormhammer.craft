@@ -1,0 +1,360 @@
+ship = ELE Stormhammer
+version = 1.12.5
+description = Swing-wing strike jet: carries a lot, flies low and fast. The wings swing back by themselves as you speed up. G is the gear, U the lights, B the brakes, action group 2 changes the wing mode (by speed, forward, back). To refuel in the air, fly close behind a tanker with its boom down and press TAKE ON FUEL on the port.
+type = SPH
+size = 12.5,4.2,15
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.HamBody_4200000001
+	partName = Part
+	pos = 0,1.6,3.28
+	attPos = 0,0,0
+	attPos0 = 0,1.6,3.28
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.HamWing_4200000002
+	link = ELE.HamWing_4200000003
+	link = ELE.HamFin_4200000004
+	link = ELE.HamFin_4200000005
+	link = ELE.HamStab_4200000006
+	link = ELE.HamStab_4200000007
+	link = ELE.HamGearR_4200000008
+	link = ELE.HamGearL_4200000009
+	link = ELE.HamGearN_4200000010
+	link = missileController_4200000011
+	link = bdPilotAI_4200000012
+	link = ELE.MerPort_4200000013
+}
+PART
+{
+	part = ELE.HamWing_4200000002
+	partName = Part
+	pos = 1.4,1.77,-0.45
+	attPos = 0,0,0
+	attPos0 = 1.4,1.77,-0.45
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamWing_4200000003
+	partName = Part
+	pos = -1.4,1.77,-0.45
+	attPos = 0,0,0
+	attPos0 = -1.4,1.77,-0.45
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamFin_4200000004
+	partName = Part
+	pos = 1.24,1.89,-4.55
+	attPos = 0,0,0
+	attPos0 = 1.24,1.89,-4.55
+	rot = 0.517145,0.482246,0.482246,0.517145
+	attRot = 0,0,0,1
+	attRot0 = 0.517145,0.482246,0.482246,0.517145
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamFin_4200000005
+	partName = Part
+	pos = -1.24,1.89,-4.55
+	attPos = 0,0,0
+	attPos0 = -1.24,1.89,-4.55
+	rot = 0.482246,0.517145,0.517145,0.482246
+	attRot = 0,0,0,1
+	attRot0 = 0.482246,0.517145,0.517145,0.482246
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamStab_4200000006
+	partName = Part
+	pos = 1.4,1.57,-5.65
+	attPos = 0,0,0
+	attPos0 = 1.4,1.57,-5.65
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamStab_4200000007
+	partName = Part
+	pos = -1.4,1.57,-5.65
+	attPos = 0,0,0
+	attPos0 = -1.4,1.57,-5.65
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamGearR_4200000008
+	partName = Part
+	pos = 1.02,1,-1.75
+	attPos = 0,0,0
+	attPos0 = 1.02,1,-1.75
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamGearL_4200000009
+	partName = Part
+	pos = -1.02,1,-1.75
+	attPos = 0,0,0
+	attPos0 = -1.02,1,-1.75
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.HamGearN_4200000010
+	partName = Part
+	pos = 0,1,3.1
+	attPos = 0,0,0
+	attPos0 = 0,1,3.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = missileController_4200000011
+	partName = Part
+	pos = 0,1.65,2.4
+	attPos = 0,0,0
+	attPos0 = 0,1.65,2.4
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = bdPilotAI_4200000012
+	partName = Part
+	pos = 0,1.65,2.1
+	attPos = 0,0,0
+	attPos0 = 0,1.65,2.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}
+PART
+{
+	part = ELE.MerPort_4200000013
+	partName = Part
+	pos = 0,2.41,0.6
+	attPos = 0,0,0
+	attPos0 = 0,2.41,0.6
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.HamBody_4200000001
+}

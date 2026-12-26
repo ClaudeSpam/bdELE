@@ -1,0 +1,108 @@
+[ELETest] flight ready
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+[ELETest] load spawned ELE Kestrel Armed 20 parts None
+[ELETest] load jet landed True parts 20
+[ELETest] load CHECK enemy made: PASS
+[ELETest] load   0 s: jet 2 m 2 m/s, None , enemy 16.8 km at 2501 m
+[ELETest] load   8 s: jet 1 m 4 m/s, TakeOff Taxiing to KSC, enemy 15.8 km at 1612 m
+[ELETest] load   16 s: jet 1 m 9 m/s, TakeOff Taxiing to KSC, enemy 14.4 km at 1469 m
+[ELETest] load   24 s: jet 1 m 3 m/s, TakeOff Taxiing to KSC, enemy 13.3 km at 1832 m
+[ELETest] load   32 s: jet 1 m 3 m/s, TakeOff Taxiing to KSC, enemy 12.5 km at 2404 m
+[ELETest] load   40 s: jet 1 m 56 m/s, TakeOff Taking off: rotate, enemy 12.0 km at 2658 m
+[ELETest] load   48 s: jet 107 m 74 m/s, TakeOff Taking off: climb, enemy 11.5 km at 2566 m
+[ELETest] load   56 s: jet 295 m 97 m/s, None Engaging ELE Kestrel Armed_1: closing, enemy 11.0 km at 2509 m
+[ELETest] load   64 s: jet 472 m 168 m/s, None Engaging ELE Kestrel Armed_1: closing, enemy 10.3 km at 2501 m
+[ELETest] load   72 s: jet 841 m 250 m/s, None Engaging ELE Kestrel Armed_1: closing, enemy 8.9 km at 2500 m
+[ELETest] load   80 s: jet 1258 m 329 m/s, None Engaging ELE Kestrel Armed_1: closing, enemy 6.8 km at 2501 m
+[ELETest] load   88 s: jet 1760 m 364 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 4.1 km at 2500 m
+[ELETest] load   96 s: jet 2253 m 338 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 1.6 km at 2501 m
+[ELETest] load   104 s: jet 2539 m 281 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 0.8 km at 2501 m
+[ELETest] load   112 s: jet 2462 m 224 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 0.5 km at 2501 m
+[ELETest] load   120 s: jet 2487 m 185 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 0.4 km at 2501 m
+[ELETest] load   128 s: jet 2497 m 183 m/s, None Engaging ELE Kestrel Armed_1: pure pursuit, enemy 0.5 km at 2500 m
+[ELETest] load   136 s: jet 2486 m 204 m/s, Land Landing KSC (rev): circuit 42 km to run, enemy 0.4 km at 2500 m
+[ELETest] load   144 s: jet 2487 m 206 m/s, Land Landing KSC (rev): circuit 41 km to run, enemy 0.3 km at 2500 m
+[ELETest] load   152 s: jet 2488 m 206 m/s, Land Landing KSC (rev): circuit 39 km to run, enemy 0.4 km at 2501 m
+[ELETest] load   160 s: jet 2488 m 199 m/s, Land Landing KSC (rev): circuit 38 km to run, enemy 0.5 km at 2501 m
+[ELETest] load   168 s: jet 2484 m 184 m/s, Land Landing KSC (rev): circuit 36 km to run, enemy 0.7 km at 2501 m
+[ELETest] load   176 s: jet 2412 m 182 m/s, Land Landing KSC (rev): circuit 35 km to run, enemy 0.6 km at 2501 m
+[ELETest] load   184 s: jet 2307 m 181 m/s, Land Landing KSC (rev): circuit 33 km to run, enemy 0.3 km at 2500 m
+[ELETest] load   193 s: jet 2193 m 180 m/s, Land Landing KSC (rev): circuit 31 km to run, enemy 0.8 km at 2500 m
+[ELETest] load   201 s: jet 2077 m 179 m/s, Land Landing KSC (rev): circuit 30 km to run, enemy 2.2 km at 2500 m
+[ELETest] load   209 s: jet 1962 m 177 m/s, Land Landing KSC (rev): circuit 28 km to run, enemy 4.3 km at 2501 m
+[ELETest] load   217 s: jet 1872 m 176 m/s, Land Landing KSC (rev): circuit 27 km to run, enemy 6.7 km at 2500 m
+[ELETest] load   225 s: jet 1793 m 176 m/s, Land Landing KSC (rev): circuit 26 km to run, enemy 9.4 km at 2501 m
+[ELETest] load   233 s: jet 1710 m 175 m/s, Land Landing KSC (rev): circuit 25 km to run, enemy 12.3 km at 2501 m
+[ELETest] load CHECK jet took off by itself: PASS
+[ELETest] load CHECK enemy shot down: FAIL
+[ELETest] load   home 1 s: 1619 m 174 m/s, Land Landing KSC (rev): circuit 24 km to run
+[ELETest] load   home 21 s: 1272 m 171 m/s, Land Landing KSC (rev): circuit 20 km to run
+[ELETest] load   home 41 s: 868 m 166 m/s, Land Landing KSC (rev): circuit 17 km to run
+[ELETest] load   home 61 s: 589 m 146 m/s, Land Landing KSC (rev): circuit 14 km to run
+[ELETest] load   home 81 s: 521 m 127 m/s, Land Landing KSC (rev): circuit 11 km to run
+[ELETest] load   home 101 s: 472 m 125 m/s, Land Landing KSC (rev): final 8.7 km
+[ELETest] load   home 121 s: 407 m 100 m/s, Land Landing KSC (rev): final 6.5 km
+[ELETest] load   home 141 s: 313 m 81 m/s, Land Landing KSC (rev): final 4.7 km
+[ELETest] load   home 161 s: 232 m 73 m/s, Land Landing KSC (rev): final 3.1 km
+[ELETest] load   home 181 s: 167 m 57 m/s, Land Landing KSC (rev): final 1.9 km
+[ELETest] load   home 201 s: 64 m 56 m/s, Land Landing KSC (rev): final 0.7 km
+[ELETest] crate DECOUPLE ELE.FtrStab
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <0a34c3190efb4094961a928af8da5e99>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.Die_Patch2 (Part ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode (System.Single offset) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode () [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.HandleCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.CheckCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.SolidCraft+Patch_Hit.Prefix (Part __instance, UnityEngine.Collision c) [0x00000] in <1318fd6e6df04ee5a5bd1269ab0d3f7d>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+[ELETest] crate DECOUPLE ELE.FtrStab
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <0a34c3190efb4094961a928af8da5e99>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.Die_Patch2 (Part ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode (System.Single offset) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode () [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.HandleCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.CheckCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.SolidCraft+Patch_Hit.Prefix (Part __instance, UnityEngine.Collision c) [0x00000] in <1318fd6e6df04ee5a5bd1269ab0d3f7d>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+[ELETest] crate DECOUPLE ELE.FtrFin
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <0a34c3190efb4094961a928af8da5e99>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.Die_Patch2 (Part ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode (System.Single offset) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode () [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.HandleCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.CheckCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.SolidCraft+Patch_Hit.Prefix (Part __instance, UnityEngine.Collision c) [0x00000] in <1318fd6e6df04ee5a5bd1269ab0d3f7d>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+[ELETest] crate DECOUPLE ELE.FtrFin
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <0a34c3190efb4094961a928af8da5e99>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.Die_Patch2 (Part ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode (System.Single offset) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.explode () [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.HandleCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.CheckCollision (UnityEngine.Collision c) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.SolidCraft+Patch_Hit.Prefix (Part __instance, UnityEngine.Collision c) [0x00000] in <1318fd6e6df04ee5a5bd1269ab0d3f7d>:0 
+  at Part.Part.OnCollisionEnter_Patch1 (Part , UnityEngine.Collision ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+[ELETest] load   home 221 s: 1 m 32 m/s, Land Landing KSC (rev): flare 
+[ELETest] load CHECK jet came home and stopped: PASS
+[ELETest] load parts 11
+[ELETest] ALLDONE

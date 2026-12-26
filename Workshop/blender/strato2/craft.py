@@ -1,0 +1,5 @@
+import sys,os; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H,H+'/../truck']; from rigs import block; import math; r2=math.sqrt(.5)
+T='Strategic airlifter in one part. Action groups: 1 ramp, 2 tie down what stands in the hold, 3 let it go, 4 VERTICAL TAKE-OFF, 5 VERTICAL LANDING (where it is, or at your target), 6 HOVER, 7 the cranes load every pallet within 45 m, 8 mass drop, 9 side doors, 0 kneel to load. Hovering: W S A D moves, Q E turns, the throttle keys go up and down. After a vertical take-off it speeds up on its own and hands over to the autopilot. Everything else is in the right-click menu. G gear, U lights, B brakes.'
+o=f'ship = ELE Stratolifter 2\nversion = 1.12.5\ndescription = {T}\ntype = SPH\nsize = 100,24,104\nsteamPublishedFileId = 0\npersistentId = 0\nrot = 0,0,0,1\nmissionFlag = Squad/Flags/default\nvesselType = Plane\n'
+for d in sys.argv[1:]: open(d+'/ELE Stratolifter 2.craft','w',newline='\n').write(o+block(4200000001,'ELE.Strato2',(0,6.55,0),(r2,0,0,r2)))
+print('craft ok')

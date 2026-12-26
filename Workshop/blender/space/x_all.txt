@@ -1,0 +1,18 @@
+00:02.703  blend            | Read blend: "D:\KSP_Dev\blender\space\Lifter.blend"
+EXPORT Lifter 47132 triangles, largest mesh 16702 corners, movers 18 2753 KB
+00:02.922  blend            | Read blend: "D:\KSP_Dev\blender\space\Eye.blend"
+EXPORT Eye 24080 triangles, largest mesh 20162 corners, movers 13 1809 KB
+00:03.125  blend            | Read blend: "D:\KSP_Dev\blender\space\Radar.blend"
+EXPORT Radar 22960 triangles, largest mesh 18388 corners, movers 17 1944 KB
+00:03.266  blend            | Read blend: "D:\KSP_Dev\blender\space\Relay.blend"
+CLOTH 10874 height folded 2.70, radius open 2.61
+EXPORT Relay 33244 triangles, largest mesh 12954 corners, movers 18 2558 KB
+00:03.531  blend            | Read blend: "D:\KSP_Dev\blender\space\Nav.blend"
+EXPORT Nav 34128 triangles, largest mesh 20616 corners, movers 12 2616 KB
+00:03.672  blend            | Read blend: "D:\KSP_Dev\blender\space\Watch.blend"
+EXPORT Watch 23036 triangles, largest mesh 14483 corners, movers 15 1796 KB
+00:03.844  blend            | Read blend: "D:\KSP_Dev\blender\space\Scout.blend"
+EXPORT Scout 16000 triangles, largest mesh 20474 corners, movers 10 1335 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,12 @@
+[ELETest] flight ready
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+[ELETest] load spawned ELE Kestrel Armed 20 parts None
+[ELETest] load Iron Pact: flag ELEFactions/Flags/IronPact suit ELE_pilotPact_Male ELEFactions/Suits/pilotPact
+[ELETest] load CHECK Iron Pact pilot has the suit: PASS
+[ELETest] load CHECK texture is there: PASS
+[ELETest] load CHECK steps out: PASS
+[ELETest] load Kerbin Republic: flag ELEFactions/Flags/KerbinRepublic suit ELE_pilot_Male ELEUniforms/Suits/pilotSuit
+[ELETest] load CHECK Kerbin Republic pilot has the suit: PASS
+[ELETest] load CHECK texture is there: PASS
+[ELETest] load CHECK steps out: PASS
+[ELETest] ALLDONE

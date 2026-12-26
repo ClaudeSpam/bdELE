@@ -1,0 +1,22 @@
+[ELETest] flight ready
+[ELETest] load drive ELE Munitions Loader: top 24.0 m/s, went 149 m, turned 145 deg, most lean 8.1 deg, speed after braking 0.0, parts 11 -> 11
+[ELETest] load CHECK drives and stops ELE Munitions Loader: PASS
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+[ELETest] load spawned BDA - Test Plane - AA 70 parts None
+[ELETest] load unload before saving: Unloading 1
+[ELETest] load ui 0.0: Unloading AIM-120 AMRAAM Missile
+[ELETest] load ui took 6.1 s, moved 1, status Ready, stock 2 bahaMk82Bomb, 3 bahaAim120, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaAim120, bahaAim120, -, bahaAim120
+[ELETest] load CHECK unloaded: PASS
+[ELETest] load saved, 2 craft
+[ELETest] flight ready
+[ELETest] load after reload: ELE Munitions Loader stock 2 bahaMk82Bomb, 3 bahaAim120, 1 bahaAim9 | BDA - Test Plane - AA: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaAim120, bahaAim120, -, bahaAim120
+[ELETest] load CHECK empty pylon kept through save: PASS
+[ELETest] load fill after reload: Loading 1
+[ELETest] load back 0.0: Loading AIM-120 AMRAAM Missile
+[ELETest] load back took 6.3 s, moved 1, status Ready, stock 2 bahaMk82Bomb, 2 bahaAim120, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaAim120, bahaAim120, bahaAim120, bahaAim120
+[ELETest] load CHECK filled after reload: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] load drive ELE Warhaul Reload Crane: top 24.9 m/s, went 275 m, turned 70 deg, most lean 4.7 deg, speed after braking 0.0, parts 13 -> 13
+[ELETest] load CHECK drives and stops ELE Warhaul Reload Crane: PASS
+[ELETest] ALLDONE

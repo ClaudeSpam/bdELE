@@ -1,0 +1,2 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready

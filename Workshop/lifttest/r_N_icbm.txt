@@ -1,0 +1,62 @@
+other game running: D:\KSP_Dev\KSP_Retooled2\KSP_x64.exe
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Reckoning Launch Site
+[LT] craft ELE Reckoning Launch Site parts 3 mass 48 control True: ELE.ReckoningStand, ELE.Reckoning
+[LT] state lean 0.1 speed 0.00 height 0.0 parts 3 PRELAUNCH
+[LT] shot nuke_site
+[LT] fire Reckoning at 80 km, warhead Nuke, standoff 14142 m, mass 34.00
+[LT] t0 plane roll 90 69 m 2 parts [Reckoning alt 79 agl 10 speed 3 to go 79.58 km Boost]
+[LT] shot nuke_Reckoning_away
+[LT] t5 plane roll 90 69 m 2 parts [Reckoning alt 388 agl 319 speed 122 to go 79.57 km Boost]
+[LT] t10 plane roll 90 69 m 2 parts [Reckoning alt 1275 agl 1210 speed 240 to go 79.44 km Boost]
+[LT] t15 plane roll 90 69 m 2 parts [Reckoning alt 2684 agl 2619 speed 357 to go 79.05 km Boost]
+[LT] t20 plane roll 90 69 m 2 parts [Reckoning alt 4556 agl 4491 speed 472 to go 78.32 km Boost]
+[LT] first stage dropped at 20.1 s, alt 4581, speed 473, mass 34.0
+[LT] shot nuke_Reckoning_stage
+[LT] t25 plane roll 90 69 m 2 parts [Reckoning alt 6613 agl 6540 speed 498 to go 77.33 km Cruise]
+[LT] t30 plane roll 90 69 m 2 parts [Reckoning alt 8675 agl 8531 speed 521 to go 76.14 km Cruise]
+[LT] t35 plane roll 90 69 m 2 parts [Reckoning alt 10685 agl 10489 speed 528 to go 74.81 km Cruise]
+[LT] t40 plane roll 90 69 m 2 parts [Reckoning alt 12611 agl 12370 speed 529 to go 73.41 km Cruise]
+[LT] t45 plane roll 90 69 m 2 parts [Reckoning alt 14445 agl 14275 speed 524 to go 71.98 km Cruise]
+[LT] t50 plane roll 90 69 m 2 parts [Reckoning alt 16165 agl 15913 speed 514 to go 70.53 km Cruise]
+[LT] t55 plane roll 90 69 m 2 parts [Reckoning alt 17753 agl 17466 speed 502 to go 69.06 km Cruise]
+[LT] t60 plane roll 90 69 m 2 parts [Reckoning alt 19195 agl 18927 speed 488 to go 67.58 km Cruise]
+[LT] t65 plane roll 90 69 m 2 parts [Reckoning alt 20481 agl 20170 speed 476 to go 66.07 km Cruise]
+[LT] t70 plane roll 90 69 m 2 parts [Reckoning alt 21609 agl 21343 speed 465 to go 64.53 km Cruise]
+[LT] t75 plane roll 90 69 m 2 parts [Reckoning alt 22577 agl 22214 speed 456 to go 62.95 km Cruise]
+[LT] t80 plane roll 90 69 m 2 parts [Reckoning alt 23384 agl 22915 speed 449 to go 61.32 km Cruise]
+[LT] t85 plane roll 90 69 m 2 parts [Reckoning alt 24019 agl 23330 speed 434 to go 59.65 km PostThrust]
+[LT] t90 plane roll 90 69 m 2 parts [Reckoning alt 24457 agl 23717 speed 421 to go 57.95 km PostThrust]
+[LT] t95 plane roll 90 69 m 2 parts [Reckoning alt 24701 agl 23958 speed 411 to go 56.20 km PostThrust]
+[LT] t100 plane roll 90 69 m 2 parts [Reckoning alt 24752 agl 23990 speed 404 to go 54.42 km PostThrust]
+[LT] t105 plane roll 90 69 m 2 parts [Reckoning alt 24609 agl 23833 speed 403 to go 52.57 km PostThrust]
+[LT] t110 plane roll 90 69 m 2 parts [Reckoning alt 24275 agl 23470 speed 407 to go 50.66 km PostThrust]
+[LT] t115 plane roll 90 69 m 2 parts [Reckoning alt 23748 agl 22939 speed 416 to go 48.67 km PostThrust]
+[LT] t120 plane roll 90 69 m 2 parts [Reckoning alt 23030 agl 22133 speed 428 to go 46.59 km PostThrust]
+[LT] t125 plane roll 90 69 m 2 parts [Reckoning alt 22126 agl 21238 speed 442 to go 44.43 km PostThrust]
+[LT] t130 plane roll 90 69 m 2 parts [Reckoning alt 21049 agl 20042 speed 458 to go 42.18 km PostThrust]
+[LT] t135 plane roll 90 69 m 2 parts [Reckoning alt 19818 agl 18178 speed 474 to go 39.85 km PostThrust]
+[LT] t140 plane roll 90 69 m 2 parts [Reckoning alt 18464 agl 15213 speed 488 to go 37.45 km PostThrust]
+[LT] t145 plane roll 90 69 m 2 parts [Reckoning alt 17029 agl 13519 speed 498 to go 35.00 km PostThrust]
+[LT] t150 plane roll 90 69 m 2 parts [Reckoning alt 15567 agl 10791 speed 503 to go 32.52 km PostThrust]
+[LT] t155 plane roll 90 69 m 2 parts [Reckoning alt 14138 agl 9169 speed 502 to go 30.04 km PostThrust]
+[LT] t160 plane roll 90 69 m 2 parts [Reckoning alt 12789 agl 8076 speed 498 to go 27.55 km PostThrust]
+[LT] t165 plane roll 90 69 m 2 parts [Reckoning alt 11550 agl 9410 speed 492 to go 25.08 km PostThrust]
+[LT] t170 plane roll 90 69 m 2 parts [Reckoning alt 10428 agl 8896 speed 486 to go 22.64 km PostThrust]
+[LT] t175 plane roll 90 69 m 2 parts [Reckoning alt 9415 agl 7839 speed 480 to go 20.23 km PostThrust]
+[LT] t180 plane roll 90 69 m 2 parts [Reckoning alt 8495 agl 7026 speed 475 to go 17.84 km PostThrust]
+[LT] t185 plane roll 90 69 m 2 parts [Reckoning alt 7648 agl 6273 speed 470 to go 15.48 km PostThrust]
+[LT] t190 plane roll 90 69 m 2 parts [Reckoning alt 6851 agl 5317 speed 465 to go 13.15 km PostThrust]
+[LT] t195 plane roll 90 69 m 2 parts [Reckoning alt 6090 agl 4689 speed 462 to go 10.85 km PostThrust]
+[LT] t200 plane roll 90 69 m 2 parts [Reckoning alt 5348 agl 3744 speed 458 to go 8.57 km PostThrust]
+[LT] t205 plane roll 90 69 m 2 parts [Reckoning alt 4607 agl 2741 speed 456 to go 6.31 km PostThrust]
+[LT] t210 plane roll 90 69 m 2 parts [Reckoning alt 3842 agl 1802 speed 455 to go 4.09 km PostThrust]
+[LT] t215 plane roll 90 69 m 2 parts [Reckoning alt 3005 agl 1382 speed 457 to go 1.95 km PostThrust]
+[LT] t220 plane roll 90 69 m 2 parts [Reckoning alt 1941 agl 575 speed 456 to go 0.91 km PostThrust]
+[LT] LOST ELE.Reckoning: CRASH  by Kerbin^N at agl 0.0
+[LT] Reckoning ENDED after 222 s, 1634 m from target, top 24757 m, speed 452; blasts now 1, own parts 2
+[LT] shot nuke_Reckoning_blast1
+[LT] shot nuke_Reckoning_blast6
+[LT] shot nuke_Reckoning_blast9
+[LT] state lean 0.1 speed 0.00 height 0.0 parts 2 PRELAUNCH
+[LT] done all

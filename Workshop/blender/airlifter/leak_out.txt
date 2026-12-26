@@ -1,0 +1,16 @@
+LEAK outside: 109 of 120000 rays
+  LEAK by surface [('fan/metal', 53), ('engine/skin', 32), ('Tail/skin', 9), ('wingIn/skin', 6), ('hold/band', 2), ('Tail/dark', 2), ('Tail/lining', 1), ('sponson/skin', 1), ('hold/dark', 1), ('Nose/glass', 1), ('boom/skin', 1)]
+  LEAK at x -11 y -7 z 0 engine/skin 7
+  LEAK at x 15 y -10 z 0 engine/skin 7
+  LEAK at x -14 y -10 z 0 fan/metal 5
+  LEAK at x 9 y -7 z 0 fan/metal 5
+  LEAK at x -13 y -10 z -1 fan/metal 4
+  LEAK at x -9 y -7 z -1 fan/metal 4
+  LEAK at x 10 y -7 z -1 fan/metal 4
+  LEAK at x 11 y -7 z 0 engine/skin 4
+  LEAK at x 14 y -10 z 0 fan/metal 4
+  LEAK at x -9 y -7 z 0 fan/metal 4
+  LEAK at x 13 y -10 z 0 fan/metal 3
+  LEAK at x -15 y -10 z 0 engine/skin 3
+  LEAK at x -10 y -7 z 0 fan/metal 3
+  LEAK at x 10 y -7 z 0 fan/metal 2

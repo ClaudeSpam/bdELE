@@ -1,0 +1,7 @@
+LEAK inside: 5 of 60000 rays
+  LEAK by surface [('Shell/cream', 3), ('NOTHING', 1), ('Trim/panel', 1)]
+  LEAK at x -1 y 7 z 0 NOTHING 1
+  LEAK at x -3 y 2 z -1 Trim/panel 1
+  LEAK at x -1 y 0 z 3 Shell/cream 1
+  LEAK at x 2 y 0 z 1 Shell/cream 1
+  LEAK at x 3 y 0 z 1 Shell/cream 1

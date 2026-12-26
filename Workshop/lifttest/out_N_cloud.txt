@@ -1,0 +1,8 @@
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Reckoning Launch Site
+[LT] craft ELE Reckoning Launch Site parts 3 mass 48 control True: ELE.ReckoningStand, ELE.Reckoning
+[LT] shot cloud_big_1
+[LT] shot cloud_big_5
+[LT] shot cloud_big_12
+[LT] cloud big t12: 1 clouds, frame at 1920x1080 13.3 ms with, 9.1 ms without, game speed 8 ms
+[LT] shot cloud_big_25

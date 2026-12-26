@@ -1,0 +1,23 @@
+== dogfight
+  WIN  v straight flyer  head-on            guns 1.0:0.0, 23 s, turning into him, pulling lead, pure pursuit, guns
+  WIN  v straight flyer  abreast            guns 1.0:0.0, 16 s, pure pursuit, pulling lead, guns
+  WIN  v straight flyer  he is on our tail  guns 1.0:0.0, 70 s, lead pursuit, turning into him, guns, break turn
+  WIN  v straight flyer  behind him         guns 1.0:0.0, 18 s, pure pursuit, guns
+  draw v flat-out turner head-on            guns 0.2:0.0, 150 s, lead pursuit, pure pursuit, lag pursuit, turning into him
+  draw v flat-out turner abreast            guns 0.0:0.0, 150 s, lead pursuit, pure pursuit, pulling lead
+  draw v flat-out turner he is on our tail  guns 0.8:0.0, 150 s, lead pursuit, pure pursuit, pulling lead, guns
+  draw v flat-out turner behind him         guns 0.0:0.0, 150 s, lead pursuit, pulling lead, pure pursuit
+  draw v plain pilot     head-on            guns 0.1:0.0, 150 s, turning into him, break turn, pure pursuit, repositioning
+  draw v plain pilot     abreast            guns 0.0:0.0, 150 s, turning into him, lead pursuit, repositioning, break turn
+  draw v plain pilot     he is on our tail  guns 0.0:0.3, 150 s, low yo-yo, turning into him, breaking his aim, pure pursuit
+  draw v plain pilot     behind him         guns 0.0:0.0, 150 s, pure pursuit, turning into him, low yo-yo, break turn
+  draw v same brain      head-on            guns 0.0:0.0, 150 s, lag pursuit, pure pursuit, turning into him, oblique turn
+  draw v same brain      abreast            guns 0.6:0.6, 150 s, pure pursuit, lag pursuit, lead pursuit, turning into him
+  LOSE v same brain      he is on our tail  guns 0.0:1.0, 10 s, breaking his aim, break turn
+  draw v same brain      behind him         guns 0.0:0.0, 150 s, pure pursuit, lag pursuit, lead pursuit, oblique turn
+  WIN  v gentle turner   head-on            guns 1.0:0.0, 24 s, guns, pure pursuit, turning into him, pulling lead
+  WIN  v gentle turner   abreast            guns 1.0:0.0, 17 s, guns, pulling lead, pure pursuit
+  WIN  v gentle turner   he is on our tail  guns 1.0:0.0, 38 s, pure pursuit, guns, pulling lead, break turn
+  WIN  v gentle turner   behind him         guns 1.0:0.0, 13 s, pure pursuit, guns, pulling lead
+  FAIL 8 wins, 0 losses of 16
+1 failed, 10311 ms

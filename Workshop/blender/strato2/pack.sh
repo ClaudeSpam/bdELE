@@ -1,0 +1,4 @@
+# pack.sh: export, config, textures and craft into the mod source
+cd /d/KSP_Dev/blender/strato2; S=/d/KSP_Dev/bdELE/BDArmoryAvionics; G=$S/GameData/BDArmoryAvionics; mkdir -p out $G/Parts/Strato $G/Spaces/Strato
+"/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -t 3 --factory-startup --python-exit-code 1 -P export.py -- $(pwd -W)/out 2>&1 | grep -E "rror|line |ok|MU" | head -20; python gen_cfg.py && python craft.py $(cygpath -m $S/Ships/SPH)
+cp out/Strato2.mu $G/Parts/Strato/; cp out/StratoCabin.mu $G/Spaces/Strato/; for e in "" _NRM _GLOW; do cp Strato$e.dds StratoIn$e.dds $G/Parts/Strato/; cp StratoIn$e.dds $G/Spaces/Strato/; done; cp /d/KSP_Dev/KSP_PlayCheck/Ships/SPH/"ELE Remora Drone.craft" $G/Parts/Strato/Remora.craft.txt; ls -la $G/Parts/Strato $G/Spaces/Strato | awk '{print $5,$9}'

@@ -1,0 +1,42 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] load ELE Warhaul Reload Crane: 13 parts, 12.0 t, landed True, stock 4 bahaPac-3
+[BDArmoryAvionics]: hitch swinging between ELE.TrailerSAM and ELE.TruckMil
+[ELETest] load spawned ELE Warhaul SAM Launcher 20 parts InvalidVessel
+[ELETest] load tubes bahaPac-3, bahaPac-3, bahaPac-3, bahaPac-3
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] born t 0.00: moved fwd 0.00 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.06: moved fwd 0.00 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.12: moved fwd 0.00 vel fwd 0.00 up -0.02 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.18: moved fwd 0.00 vel fwd 0.00 up -0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.24: moved fwd 0.00 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.30: moved fwd 0.00 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.36: moved fwd 0.00 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.42: moved fwd 0.00 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.48: moved fwd 0.00 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.54: moved fwd 0.00 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 0.90: moved fwd 0.00 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] load first shot: weapon manager has bahaPac-3, same vessel True
+[ELETest] born t 1.24: moved fwd -0.01 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 1.60: moved fwd -0.01 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 1.94: moved fwd -0.03 vel fwd 0.00 up -0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 2.30: moved fwd -0.04 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 2.66: moved fwd -0.05 vel fwd 0.00 up 0.01 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] born t 3.00: moved fwd -0.07 vel fwd 0.00 up 0.00 side 0.00 pitch -1.2 lean 1 height 1.03 down 12 thr 0.0 brakes True contacts ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelSteer,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.MilWheelDrive,ELE.TrailerSAM,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel,ELE.TrailerWheel
+[ELETest] load first shot: fired True, went 401 m, top speed 432 m/s, craft parts 20 -> 19
+[ELETest] load second shot: weapon manager has bahaPac-3, same vessel True
+[ELETest] load second shot: fired True, went 401 m, top speed 431 m/s, craft parts 19 -> 18
+[ELETest] load CHECK two tubes empty: PASS
+[ELETest] load tubes bahaPac-3, bahaPac-3, -, -
+[ELETest] load fill: Loading 2
+[ELETest] load fill 0.0: Raising launcher
+[ELETest] load fill 3.1: Loading PAC-3 Intercept Missile
+[ELETest] load fill 24.9: Lowering launcher
+[ELETest] load fill took 28.7 s, moved 2, status Ready, stock 2 bahaPac-3 | craft: bahaPac-3, bahaPac-3, bahaPac-3, bahaPac-3
+[ELETest] load CHECK tubes refilled: PASS
+[ELETest] load CHECK stock down by two: PASS
+[ELETest] load reloaded tube: weapon manager has bahaPac-3, same vessel True
+[ELETest] load reloaded tube: fired True, went 403 m, top speed 449 m/s, craft parts 20 -> 19
+[ELETest] load CHECK reloaded tube fired: PASS
+[ELETest] load end: crane 11 parts, launcher 19 parts
+[ELETest] ALLDONE

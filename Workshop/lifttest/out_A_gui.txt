@@ -1,0 +1,33 @@
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stiletto Attack Sub
+[LT] done wait 3
+[LT] crew 9 of 9, controllable True, interior ELE_SubAIVA
+[LT] done man
+[LT] screens: inside True ui True map False test mouse  mode IVA count 50 alt -3
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 188.80 s ago, drawn 178.80 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 0.00 s ago, drawn -0.02 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 188.80 s ago, drawn 178.80 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 0.00 s ago, drawn -0.02 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 188.80 s ago, drawn 178.80 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 0.00 s ago, drawn -0.02 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 188.80 s ago, drawn 178.80 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 0.00 s ago, drawn -0.19 s ago, bright 0.00
+[LT] done screens
+[LT] gui: layout 0 repaint 0 in 1 s, host True enabled True active True due 0, drawing False painting False
+[LT] done gui
+[LT] shot slab_far
+[LT] done cam slab_far 60,-60,30 0,0,0 60
+[LT] shot slab_far2
+[LT] done cam slab_far2 60,-60,30 0,0,0 60
+[LT] shot slab_far3
+[LT] done cam slab_far3 60,-60,30 0,0,0 60
+[LT] real pictures slab_real
+[LT] done real slab_real
+[LT] real pictures slab_real2
+[LT] done real slab_real2
+[LT] moving calm: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.55 rot 0 0] needleDepth[0.65 -16.75 rot 0 135] needleSpeed[0.65 -16.75 rot 0 135] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 166] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] moving calm later: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.55 rot 0 0] needleDepth[0.65 -16.75 rot 0 135] needleSpeed[0.65 -16.75 rot 0 135] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 166] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] done inside calm
+[LT] state: parts 18 mass 3367 water 0 leak 0 pushes 3341 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.0 vs -0.01 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.04 pump 0/s planes 0.04 tanks 0 of 2575/0 of 656/0 of 681 drive 0 kN
+[LT] done state
+[LT] done all

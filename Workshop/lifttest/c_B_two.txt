@@ -1,0 +1,14 @@
+wait 4
+man
+walk Bseat -1.95,35.30,-0.90 -1.95,30.70,-0.90
+alert 1
+inside alert
+alert 0
+sail 0.5 0 14
+order 30 45
+launch SLBM 60 170
+sail 0 0 4
+order 60 40
+engage 1.8 80 70 ELE Stiletto Attack Sub
+engage 1.8 75 0 Target Ship
+state

@@ -1,0 +1,97 @@
+other game running: D:\KSP_Dev\KSP_Retooled2\KSP_x64.exe
+closing my copy 1536
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 5: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+grep: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory
+shiprun.sh: line 6: /d/KSP_Dev/KSP_Stock3/eletest_out.txt: No such file or directory

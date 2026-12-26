@@ -1,0 +1,4 @@
+# run.sh <old|new> <dll>   warheads against parked craft, in my hidden test copy
+cd /d/KSP_Dev; G=KSP_Retooled2; T=$G/GameData; bash airtest/wait.sh || exit 4; powershell -NoProfile -c "if(Get-Process KSP_x64 -ea 0 | ? Path -like '*$G*'){exit 1}" || { echo BUSY; exit 3; }
+[ -n "$2" ] && cp "$2" $T/BDArmoryAvionics/Plugins/BDArmoryAvionics.zRetooled.dll; mkdir -p $T/AirTest shots/hit; rm -f $T/AirTest/*; cp hittest/out/HitTest.dll $T/AirTest/; printf $1 > $G/hittest.txt
+echo | G=$G CRAFT="ELE Warhaul Battle Tank" bash ele/run_ui_any.sh hit 400 > hit_$1.txt 2>&1; cp $G/KSP.log hit_$1.log; rm -rf $T/AirTest $G/hittest.txt; echo "== $1"; grep -E " hit |xception|STATE" hit_$1.txt | cut -c1-420 | head -40; grep -aE "damage maths failed|wreck: |is a wreck|breaks away|HitTest.*rror" hit_$1.log | sort | uniq -c | head -12

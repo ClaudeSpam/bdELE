@@ -1,0 +1,747 @@
+ship = ELE Leviathan Missile Sub
+version = 1.12.5
+description = Walkable submarine. She moves herself from the runway to deep water when you launch. Throttle drives her, A and D steer, W and S push the nose down and up, or order a depth in the hull menu. Battle stations: action group 1. Masts: action group 2.
+type = SPH
+size = 14,18,111
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.SubBHull_4230000001
+	partName = Part
+	pos = 0,7.7,5
+	attPos = 0,0,0
+	attPos0 = 0,7.7,5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SubBBow_4230000002
+	link = ELE.SubBStern_4230000003
+	link = ELE.SubBSail_4230000004
+	link = ELE.SubSLBM_4230000009
+	link = ELE.SubSLBM_4230000010
+	link = ELE.SubSLBM_4230000011
+	link = ELE.SubSLBM_4230000012
+	link = ELE.SubSLBM_4230000013
+	link = ELE.SubSLBM_4230000014
+	link = ELE.SubSLBM_4230000015
+	link = ELE.SubSLBM_4230000016
+	link = ELE.SubSLBM_4230000017
+	link = ELE.SubSLBM_4230000018
+	link = ELE.SubSLBM_4230000019
+	link = ELE.SubSLBM_4230000020
+	link = ELE.SubSLBM_4230000021
+	link = ELE.SubSLBM_4230000022
+	link = ELE.SubSLBM_4230000023
+	link = ELE.SubSLBM_4230000024
+	attN = top,ELE.SubBBow_4230000002
+	attN = bottom,ELE.SubBStern_4230000003
+	attN = cell1,ELE.SubSLBM_4230000009
+	attN = cell2,ELE.SubSLBM_4230000010
+	attN = cell3,ELE.SubSLBM_4230000011
+	attN = cell4,ELE.SubSLBM_4230000012
+	attN = cell5,ELE.SubSLBM_4230000013
+	attN = cell6,ELE.SubSLBM_4230000014
+	attN = cell7,ELE.SubSLBM_4230000015
+	attN = cell8,ELE.SubSLBM_4230000016
+	attN = cell9,ELE.SubSLBM_4230000017
+	attN = cell10,ELE.SubSLBM_4230000018
+	attN = cell11,ELE.SubSLBM_4230000019
+	attN = cell12,ELE.SubSLBM_4230000020
+	attN = cell13,ELE.SubSLBM_4230000021
+	attN = cell14,ELE.SubSLBM_4230000022
+	attN = cell15,ELE.SubSLBM_4230000023
+	attN = cell16,ELE.SubSLBM_4230000024
+}
+PART
+{
+	part = ELE.SubBBow_4230000002
+	partName = Part
+	pos = 0,7.7,46.5
+	attPos = 0,0,0
+	attPos0 = 0,7.7,46.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SubTorpedo_4230000005
+	link = ELE.SubTorpedo_4230000006
+	link = ELE.SubTorpedo_4230000007
+	link = ELE.SubTorpedo_4230000008
+	attN = bottom,ELE.SubBHull_4230000001
+	attN = tube1,ELE.SubTorpedo_4230000005
+	attN = tube2,ELE.SubTorpedo_4230000006
+	attN = tube3,ELE.SubTorpedo_4230000007
+	attN = tube4,ELE.SubTorpedo_4230000008
+}
+PART
+{
+	part = ELE.SubBStern_4230000003
+	partName = Part
+	pos = 0,7.7,-41.5
+	attPos = 0,0,0
+	attPos0 = 0,7.7,-41.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubBSail_4230000004
+	partName = Part
+	pos = 0,14.365,26.75
+	attPos = 0,0,0
+	attPos0 = 0,14.365,26.75
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = missileController_4230000025
+	link = bdShipAI_4230000026
+	srfN = srfAttach,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubTorpedo_4230000005
+	partName = Part
+	pos = 1.68478,8.4413,51.3114
+	attPos = 0,0,0
+	attPos0 = 1.68478,8.4413,51.3114
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBBow_4230000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4230000006
+	partName = Part
+	pos = -1.68478,8.4413,51.3114
+	attPos = 0,0,0
+	attPos0 = -1.68478,8.4413,51.3114
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBBow_4230000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4230000007
+	partName = Part
+	pos = 1.68478,6.41957,51.0142
+	attPos = 0,0,0
+	attPos0 = 1.68478,6.41957,51.0142
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBBow_4230000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4230000008
+	partName = Part
+	pos = -1.68478,6.41957,51.0142
+	attPos = 0,0,0
+	attPos0 = -1.68478,6.41957,51.0142
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBBow_4230000002
+}
+PART
+{
+	part = ELE.SubSLBM_4230000009
+	partName = Part
+	pos = 2.1,8.265,12.4
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,12.4
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000010
+	partName = Part
+	pos = -2.1,8.265,12.4
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,12.4
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000011
+	partName = Part
+	pos = 2.1,8.265,8.85
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,8.85
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000012
+	partName = Part
+	pos = -2.1,8.265,8.85
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,8.85
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000013
+	partName = Part
+	pos = 2.1,8.265,5.3
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,5.3
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000014
+	partName = Part
+	pos = -2.1,8.265,5.3
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,5.3
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000015
+	partName = Part
+	pos = 2.1,8.265,1.75
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,1.75
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000016
+	partName = Part
+	pos = -2.1,8.265,1.75
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,1.75
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000017
+	partName = Part
+	pos = 2.1,8.265,-1.8
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,-1.8
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000018
+	partName = Part
+	pos = -2.1,8.265,-1.8
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,-1.8
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000019
+	partName = Part
+	pos = 2.1,8.265,-5.35
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,-5.35
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000020
+	partName = Part
+	pos = -2.1,8.265,-5.35
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,-5.35
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000021
+	partName = Part
+	pos = 2.1,8.265,-8.9
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,-8.9
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000022
+	partName = Part
+	pos = -2.1,8.265,-8.9
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,-8.9
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000023
+	partName = Part
+	pos = 2.1,8.265,-12.45
+	attPos = 0,0,0
+	attPos0 = 2.1,8.265,-12.45
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = ELE.SubSLBM_4230000024
+	partName = Part
+	pos = -2.1,8.265,-12.45
+	attPos = 0,0,0
+	attPos0 = -2.1,8.265,-12.45
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubBHull_4230000001
+}
+PART
+{
+	part = missileController_4230000025
+	partName = Part
+	pos = 0,15.565,25.1326
+	attPos = 0,0,0
+	attPos0 = 0,15.565,25.1326
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.SubBSail_4230000004
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 25000
+		gunRange = 500
+		maxMissilesOnTarget = 2
+	}
+}
+PART
+{
+	part = bdShipAI_4230000026
+	partName = Part
+	pos = 0,15.565,25.9326
+	attPos = 0,0,0
+	attPos0 = 0,15.565,25.9326
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.SubBSail_4230000004
+	MODULE
+	{
+		name = BDModuleSurfaceAI
+		isEnabled = True
+		SurfaceTypeName = Submarine
+		CombatAltitude = -60
+	}
+}

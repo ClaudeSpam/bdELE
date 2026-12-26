@@ -1,0 +1,17 @@
+[ELETest] flight ready
+[ELETest] load ELE Bulwark Heavy Tank: 2 parts 65.2 t, landed True, wheels down 14, height 1.17, crew Jebediah Kerman/0,Bill Kerman/0,Bob Kerman/1
+[ELETest] load CHECK weighs 50-70 t: PASS
+[ELETest] load CHECK all wheels down: PASS
+[ELETest] load drive ELE Bulwark Heavy Tank: top 15.3 m/s, went 182 m, turned 21 deg, most lean 0.5 deg, speed after braking 0.0, parts 2 -> 2
+[ELETest] load CHECK drives and stops ELE Bulwark Heavy Tank: PASS
+[ELETest] load turrets 0ok,2ok, weapons 140mm Gun, Coax 12.7mm, Roof 12.7mm
+[ELETest] load 140mm Gun: bullets ELE140mmSabot, used 2 CannonShells, state Enabled
+[ELETest] load CHECK fires 140mm Gun: PASS
+[ELETest] load Coax 12.7mm: bullets 12.7mmAPIBullet, used 106 50CalAmmo, state Enabled
+[ELETest] load CHECK fires Coax 12.7mm: PASS
+[ELETest] load Roof 12.7mm: bullets 12.7mmAPIBullet, used 166 50CalAmmo, state Enabled
+[ELETest] load CHECK fires Roof 12.7mm: PASS
+[ELETest] load turret 0 off by 91.8 deg
+[ELETest] load turret 2 off by 88.5 deg
+[ELETest] load CHECK nothing broke: PASS
+[ELETest] ALLDONE

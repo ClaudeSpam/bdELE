@@ -1,0 +1,71 @@
+[ELETest] flight ready
+[ELETest] crate crane 5 parts 15.9 t
+[ELETest] crate ELE Long Missile Crate: 1 parts, 2.42 t, type Plane, tilt 0.1, moved 0.54
+[ELETest] crate crate 6 of 6 PAC-3 Intercept Missile
+[ELETest] crate ELE Bomb Crate: 1 parts, 1.58 t, type Plane, tilt 0.1, moved 0.53
+[ELETest] crate ELE Bomb Crate: 1 parts, 1.58 t, type Plane, tilt 0.1, moved 0.54
+[ELETest] crate ELE Long Missile Crate 2.4 t
+[ELETest] crate ELE Bomb Crate 1.6 t
+[ELETest] crate ELE Bomb Crate 1.6 t
+[ELETest] crate Picking up ELE Bomb Crate
+[ELETest] crate pick up: 2.6 s, holding True, ELE Bomb Crate, 1.6 t
+[ELETest] crate CHECK crane picked one up: PASS
+[ELETest] crate holds ELE Bomb Crate
+[ELETest] crate CHECK crane turns with it: PASS
+[ELETest] crate yaw -57 -> 28, radius 6.0, truck tilt 0.4
+[ELETest] crate Putting it down
+[ELETest] crate put down: 6.9 s, holding False, Ready
+[ELETest] crate CHECK crane set it down level: PASS
+[ELETest] crate Picking up ELE Long Missile Crate
+[ELETest] crate long crate: 3.8 s, holding True, ELE Long Missile Crate, 2.4 t
+[ELETest] crate CHECK long crate lifted: PASS
+[ELETest] crate truck tilt 0.4
+[ELETest] crate Putting it down
+[ELETest] crate long down: 5.6 s, holding False, Ready
+[ELETest] crate CHECK boom stowed: PASS
+[ELETest] crate drove 16.0 m in 11 s, most tilt 0.7, still holding False
+[ELETest] crate CHECK crane drives: PASS
+[ELETest] flight ready
+[ELETest] crate ELE Munitions Loader rack bahaMk82Bomb,bahaMk82Bomb,bahaAim120,bahaAim120,bahaAim9,bahaAim9
+[ELETest] crate ELE Missile Crate: 1 parts, 1.56 t, type Plane, tilt 0.1, moved 0.32
+[ELETest] crate crate 8 of 8 AIM-120 AMRAAM Missile, gap 11.7, in reach 0
+[ELETest] crate Park next to a weapon crate first
+[ELETest] crate CHECK rack cleared: FAIL
+[ELETest] crate Drive 11.7 m closer to the crate
+[ELETest] crate took 0 s, status Ready, rack bahaMk82Bomb,bahaMk82Bomb,bahaAim120,bahaAim120,bahaAim9,bahaAim9, crate 8 of 8 AIM-120 AMRAAM Missile
+[ELETest] crate CHECK rack filled from the crate: FAIL
+[ELETest] crate CHECK crate went down by as many: FAIL
+[ELETest] crate CHECK they are part of the truck: PASS
+[ELETest] crate   bahaMk82Bomb joint True state ACTIVE colliders 1
+[ELETest] crate   bahaMk82Bomb joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim9 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim9 joint True state ACTIVE colliders 1
+[ELETest] crate Park next to a weapon crate first
+[ELETest] crate second time: Drive 11.7 m closer to the crate
+[ELETest] crate CHECK filled again after refresh: PASS
+[ELETest] crate drove 8.6 m in 7 s, most tilt 0.1, still holding 
+[ELETest] crate CHECK truck still whole after driving: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] crate ELE Warhaul Reload Crane rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate ELE Long Missile Crate: 1 parts, 2.42 t, type Plane, tilt 0.1, moved 0.53
+[ELETest] crate crate 6 of 6 PAC-3 Intercept Missile, gap -4.1, in reach 1
+[ELETest] crate 4 put back
+[ELETest] crate CHECK rack cleared: PASS
+[ELETest] crate Taking 4 from the crate
+[ELETest] crate took 34 s, status Ready, rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3, crate 2 of 6 PAC-3 Intercept Missile
+[ELETest] crate CHECK rack filled from the crate: PASS
+[ELETest] crate CHECK crate went down by as many: PASS
+[ELETest] crate CHECK they are part of the truck: PASS
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate 4 put back
+[ELETest] crate second time: Taking 4 from the crate
+[ELETest] crate CHECK filled again after refresh: PASS
+[ELETest] crate drove 8.6 m in 7 s, most tilt 0.3, still holding 
+[ELETest] crate CHECK truck still whole after driving: PASS
+[ELETest] ALLDONE

@@ -1,0 +1,12 @@
+00:01.906  blend            | Read blend: "D:\KSP_Dev\blender\deckgear\quick.blend"
+<string>:3: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:02.484  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.656  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Tug.png'
+00:08.094  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Fire.png'
+00:10.672  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Crane.png'
+00:13.312  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Cart.png'
+00:15.937  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Power.png'
+00:18.281  render           | Saved: 'D:\KSP_Dev\blender\deckgear\v_Edge.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

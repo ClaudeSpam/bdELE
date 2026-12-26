@@ -1,0 +1,766 @@
+ship = ELE Meridian Tanker
+version = 1.12.5
+description = Carries fuel for other aircraft. Action group 1 lowers the boom; the other aircraft presses TAKE ON FUEL on its flush port close behind. The operator sits in the tail. G is the gear, U the lights, B the brakes; action group 4 is the flaps, 5 reverses thrust, 6 is the spoilers.
+type = SPH
+size = 43,13,42
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.MerNose_4200000001
+	partName = Part
+	pos = 0,3.95,12
+	attPos = 0,0,0
+	attPos0 = 0,3.95,12
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.MerCabinB_4200000002
+	link = ELE.MerGearN_4200000014
+	link = ELE.MerPort_4200000017
+	attN = bottom,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Tanker
+	}
+}
+PART
+{
+	part = ELE.MerCabinB_4200000002
+	partName = Part
+	pos = 0,3.95,2
+	attPos = 0,0,0
+	attPos0 = 0,3.95,2
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.MerTailT_4200000003
+	link = ELE.MerWingIn_4200000004
+	link = ELE.MerGearR_4200000008
+	link = ELE.MerWingIn_4200000009
+	link = ELE.MerGearL_4200000013
+	attN = top,ELE.MerNose_4200000001
+	attN = bottom,ELE.MerTailT_4200000003
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Tanker
+	}
+}
+PART
+{
+	part = ELE.MerTailT_4200000003
+	partName = Part
+	pos = 0,3.95,-8
+	attPos = 0,0,0
+	attPos0 = 0,3.95,-8
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.MerStab_4200000007
+	link = ELE.MerStab_4200000012
+	link = ELE.MerFin_4200000015
+	link = ELE.MerBoom_4200000016
+	attN = top,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Tanker
+	}
+}
+PART
+{
+	part = ELE.MerWingIn_4200000004
+	partName = Part
+	pos = 1.92,2.53,-0.4
+	attPos = 0,0,0
+	attPos0 = 1.92,2.53,-0.4
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.MerWingOut_4200000005
+	link = ELE.MerEngine_4200000006
+	attN = out,ELE.MerWingOut_4200000005
+	srfN = srfAttach,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleAeroSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom06
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleAeroSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom06
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerWingOut_4200000005
+	partName = Part
+	pos = 13.7,4.21644,-4.63317
+	attPos = 0,0,0
+	attPos0 = 13.7,4.21644,-4.63317
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = in,ELE.MerWingIn_4200000004
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerEngine_4200000006
+	partName = Part
+	pos = 6.7,1.73,4.55
+	attPos = 0,0,0
+	attPos0 = 6.7,1.73,4.55
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerWingIn_4200000004
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerStab_4200000007
+	partName = Part
+	pos = 1,5.04,-17.9
+	attPos = 0,0,0
+	attPos0 = 1,5.04,-17.9
+	rot = 0.724172,0,0,0.68962
+	attRot = 0,0,0,1
+	attRot0 = 0.724172,0,0,0.68962
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerTailT_4200000003
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerGearR_4200000008
+	partName = Part
+	pos = 3.25,0.46,-2.55
+	attPos = 0,0,0
+	attPos0 = 3.25,0.46,-2.55
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerWingIn_4200000009
+	partName = Part
+	pos = -1.92,2.53,-0.4
+	attPos = 0,0,0
+	attPos0 = -1.92,2.53,-0.4
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.MerWingOut_4200000010
+	link = ELE.MerEngine_4200000011
+	attN = out,ELE.MerWingOut_4200000010
+	srfN = srfAttach,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleAeroSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom06
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModuleAeroSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom06
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerWingOut_4200000010
+	partName = Part
+	pos = -13.7,4.21644,-4.63317
+	attPos = 0,0,0
+	attPos0 = -13.7,4.21644,-4.63317
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = in,ELE.MerWingIn_4200000009
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+	}
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerEngine_4200000011
+	partName = Part
+	pos = -6.7,1.73,4.55
+	attPos = 0,0,0
+	attPos0 = -6.7,1.73,4.55
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerWingIn_4200000009
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerStab_4200000012
+	partName = Part
+	pos = -1,5.04,-17.9
+	attPos = 0,0,0
+	attPos0 = -1,5.04,-17.9
+	rot = 0,0.68962,0.724172,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.68962,0.724172,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerTailT_4200000003
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerGearL_4200000013
+	partName = Part
+	pos = -3.25,0.46,-2.55
+	attPos = 0,0,0
+	attPos0 = -3.25,0.46,-2.55
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerCabinB_4200000002
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerGearN_4200000014
+	partName = Part
+	pos = 0,0.36,14.7
+	attPos = 0,0,0
+	attPos0 = 0,0.36,14.7
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerNose_4200000001
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerFin_4200000015
+	partName = Part
+	pos = 0,5.8,-16.6
+	attPos = 0,0,0
+	attPos0 = 0,5.8,-16.6
+	rot = 0.5,0.5,0.5,0.5
+	attRot = 0,0,0,1
+	attRot0 = 0.5,0.5,0.5,0.5
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerTailT_4200000003
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Tanker
+	}
+}
+PART
+{
+	part = ELE.MerBoom_4200000016
+	partName = Part
+	pos = 0,2.87001,-14.6
+	attPos = 0,0,0
+	attPos0 = 0,2.87001,-14.6
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Mil
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerTailT_4200000003
+	MODULE
+	{
+		name = FuelBoom
+		isEnabled = True
+		ACTIONS
+		{
+			ActionActivate
+			{
+				actionGroup = Custom01
+			}
+		}
+	}
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Mil
+	}
+}
+PART
+{
+	part = ELE.MerPort_4200000017
+	partName = Part
+	pos = 0,5.96619,14.1
+	attPos = 0,0,0
+	attPos0 = 0,5.96619,14.1
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MerNose_4200000001
+	MODULE
+	{
+		name = ModulePartVariants
+		isEnabled = True
+		selectedVariant = Tanker
+	}
+}

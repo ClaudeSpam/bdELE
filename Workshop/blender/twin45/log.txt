@@ -1,0 +1,15 @@
+SOLID Skin open edges 0 faces 6030 volume 24
+SOLID Flap L open edges 0 faces 97 volume 0
+SOLID Aileron L open edges 0 faces 75 volume 0
+SOLID Slat L open edges 0 faces 94 volume 0
+SOLID Rudder L open edges 0 faces 63 volume 0
+SOLID Flap R open edges 0 faces 97 volume 0
+SOLID Aileron R open edges 0 faces 75 volume 0
+SOLID Slat R open edges 0 faces 94 volume 0
+SOLID Rudder R open edges 0 faces 63 volume 0
+SOLID Skin open edges 0 faces 6084 volume 17
+faces 11730
+Info: Saved as "quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

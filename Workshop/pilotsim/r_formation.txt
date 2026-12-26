@@ -1,0 +1,8 @@
+== formation
+  ok   Kestrel              joined in 95 s, holds 3.1 m straight, 18.1 m through turns/climb/speed-up (gap 24), nearest 20 m
+  ok   Stratohaul           joined in 140 s, holds 9.7 m straight, 21.5 m through turns/climb/speed-up (gap 72), nearest 77 m
+  ok   Meridian             joined in 124 s, holds 3.7 m straight, 23.9 m through turns/climb/speed-up (gap 80), nearest 85 m
+  ok   Prop trainer         joined in 119 s, holds 2.5 m straight, 13.1 m through turns/climb/speed-up (gap 18), nearest 15 m
+  ok   Badly predicted jet  joined in 101 s, holds 3.9 m straight, 21.2 m through turns/climb/speed-up (gap 22), nearest 19 m
+  ok   Under-predicted jet  joined in 101 s, holds 1.6 m straight, 13.0 m through turns/climb/speed-up (gap 22), nearest 20 m
+0 failed, 1631 ms

@@ -1,0 +1,14 @@
+gunrot
+wait 4
+state merged
+diag
+hand
+diag
+guard 25 -700 0 120 0
+diag
+guard 25 -900 -500 200 60
+state end
+solid 0
+hand
+diag
+guard 25 -900 -500 200 60

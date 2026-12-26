@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lift systems blueprint</title>
+<meta name="claude:search" content="Paper design for two Kerbal Space Program vehicles: the Stratolifter 2 heavy cargo aircraft with a roof crane, and a reusable satellite lifter that lands back on its pad. White line drawings on blueprint blue, with sliders that show range, take-off weight and landing reserve. Also known as a concept sheet or engineering sanity check.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1d33);--ink:light-dark(#10233d,#e6eef8);--soft:light-dark(#4a5d78,#a9bcd4);--rule:light-dark(#c3cfdf,#2b4566);--blue:light-dark(#1450a3,#0f3f82);--hot:light-dark(#c43d00,#ff9a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(28px,4vw,56px) max(5vw,16px)}section>*,header>*{max-width:1240px;margin-inline:auto}
+header,.blue{background:var(--blue);color:#fff;--soft:#d5e4f8;--rule:#6f9ad4;--hot:#ffc27a}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(29px,3.6vw,40px)}h3{font-size:23px;margin-bottom:8px}
+p{max-width:68ch;margin-block:10px}section>p,header>p{margin-inline:max(0px,calc((100% - 1240px)/2)) auto}td:nth-child(2){white-space:nowrap}figure{margin-block:20px 0}figcaption{color:var(--soft);max-width:70ch;margin-top:8px}svg{display:block;width:100%;height:auto}
+.scroll{overflow-x:auto}.scroll svg{min-width:680px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px;margin-top:24px}
+.fig{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:18px;margin-top:22px;border-top:2px solid var(--rule);padding-top:16px}.fig b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif}.fig span{color:var(--soft);font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:16px}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--rule)}th{font-weight:600}
+ul,ol{padding-left:20px;margin-block:8px}li{margin-block:5px;max-width:66ch}
+label{display:block;font-weight:600;margin-top:14px}input[type=range]{width:100%;height:44px;accent-color:var(--hot)}input[type=radio]{accent-color:var(--hot);width:20px;height:20px;vertical-align:-4px;margin-right:6px}.pick label{display:inline-flex;align-items:center;min-height:44px;margin:0 20px 0 0}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+output{display:block;border-top:2px solid var(--rule);margin-top:12px;padding-top:12px}output strong{font:700 30px/1.1 "Barlow Condensed",sans-serif;display:block}.bad{color:var(--hot)}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}}
+</style></head><body>
+<header>
+<h1>Both machines work on paper, with three limits</h1>
+<p>The Stratolifter 2 can haul 600 t from a rough strip, or take off vertically with a full tank company. The satellite lifter can put 10 t in orbit and land back on its pad. Nothing has been modelled yet.</p>
+<figure><div class="scroll"><svg id="top" role="img" aria-label="Top and side outline of the Stratolifter 2 with the Stratolaunch drawn behind it at the same scale"></svg></div>
+<figcaption>Stratolifter 2 from above, with the real Stratolaunch dotted at the same scale. It is shorter in span and longer in body. The game’s own Stratolauncher craft is 31 m long, so this is about 3.3 times its length. The four circles are lift fans, covered by doors in fast flight.</figcaption></figure>
+</header>
+
+<section><h2>The three limits</h2><div class="two">
+<div><h3>Vertical take-off costs payload</h3><p>All lift engines together hold up about 1,240 t. A full aircraft weighs 1,800 t. Straight up, it carries about 250 t with fuel for a real trip. The full 600 t needs a runway.</p></div>
+<div><h3>Mach 2 is a dash</h3><p>It cruises at Mach 1.6. Mach 2 needs about 2.9 MN of thrust with a full load, close to all the engines have at that height. Expect it with a light load.</p></div>
+<div><h3>The engines are game engines</h3><p>Each of the eight needs 1.65 MN, over three times the strongest jet engine flying today. The hull is also lighter than a real one could be. The flight sums are real; the engine is not.</p></div>
+</div></section>
+
+<section class="blue"><h2>Stratolifter 2</h2>
+<p>From your pictures: the wide body and swept wing of the first, the side-mounted engines of the big delta, and the four fans of the gunship, moved inside the wing. Open fans would tear off at Mach 1.</p>
+<figure><div class="scroll"><svg id="side" role="img" aria-label="Side cutaway showing three front decks, hold, two roof cranes on rails, tanks and pallets"></svg></div>
+<figcaption>Cut open from the side. The crane rails run the full hold and out over the rear ramp, so the crane can lift straight off a truck. Engines are left out here.</figcaption></figure>
+<div class="fig"><div><b>104 m</b><span>long, 100 m span</span></div><div><b>1,800 t</b><span>full weight, about 3 Stratolaunches</span></div><div><b>600 t</b><span>cargo from a runway</span></div><div><b>64 × 14 m</b><span>hold floor, 6.5 m high</span></div><div><b>Mach 1.6</b><span>cruise at 12 km</span></div></div>
+<div class="two"><div><h3>The front, deck by deck</h3><ol><li><b>Cockpit and command room.</b> Pilots in the nose. Behind them a room with radar, map and data link screens, where the whole force can be led from.</li><li><b>Passenger deck.</b> About 60 seats, then a lounge with tables and big side windows, for Kerbals who just need a place to sit and chill.</li><li><b>Crew rest and control gallery.</b> Bunks, a galley and a small medical bay. At the back a window looks down into the hold, with the stations for the roof cranes and the defence guns.</li></ol></div>
+<div><h3>Getting around</h3><p>A stair joins all three decks on the left side. Deck 1 has a door to the hold floor and deck 3 has one to the crane walkway under the roof. The decks take up the nose, so cargo goes in and out over the rear ramp only.</p><p>Deck 3 is a suggestion. It can change without touching the outside shape.</p></div></div>
+</section>
+
+<section><h2>What fits inside</h2>
+<table class="stack"><thead><tr><th>Load</th><th>Weight</th><th>Straight up?</th><th>How it sits</th></tr></thead><tbody id="loads"></tbody></table>
+<p>The Warhaul and Bulwark weights come from our own craft. The battery and troop weights are estimates. Row counts allow 8.5 × 4 m per vehicle and will be checked against the models.</p>
+<div class="two"><div><h3>Try a mission</h3>
+<div class="pick"><label for="m-run"><input type="radio" name="mode" id="m-run" checked>Runway</label><label for="m-up"><input type="radio" name="mode" id="m-up">Straight up</label></div>
+<label for="cargo">Cargo: <span id="cargo-n"></span></label><input type="range" id="cargo" min="0" max="600" step="10" value="200">
+<label for="mach">Speed: <span id="mach-n"></span></label><input type="range" id="mach" min="1.2" max="2" step="0.1" value="1.6">
+<output id="plane"></output></div>
+<div><h3>How the roof crane thinks</h3><ol><li>Two bridges on the roof rails lift 40 t each, or 80 t together. Tanks drive in by themselves.</li><li>You pick a pallet and a place, or choose “load it all” and it plans the order itself.</li><li>Heavy pallets go near the middle. Things needed first go by the ramp.</li><li>It stacks two high at most, never on something weaker, and leaves a walkway.</li><li>It checks the balance after each move and will not let the aircraft leave if it is nose or tail heavy.</li><li>In flight it can shift pallets to the ramp for an airdrop.</li></ol></div></div>
+</section>
+
+<section><h2>Engineering options</h2><p>Each one stands alone, so any of them can be left out. The first four matter most for its job.</p><div class="two">
+<div><h3>Work</h3><ul><li><b>Kneeling gear.</b> The legs shorten so the hold floor comes down and vehicles drive straight on.</li><li><b>Mass drops.</b> A side door on each side for paratroops, the rear ramp for tanks and pallets, with parachutes that open by themselves.</li><li><b>Fuel both ways.</b> It fills up in flight, and passes fuel to fighters and helicopters.</li><li><b>Forward base.</b> On the ground a bay repairs, refuels and rearms whatever parks beside the ramp.</li><li><b>Drone bay.</b> Remoras leave and return over the open ramp.</li></ul></div>
+<div><h3>Staying alive</h3><ul><li><b>Missile warning.</b> It aims the guns and launches the interceptors without waiting for the crew.</li><li><b>Jammer and towed decoys.</b> Both reeled out behind the tail.</li><li><b>Armour.</b> Around the cockpit, the fans and the fuel lines only. All over would cost the payload.</li><li><b>Fan loss.</b> It can reach a rolling landing on three fans. It cannot stay hovering on three.</li></ul></div></div></section>
+<section class="blue"><h2>Getting on and off the ground</h2><div class="two">
+<div><h3>Rough runways</h3><p>96 low-pressure wheels share the weight, about 19 t each, the same as a loaded C-17. Fully loaded it stalls near 78 m/s and lifts off near 85 m/s after about 600 m. Plan for a 1,200 m strip.</p></div>
+<div><h3>Vertical</h3><p>Four 11 m fans give 2 MN each and the turned engine nozzles add 6 MN. That leaves 15% spare for control. The air leaves the fans at about 130 m/s, so crew, tents and light vehicles must stay well clear.</p></div>
+<div><h3>Changing over</h3><p>Fan doors open below 110 m/s only. The computer keeps wing lift plus fan lift above the weight the whole way. If one fan stops, its opposite throttles down and it lands rolling.</p></div>
+<div><h3>Defending itself</h3><p>Four turning gun turrets cover all sides, with missile warning, flares, chaff and a jammer. Two belly bays hold short-range interceptors. All of it uses the BDArmory systems we already have.</p></div>
+</div></section>
+
+<section><h2>The satellite lifter</h2>
+<p>I recommend one stage that goes up and comes back whole. The game only runs full physics around one craft, so a booster flying home while the top half climbs to orbit would be lost. Kerbin is small enough that one stage can do it.</p>
+<figure><div class="scroll"><svg id="flight" role="img" aria-label="Flight path from pad to orbit, satellite release, braking burn over the far side, fall and landing on the same pad"></svg></div>
+<figcaption>One trip. From an equatorial orbit the pad comes round on every lap, so it never has to fly sideways far. Heights and distances are not to scale.</figcaption></figure>
+<div class="two"><div class="scroll"><svg id="rocket" role="img" aria-label="Cutaway of the lifter showing nose doors, satellite, tanks, fins, seven engines and legs" style="min-width:300px"></svg></div>
+<div><h3>The numbers</h3><ul><li>109 t on the pad, 22 t empty, 26 m tall and 3.75 m wide.</li><li>Seven engines of 300 kN lift off at almost twice its weight.</li><li>Three engines slow the fall and one lands it. One engine can still hold up the nearly empty rocket.</li><li>Air drag alone slows it to roughly 200 m/s. The landing burn takes about 300 m/s of speed change.</li></ul>
+<label for="sat">Satellite weight: <span id="sat-n"></span></label><input type="range" id="sat" min="0" max="13" step="0.5" value="10">
+<div class="pick"><label for="o-eq"><input type="radio" name="orbit" id="o-eq" checked>Equator orbit</label><label for="o-in"><input type="radio" name="orbit" id="o-in">Tilted orbit</label></div><output id="rock"></output></div></div>
+</section>
+
+<section class="blue"><h2>How it finds the pad</h2><div class="two"><ol><li>After release it waits for the lap that passes over the pad.</li><li>It works out where it will fall, using the same air and gravity as the game, and fires until that point is just beside the pad.</li><li>Fins steer the fall and the sum is redone all the way down.</li><li>Only when the engine lights properly does the aim move onto the pad. A failed engine means a splash, not a crater.</li></ol><ol><li>It lights the engines at the last safe height, touches down below 2 m/s and shuts off.</li><li>It refuses to launch if fuel for the return is missing, or the pad is blocked.</li><li>If the pad gets blocked while it is up, it takes the spare pad or stays in orbit.</li><li>The ground crew refuels it, and a crane sets the next satellite inside. The Stratolifter can bring both.</li></ol></div></section>
+
+<section><h2>Satellites it carries</h2>
+<table class="stack"><thead><tr><th>Type</th><th>Weight</th><th>Orbit</th><th>What it does for you</th></tr></thead><tbody id="sats"></tbody></table>
+<p>Satellites for high orbits need a small kick stage. A 10 t stack leaves about 6 t for the satellite itself.</p></section>
+
+<section class="blue"><h2>What could break in the game</h2><div class="two">
+<div><h3>Stratolifter 2</h3><ul><li>Stock wheels fail far below 1,800 t. It needs its own suspension, like our crawler. This is the first thing to test.</li><li>It is one part, but its cargo is not. Loads must be tied on as part of it, as the Stratohaul already does.</li><li>The aircraft is too big for stock taxiways. It needs its own apron at the new bases.</li></ul></div>
+<div><h3>Satellite lifter</h3><ul><li>Real air drag must match the fall sums, or it lands beside the pad. Test with ten landings in a row.</li><li>It must stay the active craft from launch to landing, or come home as a saved flight.</li></ul></div>
+<div><h3>Order of work</h3><ol><li>Grey block shapes of both for your yes.</li><li>Lifter first: smaller, and satellites need it.</li><li>Stratolifter wheels and vertical flight on a plain block.</li><li>Then the crane, hold, defence and paint.</li></ol></div></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),g=9.81,w='#fff',d='#a9c8f2',o='#ffb35c',t=(x,y,s,a='start',c=w)=>`<text x="${x}" y="${y}" font-size="15" font-family="Barlow,sans-serif" text-anchor="${a}" fill="${c}">${s}</text>`,li=(x,y,X,Y,c=w,m='')=>`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="${c}" stroke-width="1.5" ${m}/>`;
+// top view, 8 px per metre
+{const k=7,ox=130,oy=375,H=[[0,0],[6,4],[26,9],[46,15],[82,50],[90,50],[84,22],[96,12],[104,7],[104,0]],P=[...H,...H.slice(1,-1).reverse().map(([x,y])=>[x,-y])].map(([x,y])=>`${ox+x*k},${oy+y*k}`).join(' '),R=(x,y,W,h,s)=>`<rect x="${ox+x*k}" y="${oy+y*k}" width="${W*k}" height="${h*k}" rx="6" ${s}/>`,dot='fill="none" stroke="#a9c8f2" stroke-dasharray="3 5" stroke-width="1.5"';let s='';
+s+=R(16,-58.5,6,117,dot)+R(-3,-17,73,5,dot)+R(-3,12,73,5,dot);
+s+=`<polygon points="${P}" fill="#ffffff22" stroke="${w}" stroke-width="2.5" stroke-linejoin="round"/>`;
+s+=R(20,-7,64,14,`fill="none" stroke="${o}" stroke-width="2" stroke-dasharray="8 5"`)+t(ox+52*k,oy+5,'Hold 64 × 14 m','middle',o);
+for(const y of[-1,1]){for(const[x,q]of[[40,.0],[70,0]]){const cy=x==40?0:0}s+=[[49.5,12.8],[70,27]].map(([x,q])=>`<circle cx="${ox+x*k}" cy="${oy+y*q*k}" r="${5.5*k*(q<20?.98:1)}" fill="#1450a3" stroke="${w}" stroke-width="1.5"/><circle cx="${ox+x*k}" cy="${oy+y*q*k}" r="8" fill="none" stroke="${w}"/>`+[0,45,90,135].map(a=>`<line x1="${ox+x*k-36}" x2="${ox+x*k+36}" y1="${oy+y*q*k}" y2="${oy+y*q*k}" stroke="${d}" transform="rotate(${a} ${ox+x*k} ${oy+y*q*k})"/>`).join('')).join('');
+s+=R(76,y*14.5-3.6,26,3.4,`fill="#1450a3" stroke="${w}" stroke-width="1.5"`)+R(76,y*14.5+.2,26,3.4,`fill="#1450a3" stroke="${w}" stroke-width="1.5"`);s+=`<line x1="${ox+92*k}" y1="${oy+y*8*k}" x2="${ox+103*k}" y2="${oy+y*11*k}" stroke="${w}" stroke-width="4"/>`;}
+s+=li(ox,770,ox+104*k,770)+li(ox,762,ox,778)+li(ox+104*k,762,ox+104*k,778)+t(ox+52*k,792,'104 m','middle');
+s+=li(930,oy-350,930,oy+350)+li(922,oy-350,938,oy-350)+li(922,oy+350,938,oy+350)+t(944,oy+5,'100 m');s+=t(ox+23*k,oy-390+18,'Stratolaunch, 117 m span','start',d)+t(ox+44*k,oy-262,'Lift fan, 11 m','middle')+li(ox+52*k,oy-262,ox+65.5*k,oy-206)+t(ox-70,oy-50,'Cockpit','middle')+li(ox-52,oy-44,ox+14,oy-6)+t(ox+88*k,oy+225,'Two engine pairs','start')+li(ox+90*k,oy+210,ox+92*k,oy+128);
+$('top').setAttribute('viewBox','0 -40 1020 850');$('top').innerHTML=s;}
+// side cutaway
+{const k=9,ox=40,gy=300,y=h=>gy-h*k,x=m=>ox+m*k;let s=li(0,gy,1010,gy,d);
+s+=`<path d="M${x(0)} ${y(5.5)} Q${x(6)} ${y(9.5)} ${x(20)} ${y(12)} Q${x(50)} ${y(14)} ${x(84)} ${y(12.5)} L${x(104)} ${y(10.5)} L${x(98)} ${y(8.6)} L${x(86)} ${y(2.2)} L${x(18)} ${y(2.2)} Q${x(4)} ${y(3)} ${x(0)} ${y(5.5)}Z" fill="#ffffff22" stroke="${w}" stroke-width="2.5"/><path d="M${x(84)} ${y(12.5)} L${x(94)} ${y(21)} L${x(101)} ${y(21)} L${x(100)} ${y(11)}Z" fill="#ffffff22" stroke="${w}" stroke-width="2"/>`;
+s+=`<rect x="${x(20)}" y="${y(9.5)}" width="${64*k}" height="${6.5*k}" fill="#0b2f63" stroke="${o}" stroke-width="2"/>`;
+const deck=(a,b,h,n)=>`<rect x="${x(a)}" y="${y(h+2)}" width="${(b-a)*k}" height="${2*k}" fill="#0b2f63" stroke="${w}" stroke-width="1.5"/>`+t(x((a+b)/2),y(h+.55),n,'middle');s+=deck(4,19.6,4.7,1)+deck(7.6,19.6,6.9,2)+deck(14,19.6,9.1,3)+li(x(10),y(4.7),x(10),y(6.7))+`<path d="M${x(1.6)} ${y(6.5)} L${x(3.6)} ${y(7.6)} L${x(3.9)} ${y(6.2)} L${x(1.9)} ${y(5.7)}Z" fill="#0b2f63" stroke="${w}"/>`;
+s+=`<path d="M${x(84)} ${y(3)} L${x(97)} ${y(.1)}" stroke="${w}" stroke-width="5"/>`+li(x(21),y(9.1),x(96),y(9.1),o,'stroke-dasharray="none"');
+const tank=m=>`<rect x="${x(m)}" y="${y(4.3)}" width="${6.6*k}" height="${.95*k}" rx="4" fill="${w}"/><rect x="${x(m+1.9)}" y="${y(5.3)}" width="${2.8*k}" height="${.9*k}" rx="3" fill="${w}"/>`+li(x(m+1.9),y(4.9),x(m-1.2),y(4.9),w);s+=[23,31.5,40].map(tank).join('');
+const box=(m,h)=>`<rect x="${x(m)}" y="${y(h+2.4)}" width="${3.6*k}" height="${2.3*k}" fill="${d}" stroke="#0b2f63"/>`;s+=box(50,3)+box(54,3)+box(58,3)+box(50,5.4)+box(66,4.7);
+for(const m of[67.8,89])s+=`<rect x="${x(m-1.6)}" y="${y(9.4)}" width="${3.2*k}" height="7" fill="${o}"/>`+li(x(m),y(8.7),x(m),y(m<80?7.1:4.6),o);s+=box(87.2,2.2);
+for(let i=0;i<12;i++)s+=`<circle cx="${x(38+i*2.1)}" cy="${y(.8)}" r="7" fill="#0b2f63" stroke="${w}" stroke-width="2"/>`;for(let i=0;i<4;i++)s+=`<circle cx="${x(12+i*2.1)}" cy="${y(.8)}" r="7" fill="#0b2f63" stroke="${w}" stroke-width="2"/>`;
+for(const[m,h]of[[30,13.2],[80,13.2],[27,2],[82,2.2]])s+=`<circle cx="${x(m)}" cy="${y(h)}" r="6" fill="${o}"/>`;
+s+=t(x(7),y(15),'Three decks','middle')+li(x(7),y(14.4),x(10),y(8.9))+t(x(68),y(17.5),'Roof crane, 40 t','middle',o)+li(x(68),y(17),x(68),y(9.6),o)+t(x(42),y(17.5),'Tanks and stacked pallets','middle')+li(x(42),y(17),x(44),y(5.4))+t(x(24),y(17.5),'Gun turret','middle',o)+li(x(24),y(17),x(29.6),y(14),o)+t(x(98),y(-2.6),'Rear ramp','middle')+t(x(52),y(-2.6),'96 wheels in the real layout','middle');
+$('side').setAttribute('viewBox','0 95 1010 245');$('side').innerHTML=s;}
+// rocket cutaway
+{const k=20,cx=190,by=590,y=h=>by-h*k,r=1.875*k,c='currentColor',h='var(--hot)',T=(yy,s)=>`<line x1="${cx+r+4}" x2="${cx+75}" y1="${yy}" y2="${yy}" stroke="${c}"/><text x="${cx+82}" y="${yy+5}" font-size="15" font-family="Barlow,sans-serif" fill="${c}">${s}</text>`;let s=`<path d="M${cx-r} ${y(3)} V${y(20.5)} Q${cx-r} ${y(25)} ${cx} ${y(26)} Q${cx+r} ${y(25)} ${cx+r} ${y(20.5)} V${y(3)}Z" fill="none" stroke="${c}" stroke-width="2.5"/>`;
+s+=`<rect x="${cx-r+5}" y="${y(17)}" width="${2*r-10}" height="${7.6*k}" rx="12" fill="var(--blue)"/><rect x="${cx-r+5}" y="${y(9)}" width="${2*r-10}" height="${5.7*k}" rx="12" fill="#6f9ad4"/><rect x="${cx-16}" y="${y(21.8)}" width="32" height="68" fill="${h}"/><rect x="${cx-29}" y="${y(21)}" width="11" height="40" fill="${h}" opacity=".6"/><rect x="${cx+18}" y="${y(21)}" width="11" height="40" fill="${h}" opacity=".6"/>`;
+for(const q of[-1,1])s+=`<rect x="${q<0?cx-r-26:cx+r+2}" y="${y(17.6)}" width="24" height="16" fill="none" stroke="${c}" stroke-width="2"/><path d="M${cx+q*r} ${y(5)} L${cx+q*(r+52)} ${y(.1)} h${q*14} M${cx+q*(r+48)} ${y(.5)} L${cx+q*r} ${y(3)}" fill="none" stroke="${c}" stroke-width="3"/>`;for(const q of[-1,0,1])s+=`<path d="M${cx+q*23-5} ${y(3)} l-6 26 h22 l-6 -26Z" fill="${c}"/>`;
+s+=T(y(23.6),'Nose doors, stay attached')+T(y(20.4),'Satellite')+T(y(16.2),'Steering fins')+T(y(13),'Oxidizer')+T(y(6.6),'Fuel')+T(y(2.5),'Seven engines');$('rocket').setAttribute('viewBox','90 55 400 550');$('rocket').innerHTML=s;$('rocket').style.maxWidth='480px';}
+// flight path
+{const c='currentColor',h='var(--hot)',T=(x,y,s,a='middle')=>`<text x="${x}" y="${y}" font-size="15" font-family="Barlow,sans-serif" text-anchor="${a}" fill="${c}">${s}</text>`;let s=`<path d="M0 330 Q500 250 1000 330 V350 H0Z" fill="var(--blue)"/><path d="M500 288 C500 180 560 90 700 90 H990" fill="none" stroke="${c}" stroke-width="3"/><path d="M10 90 H170 C330 90 470 150 494 286" fill="none" stroke="${h}" stroke-width="3" stroke-dasharray="9 6"/><path d="M990 90 C1010 70 1010 50 990 45 H20 C-2 50 -2 80 10 90" fill="none" stroke="${c}" stroke-dasharray="2 6"/><rect x="470" y="288" width="56" height="7" fill="${h}"/>`;
+s+=T(560,276,'Pad','start')+T(612,190,'Climb','start')+T(760,118,'Orbit at 80 km')+T(890,78,'Release satellite')+`<rect x="880" y="84" width="16" height="12" fill="${h}"/>`+T(500,36,'Wait for the lap over the pad')+T(120,118,'Braking burn')+T(285,170,'Fall, steer with fins')+T(395,240,'Landing burn');$('flight').setAttribute('viewBox','0 15 1000 335');$('flight').innerHTML=s;}
+const rows=(i,a)=>$(i).innerHTML=a.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+rows('loads',[['Tank company, 14 Warhauls','192 t','Yes','Three lanes, five rows'],['Heavy company, 9 Bulwarks','about 560 t','No, runway only','Three lanes, three rows'],['Air defence battery: 4 launchers, radar, command, 2 close defence, reloads','about 150 t','Yes','Launchers by the ramp, reloads on pallets'],['1,200 combat kerbals with kit','about 180 t','Yes','Two decks of fold-out seats, jump doors on both sides'],['Mixed: 4 tanks, 4 troop carriers, 10 pallets','about 230 t','Yes','Vehicles in the middle, pallets stacked by the crane']]);
+rows('sats',[['Camera','0.9 t','Low, tilted','Pictures of a base or front line as it passes over'],['Radar eye','2.4 t','Low, tilted','Sees ships and vehicles through cloud and at night'],['Missile watch','1.8 t','High, fixed over one side','Warns of launches with place and heading'],['Navigation','6 × 0.5 t','Middle height, six at once','Keeps GPS weapons and aircraft accurate'],['Relay','1.2 t','High, fixed','Joins far bases, ships and drones in one network'],['Listener','1.0 t','Low, tilted','Finds radars that are switched on'],['Inspector','0.8 t','Changes orbit','Follows another satellite, looks at it or shoves it away']]);
+const n=(v,f=0)=>v.toLocaleString('en-US',{maximumFractionDigits:f});
+function plane(){const up=$('m-up').checked,c=+$('cargo').value,M=+$('mach').value,max=up?1241:1800;$('cargo-n').textContent=n(c)+' t';$('mach-n').textContent='Mach '+M.toFixed(1);const f=Math.min(440,max-760-c);if(f<60){$('plane').innerHTML=`<strong class="bad">Too heavy to go straight up</strong>Only ${n(Math.max(0,f))} t of weight is left for fuel. Drop to about 250 t of cargo or use the runway.`;return}
+const m=760+c+f*.55,v=M*295,q=.5*.194*v*v/1000,L=m*g/(q*4000),D=q*4000*(.017+.35*L*L),s=f*.85/(D*.031/1000),km=s*v/1000;$('plane').innerHTML=`<strong>${n(Math.round(km/50)*50)} km in ${n(s/60)} minutes</strong>Take-off weight ${n(760+c+f)} t with ${n(f)} t of fuel. It keeps 15% in reserve. ${km>1885?'That reaches any place on Kerbin without refuelling.':'The far side of Kerbin is 1,885 km away, so that trip needs a tanker or a stop.'}`}
+function rock(){const p=+$('sat').value,inc=$('o-in').checked,ve=325*g,left=108.7*Math.exp(-(inc?3600:3400)/ve)-22-p,r=left>0?ve*Math.log((22+left)/22):0,x=r-490;$('sat-n').textContent=n(p,1)+' t';$('rock').innerHTML=x<0?`<strong class="bad">It would not get home</strong>${n(r)} m/s left in orbit, but braking and landing need about 490.`:`<strong${x<100?' class="bad"':''}>${n(x)} m/s to spare</strong>${n(r)} m/s left in orbit, about 490 needed to brake and land.${x<100?' That is too thin to rely on.':''}`}
+for(const i of['m-run','m-up','cargo','mach'])$(i).addEventListener('input',plane);for(const i of['sat','o-eq','o-in'])$(i).addEventListener('input',rock);plane();rock();
+}</script>
+<script type="module">const h=self.claude?.hot,k=['m-run','m-up','cargo','mach','sat','o-eq','o-in'],e=i=>document.getElementById(i);h?.snapshot(()=>Object.fromEntries(k.map(i=>[i,e(i).type=='radio'?e(i).checked:e(i).value])));h?.ready?.(d=>{for(const i of k)if(d&&i in d){if(e(i).type=='radio')e(i).checked=d[i];else e(i).value=d[i];e(i).dispatchEvent(new Event('input'))}})</script>
+</body></html>

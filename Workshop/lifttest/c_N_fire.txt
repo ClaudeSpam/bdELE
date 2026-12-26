@@ -1,0 +1,11 @@
+wait 2
+east -1
+air 7500 210
+wait 2
+fire Firebrand 38
+watch 60
+fire Nightfall 22
+wait 3
+fire Firebrand 38
+watch 50
+state end

@@ -1,0 +1,41 @@
+other game running: D:\KSP_Dev\KSP_Retooled2\KSP_x64.exe
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stratohaul Bomber
+[LT] craft ELE Stratohaul Bomber parts 35 mass 116 control True: ELE.OldKing, ELE.Nightfall, ELE.Firebrand, ELE.OldKing, ELE.Nightfall, ELE.Firebrand
+[LT] in the air at 7500 m, 210 m/s, parts 35, FLYING
+[LT] fire Firebrand at 38 km, warhead Nuke, standoff 8660 m, mass 2.60
+[LT] t0 plane roll 0 7500 m 34 parts [Firebrand alt 7501 agl 7432 speed 210 to go 38.44 km Drop]
+[LT] shot nuke_Firebrand_away
+[LT] t5 plane roll 0 7500 m 34 parts [Firebrand alt 7350 agl 7284 speed 579 to go 36.50 km Boost]
+[LT] t10 plane roll 0 7500 m 34 parts [Firebrand alt 6958 agl 6958 speed 804 to go 32.94 km Cruise]
+[LT] t15 plane roll 0 7500 m 34 parts [Firebrand alt 6339 agl 6339 speed 870 to go 28.76 km Cruise]
+[LT] t20 plane roll 0 7500 m 34 parts [Firebrand alt 5571 agl 5571 speed 915 to go 24.30 km Cruise]
+[LT] t25 plane roll 0 7500 m 34 parts [Firebrand alt 4756 agl 4756 speed 945 to go 19.66 km Cruise]
+[LT] t30 plane roll 0 7500 m 34 parts [Firebrand alt 3997 agl 3997 speed 1017 to go 14.87 km Cruise]
+[LT] t35 plane roll 0 7500 m 34 parts [Firebrand alt 3239 agl 3239 speed 1144 to go 9.53 km Cruise]
+[LT] t40 plane roll 0 7500 m 34 parts [Firebrand alt 1788 agl 1788 speed 1245 to go 3.65 km Cruise]
+[LT] Firebrand ENDED after 43 s, 514 m from target, top 7501 m, speed 1294; blasts now 1, own parts 34
+[LT] shot nuke_Firebrand_blast1
+[LT] shot nuke_Firebrand_blast6
+[LT] shot nuke_Firebrand_blast9
+[LT] fire Nightfall at 22 km, warhead Nuke, standoff 6124 m, mass 1.50
+[LT] fire Firebrand at 38 km, warhead Nuke, standoff 8660 m, mass 2.60
+[LT] shot nuke_Nightfall_away
+[LT] t0 plane roll 0 7500 m 32 parts [Nightfall alt 7445 agl 7445 speed 310 to go 22.33 km Boost open] [Firebrand alt 7501 agl 7501 speed 210 to go 38.37 km Drop]
+[LT] shot nuke_Firebrand_away
+[LT] t5 plane roll 0 7500 m 32 parts [Nightfall alt 7241 agl 7241 speed 392 to go 20.56 km Cruise open] [Firebrand alt 7349 agl 7349 speed 580 to go 36.43 km Boost]
+[LT] t10 plane roll 0 7500 m 32 parts [Nightfall alt 6922 agl 6922 speed 407 to go 18.61 km Cruise open] [Firebrand alt 6956 agl 6956 speed 804 to go 32.86 km Cruise]
+[LT] t15 plane roll 0 7500 m 32 parts [Nightfall alt 6521 agl 6521 speed 408 to go 16.62 km Cruise open] [Firebrand alt 6339 agl 6339 speed 870 to go 28.70 km Cruise]
+[LT] t20 plane roll 0 7500 m 32 parts [Nightfall alt 6108 agl 6108 speed 399 to go 14.65 km Cruise open] [Firebrand alt 5570 agl 5570 speed 915 to go 24.24 km Cruise]
+[LT] t25 plane roll 0 7500 m 32 parts [Nightfall alt 5703 agl 5703 speed 388 to go 12.74 km Cruise open] [Firebrand alt 4755 agl 4755 speed 945 to go 19.60 km Cruise]
+[LT] t30 plane roll 0 7500 m 32 parts [Nightfall alt 5307 agl 5307 speed 378 to go 10.90 km Cruise open] [Firebrand alt 3992 agl 3992 speed 1020 to go 14.77 km Cruise]
+[LT] t35 plane roll 0 7500 m 32 parts [Nightfall alt 4652 agl 4652 speed 418 to go 8.97 km Cruise open] [Firebrand alt 3231 agl 3231 speed 1146 to go 9.45 km Cruise]
+[LT] t40 plane roll 0 7500 m 32 parts [Nightfall alt 3730 agl 3730 speed 459 to go 6.79 km Cruise open] [Firebrand alt 1752 agl 1752 speed 1247 to go 3.54 km Cruise]
+[LT] Firebrand ENDED after 43 s, 522 m from target, top 7501 m, speed 1294; blasts now 1, own parts 32
+[LT] shot nuke_Firebrand_blast1
+[LT] t45 plane roll 0 7500 m 32 parts [Nightfall alt 2614 agl 2614 speed 495 to go 4.42 km Cruise open]
+[LT] shot nuke_Firebrand_blast6
+[LT] shot nuke_Firebrand_blast9
+[LT] Nightfall still flying, 1.9 km to go
+[LT] state lean 90.3 speed 209.92 height 7499.8 parts 32 FLYING
+[LT] done all

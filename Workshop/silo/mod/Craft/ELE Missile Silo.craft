@@ -1,0 +1,96 @@
+ship = ELE Missile Silo
+version = 1.12.5
+description = ICBM in its silo. Move it to open ground, right-click the silo and press Dig In Here. Pick a GPS target in the BDArmory window, select Reckoning, fire, and be a long way from wherever it lands.
+type = SPH
+size = 19,26,19
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Base
+PART
+{
+	part = ELE.Silo_4240000001
+	partName = Part
+	pos = 0,0,0
+	attPos = 0,0,0
+	attPos0 = 0,0,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.Reckoning_4240000002
+	link = missileController_4240000003
+	attN = missile,ELE.Reckoning_4240000002
+}
+PART
+{
+	part = ELE.Reckoning_4240000002
+	partName = Part
+	pos = 0,12.02,0
+	attPos = 0,0,0
+	attPos0 = 0,12.02,0
+	rot = -0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = -0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.Silo_4240000001
+}
+PART
+{
+	part = missileController_4240000003
+	partName = Part
+	pos = -4.75,23.62,-5
+	attPos = 0,0,0
+	attPos0 = -4.75,23.62,-5
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.Silo_4240000001
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 200000
+	}
+}

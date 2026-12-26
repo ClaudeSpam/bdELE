@@ -1,0 +1,61 @@
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Joint Turret
+[LT] start 25 parts, 3 bodies (3 of parts), 3 joints, loose 1
+[LT] gun fires along own axes (0.0, 0.0, -1.0)
+[LT] merged: 25 parts, 3 bodies (3 of parts), 3 joints, loose 1; servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] DIAG IR.Rotatron.Basic.v3 pos 0.00 cmd 0 moving False power True rails False swap False joint on IR.Rotatron.Basic.v3 to probeStackLarge motion Locked drive 3.402823E+38/3.402823E+38 target (0.0, 0.0, 0.0) asleep False/False mass 0.10 inertia (0.1, 0.0, 0.1) hosts IR.Rotatron.Basic.v3
+[LT] DIAG IR.Pivotron.Basic.v3 pos 0.00 cmd 0 moving False power True rails False swap False joint on IR.Pivotron.Basic.v3 to IR.Rotatron.Basic.v3 motion Locked drive 3.402823E+38/3.402823E+38 target (0.0, 0.0, 0.0) asleep False/False mass 1.26 inertia (0.0, 0.0, 0.1) hosts IR.Pivotron.Basic.v3
+[LT] api ready True
+[LT] IR window shows 1 groups: Default Group x2
+[LT] before servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow right 4 s servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow left 4 s servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow centre servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] DIAG IR.Rotatron.Basic.v3 pos 0.00 cmd 0 moving False power True rails False swap False joint on IR.Rotatron.Basic.v3 to probeStackLarge motion Locked drive 3.402823E+38/3.402823E+38 target (0.0, 0.0, 0.0) asleep False/False mass 0.10 inertia (0.1, 0.0, 0.1) hosts IR.Rotatron.Basic.v3
+[LT] DIAG IR.Pivotron.Basic.v3 pos 0.00 cmd 0 moving False power True rails False swap False joint on IR.Pivotron.Basic.v3 to IR.Rotatron.Basic.v3 motion Locked drive 3.402823E+38/3.402823E+38 target (0.0, 0.0, 0.0) asleep False/False mass 1.26 inertia (0.0, 0.0, 0.1) hosts IR.Pivotron.Basic.v3
+[LT] LOST batteryBankLarge: COLLISION  by the surface at agl 0.7
+[LT] t1 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t2 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t3 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t4 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t5 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t10 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t15 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t20 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t25 rounds 0 | 710 m, off aim 90.4, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] GUARD RESULT aimed after -1 s, first shot -1 s, rounds 0, target 3/3 parts, health 3025/3025, off aim while firing mean -1.00 worst 0.00
+[LT] DIAG IR.Rotatron.Basic.v3 pos 0.00 cmd 3.967798 moving True power True rails False swap False joint on IR.Rotatron.Basic.v3 to probeStackLarge motion Locked drive 3.402823E+38/3.402823E+38 target (356.0, 0.0, 0.0) asleep False/False mass 0.10 inertia (0.1, 0.0, 0.1) hosts IR.Rotatron.Basic.v3
+[LT] DIAG IR.Pivotron.Basic.v3 pos 0.00 cmd 3.967798 moving True power True rails False swap False joint on IR.Pivotron.Basic.v3 to IR.Rotatron.Basic.v3 motion Locked drive 3.402823E+38/3.402823E+38 target (356.0, 0.0, 0.0) asleep False/False mass 1.26 inertia (0.0, 0.0, 0.1) hosts IR.Pivotron.Basic.v3
+[LT] LOST batteryBankLarge: CRASH  by Terrain at agl 0.7
+[LT] t1 rounds 0 | 1110 m, off aim 53.8, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t2 rounds 0 | 1145 m, off aim 51.3, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t3 rounds 0 | 1182 m, off aim 49.0, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t4 rounds 0 | 1220 m, off aim 46.9, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t5 rounds 0 | 1260 m, off aim 44.9, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t10 rounds 0 | 1482 m, off aim 36.8, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t15 rounds 0 | 1727 m, off aim 30.9, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t20 rounds 0 | 1990 m, off aim 26.5, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] t25 rounds 0 | 2262 m, off aim 23.2, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] GUARD RESULT aimed after -1 s, first shot -1 s, rounds 0, target 3/3 parts, health 3025/3025, off aim while firing mean -1.00 worst 0.00
+[LT] end: 25 parts, 3 bodies (3 of parts), 3 joints, loose 1; servos 0.0 / 0.0, gun elevation 0.1, lean 0.1, speed 0.00, parts 25
+[LT] solid 0: 25 parts, 15 bodies (15 of parts), 21 joints, loose 1; servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] api ready True
+[LT] IR window shows 1 groups: Default Group x2
+[LT] before servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow right 4 s servos 28.1 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow left 4 s servos 0.1 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] arrow centre servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] DIAG IR.Rotatron.Basic.v3 pos 0.00 cmd 0 moving False power True rails False swap False joint on IR.Rotatron.Basic.v3 to adapterSize2-Size1 motion Free drive 60000/28 target (0.0, 0.0, 0.0) asleep False/False mass 0.10 inertia (0.1, 0.0, 0.1) hosts IR.Rotatron.Basic.v3
+[LT] DIAG IR.Pivotron.Basic.v3 pos -0.23 cmd 0 moving False power True rails False swap False joint on IR.Pivotron.Basic.v3 to IR.Rotatron.Basic.v3 motion Locked drive 3.402823E+38/3.402823E+38 target (0.0, 0.0, 0.0) asleep False/False mass 0.10 inertia (0.0, 0.0, 0.0) hosts IR.Pivotron.Basic.v3
+[LT] LOST batteryBankLarge: CRASH  by Terrain at agl 0.7
+[LT] t1 rounds 0 | 1111 m, off aim 53.8, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t2 rounds 0 | 1145 m, off aim 51.3, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t3 rounds 0 | 1182 m, off aim 49.1, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t4 rounds 0 | 1220 m, off aim 47.0, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t5 rounds 0 | 1260 m, off aim 45.0, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t10 rounds 0 | 1483 m, off aim 36.8, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t15 rounds 0 | 1729 m, off aim 30.9, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t20 rounds 0 | 1991 m, off aim 26.5, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] t25 rounds 0 | 2263 m, off aim 23.2, parts 3/3, health 3025/3025 | target seen weapon Vulcan (Hidden) | servos 0.0 / -0.2, gun elevation -0.1, lean 0.1, speed 0.00, parts 25
+[LT] GUARD RESULT aimed after -1 s, first shot -1 s, rounds 0, target 3/3 parts, health 3025/3025, off aim while firing mean -1.00 worst 0.00
+[LT] done all

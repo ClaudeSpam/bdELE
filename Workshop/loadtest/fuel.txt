@@ -1,0 +1,28 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] load ELE Fuel Tanker: 9 parts, 29.4 t, landed True, stock -
+[ELETest] load spawned ELE Shard 9 parts None
+[ELETest] load tanker 9 parts 29.4 t, plane fuel 216/720, tanker 2400
+[ELETest] load fuel 0.0: Ready
+[ELETest] load fuel 0.0: Crew getting out
+[ELETest] load   at 1.0,1.1 goal 1.9,1.1 hose False plugged False; hose 0.0 m
+[ELETest] load fuel 5.7: Running out the hose
+[ELETest] load   at 0.4,-6.8 goal 6.4,-13.3 hose True plugged False; at 0.9,-6.3 goal 0.9,-6.5 hose False plugged False; hose 2.3 m
+[ELETest] load   at 5.5,-12.3 goal 6.4,-13.3 hose True plugged False; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 9.9 m
+[ELETest] load fuel 13.0: Plugging in
+[ELETest] load fuel 14.5: Pumping
+[ELETest] load   at 6.3,-13.1 goal 6.4,-13.3 hose True plugged True; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 11.9 m
+[ELETest] load   at 6.3,-13.1 goal 6.4,-13.3 hose True plugged True; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 11.9 m
+[ELETest] load fuel 25.7: Taking the hose in
+[ELETest] load   at 2.8,-9.4 goal 6.4,-13.3 hose True plugged False; at 0.9,-6.4 goal 0.9,-6.5 hose False plugged False; hose 6.5 m
+[ELETest] load fuel 33.0: Crew getting in
+[ELETest] load   at 1.4,-1.7 goal 1.9,1.1 hose False plugged False; at 1.6,-1.2 goal 1.9,1.1 hose False plugged False; hose 0.0 m
+[ELETest] load plane 720/720, tanker 1896, given 504, hose 12.0 m, took 39 s, Ready
+[ELETest] load CHECK started by itself: PASS
+[ELETest] load CHECK plane full: PASS
+[ELETest] load CHECK nothing made up: PASS
+[ELETest] load CHECK two crew out: PASS
+[ELETest] load CHECK crew back in: PASS
+[ELETest] load drive ELE Fuel Tanker: top 19.3 m/s, went 189 m, turned 111 deg, most lean 8.2 deg, speed after braking 0.0, parts 9 -> 9
+[ELETest] load CHECK drives and stops ELE Fuel Tanker: PASS
+[ELETest] ALLDONE

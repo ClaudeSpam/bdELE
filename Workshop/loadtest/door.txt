@@ -1,0 +1,10 @@
+[ELETest] flight ready
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+[ELETest] load spawned ELE Thunderhead Bomber 14 parts None
+[ELETest] load ELE.ThuBody: airlock airlockCrew
+[ELETest] load CHECK hatch the inside door looks for is there: PASS
+[ELETest] load CHECK game uses it as the way out: PASS
+[ELETest] load CHECK pilot steps out: PASS
+[ELETest] load kerbal at 0.3 m from hatch, ladder True, plane 14 parts
+[ELETest] load CHECK holds the ladder: PASS
+[ELETest] ALLDONE

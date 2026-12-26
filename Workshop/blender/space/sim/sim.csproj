@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net48</TargetFramework><OutputType>Exe</OutputType><LangVersion>preview</LangVersion><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Sim.cs;D:\KSP_Dev\bdELE\BDArmoryAvionics\Source\Space\LifterBrain.cs"/></ItemGroup></Project>

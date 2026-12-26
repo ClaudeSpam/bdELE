@@ -1,0 +1,42 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] crate heavy loader 14 parts 55.6 t lean 0.4 rails 1 rail1(0.0, -18.6, -1.2)ELE.Reckoning rail2(0.0, -10.4, -0.7)- rail3(0.0, -10.4, -0.7)- rail4(0.0, -10.4, -0.7)-
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.8, 1.5, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.8, 1.5, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.8, 0.3, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.8, 0.3, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (-0.8, -7.0, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (0.8, -7.0, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (-0.8, -8.4, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelDrive (0.8, -8.4, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.8, -9.8, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.8, -9.8, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (-0.8, -11.2, 0.6) grounded True
+[ELETest] crate   wheel ELE.HeavyWheelSteer (0.8, -11.2, 0.6) grounded True
+[ELETest] crate drove at 9.6 m/s, turned 111, most lean 10.1, stopped in 16.6 m, parts 14 -> 14, mass 55.6
+[ELETest] crate CHECK drives and stays whole: FAIL
+[ELETest] crate lean 5.0
+[ELETest] crate CHECK ICBM on one rail: PASS
+[ELETest] crate   lowest -0.77
+[ELETest] crate ELE Reckoning Launch Site: 3 parts, 48.00 t, type Base, tilt 90.0, moved 1.08
+[ELETest] crate slots 1, near 1, tilt 0.0
+[ELETest] crate Loading 1
+[ELETest] crate stand it up: Loading Reckoning ICBM
+[ELETest] crate stand it up took 23 s, Ready, rack -, slots ELE.Reckoning
+[ELETest] crate CHECK ICBM stands on its table: PASS
+[ELETest] crate tilt 0.0, joint True
+[ELETest] crate truck now 21.6 t lean 0.2
+[ELETest] crate Unloading 1
+[ELETest] crate take it down: Unloading Reckoning ICBM
+[ELETest] crate take it down took 18 s, Ready, rack ELE.Reckoning, slots -
+[ELETest] crate CHECK ICBM back on the truck: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] crate after reload: rails 1 rail1(0.0, -18.6, -1.6)ELE.Reckoning rail2(0.0, -10.4, -0.7)- rail3(0.0, -10.4, -0.7)- rail4(0.0, -10.4, -0.7)- lean 0.6 parts 14
+[ELETest] crate CHECK rails and missile kept in the save: PASS
+[ELETest] crate target 
+[ELETest] crate Park beside a missile launcher
+[ELETest] crate stand it up again: Ready
+[ELETest] crate stand it up again took 0 s, Ready, rack ELE.Reckoning, slots 
+[ELETest] crate CHECK stands again after reload: FAIL
+[ELETest] ALLDONE

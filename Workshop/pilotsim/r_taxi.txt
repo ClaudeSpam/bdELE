@@ -1,0 +1,8 @@
+== taxi
+  ok   Kestrel              parked 0.0,-1.5 m off, max 14 m/s, line 0.4 m, 111 s
+  ok   Stratohaul           parked -0.1,-1.5 m off, max 14 m/s, line 4.4 m, 118 s
+  ok   Meridian             parked -0.1,-1.5 m off, max 14 m/s, line 5.3 m, 118 s
+  ok   Prop trainer         parked 0.0,-1.5 m off, max 13 m/s, line 0.6 m, 112 s
+  ok   Badly predicted jet  parked 0.0,-1.5 m off, max 14 m/s, line 0.3 m, 111 s
+  ok   Under-predicted jet  parked 0.0,-1.6 m off, max 14 m/s, line 0.3 m, 111 s
+0 failed, 309 ms

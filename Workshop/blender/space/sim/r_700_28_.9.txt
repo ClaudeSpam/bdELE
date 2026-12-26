@@ -1,0 +1,17 @@
+==== 700 km, 28 deg, drag x0.9
+      126 s Ascent      -> Coast       h    42.2 km  v  1728  orbit -337x86  fuel 41.8 t  off -1.00 km
+      273 s Coast       -> Circularise h    85.2 km  v  1515  orbit -338x86  fuel 41.8 t  off -1.00 km
+      303 s Circularise -> Transfer    h    85.4 km  v  2095  orbit 85x85  fuel 31.4 t  off -1.00 km
+     2082 s Transfer    -> Payload     h    85.7 km  v  2422  orbit 85x700  fuel 26.3 t  off -1.00 km
+     2112 s Payload     -> PlanReturn  h    87.7 km  v  2416  orbit 85x700  fuel 26.3 t  off -1.00 km
+          inclination 28.00
+     2113 s PlanReturn  -> Phasing     h    87.8 km  v  2415  orbit 85x700  fuel 26.3 t  off -1.00 km
+     5378 s Phasing     -> Deorbit     h    85.4 km  v  2428  orbit 85x715  fuel 26.2 t  off -1.00 km
+    20429 s Deorbit     -> Trim        h   715.0 km  v   993  orbit 26x715  fuel 25.7 t  off -1.00 km
+    21845 s Trim        -> Fall        h    73.0 km  v  2448  orbit 24x713  fuel 24.4 t  off 0.38 km
+    21989 s Fall        -> EntryBurn   h    24.0 km  v  2110  orbit -101x46  fuel 22.9 t  off 0.67 km
+    22044 s EntryBurn   -> Glide       h    13.0 km  v   480  orbit -580x15  fuel 12.4 t  off 0.51 km
+    22087 s Glide       -> Landing     h     3.1 km  v   274  orbit -596x7  fuel 12.4 t  off 0.74 km
+TOUCH 1.3 m/s down, 0.0 m/s sideways, 0 m off, lean 0.1 deg, fuel left 6.6 t, max q 46 kPa
+    22134 s Landing     -> Down        h     0.1 km  v     0  orbit -598x0  fuel 6.6 t  off 0.00 km
+end phase Down Landed, 0 m from the middle of the pad, day 1.0

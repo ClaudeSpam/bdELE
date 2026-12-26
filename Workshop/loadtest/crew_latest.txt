@@ -1,0 +1,134 @@
+STATE done after 233s
+[ELETest] flight ready
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+[ELETest] load spawned ELE Kestrel Armed 20 parts None
+[ELETest] load slot ELE.FtrBody bahaAim120 from pivot 7.8 m flat, -0.2 high, over ground 1.05, axial False, way 7.8 (flat 7.8, up -0.6) > 7.8 (flat 7.7, up -1.0) > 6.6 (flat 6.5, up -1.0), reach 8.8, clear 0.38, real pivot off 0.00
+[ELETest] load slot ELE.FtrBody bahaAim120 from pivot 8.1 m flat, -0.2 high, over ground 1.05, axial False, way 8.0 (flat 8.0, up -0.6) > 8.1 (flat 8.0, up -1.0) > 6.9 (flat 6.8, up -1.0), reach 8.8, clear 0.38, real pivot off 0.00
+[ELETest] load slot ELE.FtrBody bahaAim120 from pivot 8.3 m flat, -0.2 high, over ground 1.05, axial False, way 8.3 (flat 8.3, up -0.6) > 8.3 (flat 8.3, up -1.0) > 7.1 (flat 7.1, up -1.0), reach 8.8, clear 0.38, real pivot off 0.00
+[ELETest] load slot ELE.FtrBody bahaAim120 from pivot 8.6 m flat, -0.2 high, over ground 1.05, axial False, way 8.6 (flat 8.5, up -0.6) > 8.6 (flat 8.5, up -1.0) > 7.4 (flat 7.3, up -1.0), reach 8.8, clear 0.38, real pivot off 0.00
+[ELETest] load stock 2 bahaAim120, truck 7 plane 20
+[ELETest] load unload: Unloading 4
+[ELETest] load unload 0.0: Opening bay doors
+[ELETest] load   
+[ELETest] load unload 1.6: Unloading AIM-120 AMRAAM Missile
+[ELETest] load   0 Work at -2.8,-5.2,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.2,-4.3,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -2.9,-7.0,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -7.4,-5.6,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] load   0 Work at -1.4,-5.1,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -5.4,-5.2,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -1.0,-4.2,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -4.6,-4.7,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -2.4,-4.4,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.5,-3.2,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] load   0 Work at -2.4,-4.4,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.3,-3.3,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load unload took 37.6 s, moved 4, Ready, stock 6 bahaAim120 | -, -, -, -
+[ELETest] load CHECK unload three out: PASS
+[ELETest] load CHECK unload crew stayed out: PASS
+[ELETest] load fill: Loading 4
+[ELETest] load fill 0.0: Loading AIM-120 AMRAAM Missile
+[ELETest] load   0 Work at -1.9,-2.4,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -4.5,-3.2,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] load   0 Work at -2.8,-5.2,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.7,-5.1,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -2.7,-7.0,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -7.4,-5.6,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -2.7,-6.1,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -7.2,-4.7,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] load   0 Work at -2.2,-4.7,0.8 ready True stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.6,-3.4,0.8 ready True stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load   0 Work at -2.4,-4.1,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068; 1 Work at -6.2,-3.2,0.8 ready False stool 0.25 step 0.00 9 skins, gear True, suit True, shoulder -0.095,0.068; 2 Work at -2.4,2.8,0.8 ready False stool 0.25 step 0.00 8 skins, gear True, suit True, shoulder -0.095,0.068
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <907203a8dfa44737a08c44fb7b2dcc13>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.DecoupleFromVessel (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at Part.decouple (System.Single breakForce) [0x00000] in <c002b53651c84d04878efdff962248db>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <2bd6056b77dd4872b035a507df417308>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <ac3bc38c4efa489586e1196671c0c015>:0 
+[ELETest] load fill took 36.1 s, moved 4, Ready, stock 2 bahaAim120 | bahaAim120, bahaAim120, bahaAim120, bahaAim120
+[ELETest] load CHECK fill three out: PASS
+[ELETest] load CHECK fill crew stayed out: PASS
+[ELETest] load CHECK plane full again: PASS
+[ELETest] load CHECK no part lost: PASS
+[ELETest] load CHECK crew back in: PASS
+[ELETest] load done
+[ELETest] ALLDONE

@@ -1,0 +1,18 @@
+// Development only. Stays alive in the test game and runs every new test DLL it is given, without a restart.
+using System; using System.Collections; using System.Collections.Generic; using System.IO; using System.Linq; using System.Reflection; using UnityEngine;
+[KSPAddon(KSPAddon.Startup.Instantly, true)]
+public class WarmHost : MonoBehaviour {
+  const string Dir = "D:/KSP_Dev/warm/run/"; public static WarmHost I; int round; static StreamWriter log; readonly Dictionary<string, int> bad = new Dictionary<string, int>(); GameObject stage;
+  void Awake() { if (I != null) { Destroy(gameObject); return; } I = this; DontDestroyOnLoad(gameObject); Directory.CreateDirectory(Dir); AppDomain.CurrentDomain.AssemblyResolve += (s, a) => { var n = new AssemblyName(a.Name).Name; return AppDomain.CurrentDomain.GetAssemblies().LastOrDefault(q => q.GetName().Name == n); }; Application.logMessageReceived += Hear; QualitySettings.vSyncCount = 0; StartCoroutine(Watch()); }
+  public static void Say(string s) { try { log?.WriteLine($"{Time.realtimeSinceStartup:0} {s}"); log?.Flush(); } catch { } }
+  void Hear(string s, string st, LogType t) { if (t != LogType.Exception && t != LogType.Error) return; var k = (s.Length > 150 ? s.Substring(0, 150) : s) + " @ " + string.Join(" < ", (st ?? "").Split('\n').Where(q => q.Trim() != "" && !q.Contains("Debug") && !q.Contains("Tagging") && !q.Contains("Unhandled") && !q.Contains("UnityLogHandle")).Take(3).Select(q => q.Length > 90 ? q.Substring(0, 90) : q).ToArray()); bad.TryGetValue(k, out int c); bad[k] = c + 1; }
+  IEnumerator Watch() { while (true) { yield return new WaitForSecondsRealtime(.5f); Application.targetFrameRate = 40; File.WriteAllText(Dir + "alive.txt", $"{HighLogic.LoadedScene} {(FlightGlobals.ready ? FlightGlobals.ActiveVessel?.vesselName : "")} {1 / Time.smoothDeltaTime:0} fps");
+      var go = Dir + "go.txt"; if (!File.Exists(go)) continue; string[] a; try { a = File.ReadAllLines(go); File.Delete(go); } catch { continue; } round++; log?.Dispose(); log = new StreamWriter(Dir + "out.txt", false); bad.Clear(); if (stage != null) Destroy(stage); MethodInfo m = null; try { var asm = Assembly.Load(File.ReadAllBytes(a[0])); m = asm.GetType("Warm").GetMethod("Run"); } catch (Exception e) { Say("LOADFAIL " + e); Say("ROUNDDONE"); continue; }
+      stage = new GameObject("WarmStage"); DontDestroyOnLoad(stage); var r = stage.AddComponent<Runner>(); Say("ROUND " + round); IEnumerator main = null; try { main = (IEnumerator)m.Invoke(null, new object[] { r, a.Skip(1).ToArray(), (Action<string>)Say }); } catch (Exception e) { Say("STARTFAIL " + e); Say("ROUNDDONE"); continue; }
+      float t0 = Time.realtimeSinceStartup; int f0 = Time.frameCount; StartCoroutine(Finish(r, main, t0, f0)); } }
+  IEnumerator Finish(Runner r, IEnumerator main, float t0, int f0) { yield return r.Guard("round", main); foreach (var b in bad.OrderByDescending(q => q.Value).Take(25)) Say($"ERR x{b.Value} {b.Key}"); Say($"TIME {Time.realtimeSinceStartup - t0:0} s, {(Time.frameCount - f0) / (Time.realtimeSinceStartup - t0):0} fps"); Say("ROUNDDONE"); }
+}
+public class Runner : MonoBehaviour {
+  /// runs one test; a fault in it ends only that test
+  public IEnumerator Guard(string name, IEnumerator it) { var st = new Stack<IEnumerator>(); st.Push(it); while (st.Count > 0) { object c = null; bool m; try { m = st.Peek().MoveNext(); if (m) c = st.Peek().Current; } catch (Exception e) { WarmHost.Say($"CHECK [{name}] test ran through: FAIL {e.GetType().Name} {e.Message} {(e.StackTrace ?? "").Replace("\n", " | ")}"); yield break; } if (!m) { st.Pop(); continue; } if (c is IEnumerator i && !(c is CustomYieldInstruction)) st.Push(i); else yield return c; } }
+}

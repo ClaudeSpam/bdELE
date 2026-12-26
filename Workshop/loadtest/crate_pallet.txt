@@ -1,0 +1,80 @@
+[ELETest] flight ready
+[ELETest] crate ELE Munitions Truck: 11 parts, 15.05 t, type Plane, tilt 0.3, moved 0.26
+[ELETest] crate truck 11 parts 15.0 t, origin 1.01 up
+[ELETest] crate CHECK no airdrop button on a truck: PASS
+[ELETest] crate CHECK does not tie what stands ahead of the cab: PASS
+[ELETest] crate ELE Missile Pallet: 1 parts, 2.10 t, type Plane, tilt 0.1, moved 0.25
+[ELETest] crate ELE Missile Pallet: 12 of 12 AIM-120 AMRAAM Missile, 2.1 t, top 1.39, straps 1
+[ELETest] crate CHECK missile pallet stands level with a full load: PASS
+[ELETest] crate Picking up ELE Missile Pallet
+[ELETest] crate pick up: 0.1 s, holding True, ELE Missile Pallet, 2.1 t
+[ELETest] crate CHECK missile pallet on the forks: PASS
+[ELETest] crate drove up, 0.02 m off, 11 s
+[ELETest] crate Putting it down
+[ELETest] crate put down: 3.8 s, holding False, Ready
+[ELETest] crate drove -4.7 m in 5 s, most tilt 1.5, still holding False
+[ELETest] crate missile on the bed at (0.44, -3.18, -0.64), tilt to bed 0.0, truck lean 0.2
+[ELETest] crate CHECK missile pallet stands on the truck bed: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] crate drove up, 2.05 m off, 5 s
+[ELETest] crate missile pallet stayed: (3.24, -3.53, 0.26)
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] crate ELE Bomb Pallet: 1 parts, 2.68 t, type Plane, tilt 0.1, moved 0.26
+[ELETest] crate ELE Bomb Pallet: 11 of 11 Mk82 Bomb, 2.7 t, top 0.86, straps 1
+[ELETest] crate CHECK bomb pallet stands level with a full load: PASS
+[ELETest] crate Picking up ELE Bomb Pallet
+[ELETest] crate pick up: 2.0 s, holding True, ELE Bomb Pallet, 2.7 t
+[ELETest] crate CHECK bomb pallet on the forks: PASS
+[ELETest] crate drove up, 2.34 m off, 42 s
+[ELETest] crate Putting it down
+[ELETest] crate put down: 3.8 s, holding False, Ready
+[ELETest] crate drove -4.7 m in 5 s, most tilt 1.6, still holding False
+[ELETest] crate bomb on the bed at (0.53, -5.13, -0.64), tilt to bed 0.0, truck lean 0.5
+[ELETest] crate CHECK bomb pallet stands on the truck bed: PASS
+[ELETest] crate tied 1, parts 11 -> 12, mass 17.7
+[ELETest] crate CHECK both pallets tied down: FAIL
+[ELETest] crate drove at 11.6 m/s, turned 171, most lean 3.6, stopped in 3.8 m, parts 12 -> 12, mass 17.7
+[ELETest] crate CHECK drives and stays whole: PASS
+[ELETest] crate   bahaAim120 moved 62.986 m
+[ELETest] crate   bahaMk82Bomb moved 0.000 m
+[ELETest] crate CHECK pallets ride without shifting: FAIL
+[ELETest] flight ready
+[ELETest] crate after reload: 12 parts, tied 1, 11 of 11 Mk82 Bomb
+[ELETest] crate CHECK pallets and loads kept in the save: FAIL
+[ELETest] crate EXCEPTION System.InvalidOperationException: Sequence contains no matching element
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f4cd127472694fd8b850bdc04030b73b>:0 
+  at CrateTest+<PalletBack>d__35.MoveNext () [0x00197] in <4881eb2b0c0f4f0c990e5d8d2565143e>:0 
+  at CrateTest+<Start>d__12.MoveNext () [0x00337] in <4881eb2b0c0f4f0c990e5d8d2565143e>:0 
+[ELETest] flight ready
+[ELETest] crate ELE Ballistic Missile Pallet: 1 parts, 7.50 t, type Plane, tilt 0.1, moved 1.59
+[ELETest] crate as built 6 of 6 LR-240 Long-Range SAM
+[ELETest] crate   harp12kBomb 6.0 t: 1
+[ELETest] crate   harpCastleBravo 10.7 t: 0
+[ELETest] crate   FAB-5000Bomb 4.8 t: 1
+[ELETest] crate   ELE.Firebrand 2.6 t: 2
+[ELETest] crate   foabBomb 7.1 t: 0
+[ELETest] crate   k12Cloudmaker 19.8 t: 0
+[ELETest] crate   harpKineticBombarder 8.2 t: 0
+[ELETest] crate   moabBomb 10.3 t: 0
+[ELETest] crate   ELE.OldKing 9.0 t: 0
+[ELETest] crate   ELE.Reckoning 34.0 t: 0
+[ELETest] crate   harpScud 6.5 t: 1
+[ELETest] crate   harpScudNuclear 6.5 t: 1
+[ELETest] crate   tsarBomba 27.0 t: 0
+[ELETest] crate   harpV1 2.1 t: 0
+[ELETest] crate   harpOhka 2.1 t: 0
+[ELETest] crate now 1 of 1 Scud Missile (Conventional), 7.4 t
+[ELETest] crate CHECK a Scud lies on the ballistic pallet: PASS
+[ELETest] crate ELE Munitions Truck: 11 parts, 15.05 t, type Plane, tilt 0.1, moved 1.05
+[ELETest] crate Picking up ELE Ballistic Missile Pallet
+[ELETest] crate pick up: 6.7 s, holding True, ELE Ballistic Missile Pallet, 7.4 t
+[ELETest] crate CHECK crane holds the Scud pallet: PASS
+[ELETest] crate crane tilt 0.4
+[ELETest] crate Putting it down
+[ELETest] crate put on the truck: 5.0 s, holding False, Ready
+[ELETest] crate on the bed at (0.00, -6.06, -0.64)
+[ELETest] crate CHECK Scud pallet stands on the truck: PASS
+[ELETest] crate CHECK Scud pallet tied down: FAIL
+[ELETest] crate drove at 12.1 m/s, turned 162, most lean 2.6, stopped in 3.5 m, parts 11 -> 11, mass 15.0
+[ELETest] crate CHECK drives and stays whole: PASS
+[ELETest] ALLDONE

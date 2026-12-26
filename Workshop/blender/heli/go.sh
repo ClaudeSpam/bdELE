@@ -1,0 +1,2 @@
+cd /d/KSP_Dev/blender/heli; B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"; rm -f sheet.png
+RES=${RES:-2048} SPP=${SPP:-2} "$B" -b --factory-startup --python-exit-code 1 -P body.py 2>&1 | grep -E 'KIT|Error|line ' | cut -c1-200 && python paint.py body Black && (("$B" -b --factory-startup --python-exit-code 1 -P scan.py 2>&1 | grep -E 'SCAN|Error|line ' | cut -c1-500) & bash look.sh; wait)

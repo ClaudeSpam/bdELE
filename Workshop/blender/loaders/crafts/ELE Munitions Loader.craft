@@ -1,0 +1,315 @@
+ship = ELE Munitions Loader
+version = 1.12.5
+description = Park next to a plane, right-click the truck and open the loading panel. Drive with WASD (rover controls), B is the brake.
+type = SPH
+size = 2.3,2.4,6
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Rover
+PART
+{
+	part = ELE.LoaderTruck_4200000001
+	partName = Part
+	pos = 0,1.02,0
+	attPos = 0,0,0
+	attPos0 = 0,1.02,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.TruckWheelSteer_4200000010
+	link = ELE.TruckWheelSteer_4200000011
+	link = ELE.TruckWheelDrive_4200000012
+	link = ELE.TruckWheelDrive_4200000013
+	link = bahaMk82Bomb_4200000030
+	link = bahaMk82Bomb_4200000031
+	link = bahaAim120_4200000032
+	link = bahaAim120_4200000033
+	link = bahaAim9_4200000034
+	link = bahaAim9_4200000035
+	attN = wheel1L,ELE.TruckWheelSteer_4200000010
+	attN = wheel1R,ELE.TruckWheelSteer_4200000011
+	attN = wheel2L,ELE.TruckWheelDrive_4200000012
+	attN = wheel2R,ELE.TruckWheelDrive_4200000013
+	attN = rack1,bahaMk82Bomb_4200000030
+	attN = rack2,bahaMk82Bomb_4200000031
+	attN = rack3,bahaAim120_4200000032
+	attN = rack4,bahaAim120_4200000033
+	attN = rack5,bahaAim9_4200000034
+	attN = rack6,bahaAim9_4200000035
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000010
+	partName = Part
+	pos = -0.8,0.54,1.45
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,1.45
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000011
+	partName = Part
+	pos = 0.8,0.54,1.45
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,1.45
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000012
+	partName = Part
+	pos = -0.8,0.54,-1.7
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,-1.7
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000013
+	partName = Part
+	pos = 0.8,0.54,-1.7
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,-1.7
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaMk82Bomb_4200000030
+	partName = Part
+	pos = -0.62,1.2235,-1.6
+	attPos = 0,0,0
+	attPos0 = -0.62,1.2235,-1.6
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaMk82Bomb_4200000031
+	partName = Part
+	pos = 0.62,1.2235,-1.6
+	attPos = 0,0,0
+	attPos0 = 0.62,1.2235,-1.6
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000032
+	partName = Part
+	pos = -0.62,1.74,-1.275
+	attPos = 0,0,0
+	attPos0 = -0.62,1.74,-1.275
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000033
+	partName = Part
+	pos = 0.62,1.74,-1.275
+	attPos = 0,0,0
+	attPos0 = 0.62,1.74,-1.275
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaAim9_4200000034
+	partName = Part
+	pos = -0.62,2.23812,-1.45
+	attPos = 0,0,0
+	attPos0 = -0.62,2.23812,-1.45
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}
+PART
+{
+	part = bahaAim9_4200000035
+	partName = Part
+	pos = 0.62,2.23812,-1.45
+	attPos = 0,0,0
+	attPos0 = 0.62,2.23812,-1.45
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.LoaderTruck_4200000001
+}

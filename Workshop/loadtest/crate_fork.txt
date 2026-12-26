@@ -1,0 +1,92 @@
+[ELETest] flight ready
+[ELETest] crate forklift 5 parts 6.7 t, part height 0.74
+[ELETest] crate ELE Missile Crate: 1 parts, 1.56 t, type Plane, tilt 0.1, moved 0.25
+[ELETest] crate crate 8 of 8 AIM-120 AMRAAM Missile
+[ELETest] crate CHECK crate is one full part: PASS
+[ELETest] crate CHECK mass counts the weapons: PASS
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate pick up: 1.0 s, holding True, ELE Missile Crate, 1.6 t
+[ELETest] crate CHECK picked up: PASS
+[ELETest] crate hangs -0.11, tilt 0.1, truck tilt 0.1
+[ELETest] crate CHECK raised: PASS
+[ELETest] crate raised 2.40
+[ELETest] crate drove 20.6 m in 13 s, most tilt 0.2, still holding True
+[ELETest] crate CHECK drives with it: PASS
+[ELETest] crate crate off its place 0.009 m
+[ELETest] crate Putting it down
+[ELETest] crate put down: 2.0 s, holding False, Ready
+[ELETest] crate CHECK set down level on the ground: PASS
+[ELETest] crate drove -5.7 m in 6 s, most tilt 1.5, still holding False
+[ELETest] crate CHECK refresh fills it: PASS
+[ELETest] crate kinds of weapon: 27, fit here 21
+[ELETest] crate   bahaAGM-114: 12  (0.2, 1.6, 0.2)
+[ELETest] crate   HellfireEMP: 12  (0.2, 1.6, 0.2)
+[ELETest] crate   bahaAGM-65: 8  (0.5, 2.5, 0.5)
+[ELETest] crate   bahaAgm86B: 0  (0.5, 5.0, 0.6)
+[ELETest] crate   bahaHarm: 2  (0.8, 4.0, 0.8)
+[ELETest] crate   AMRAAM.EMP: 8  (0.6, 3.6, 0.6)
+[ELETest] crate   bahaAim120: 8  (0.6, 3.6, 0.6)
+[ELETest] crate   bahaAim9: 12  (0.4, 3.0, 0.4)
+[ELETest] crate   bahaAIR-2: 6  (0.4, 2.9, 0.4)
+[ELETest] crate   bahaTowMissile: 12  (0.2, 1.2, 0.2)
+[ELETest] crate   bahaClusterBomb: 6  (0.5, 2.9, 0.5)
+[ELETest] crate   ELE.PantsirMissile: 12  (0.1, 2.4, 0.1)
+[ELETest] crate   bahaHEKV1: 12  (0.4, 2.6, 0.4)
+[ELETest] crate   ELE.SubSLBM: 0  (1.6, 9.6, 1.5)
+[ELETest] crate   ELE.ShipSAM: 4  (0.4, 4.1, 0.4)
+[ELETest] crate   bahaKKV: 12  (0.2, 1.3, 0.2)
+[ELETest] crate   ELE.ShipCruise: 0  (1.8, 5.0, 1.8)
+[ELETest] crate   bahaMk82Bomb: 12  (0.3, 2.3, 0.3)
+[ELETest] crate   bahaMk82BombBrake: 12  (0.3, 2.3, 0.3)
+[ELETest] crate   bahaJdamMk83: 6  (0.4, 2.9, 0.4)
+[ELETest] crate   bahaPac-3: 0  (0.4, 5.8, 0.4)
+[ELETest] crate   bahaRBS-15ALCruise: 2  (0.8, 4.3, 0.8)
+[ELETest] crate   bahaRBS-15Cruise: 1  (0.9, 4.3, 0.8)
+[ELETest] crate   ELE.SubTorpedo: 0  (0.5, 4.6, 0.5)
+[ELETest] crate   StingRayBDATorpedo: 12  (0.3, 2.7, 0.3)
+[ELETest] crate   ELE.StormShadow: 0  (1.2, 5.1, 1.2)
+[ELETest] crate   ELE.ShipTorpedo: 12  (0.3, 2.7, 0.3)
+[ELETest] crate now 2 of 2 AGM-88 HARM Missile
+[ELETest] crate drove 5.0 m in 6 s, most tilt 1.8, still holding False
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate again: 1.1 s, holding True, ELE Missile Crate, 1.1 t
+[ELETest] crate CHECK held before saving: PASS
+[ELETest] flight ready
+[ELETest] crate CHECK still held after save and reload: PASS
+[ELETest] crate height setting 1.00, crate 2 of 2 AGM-88 HARM Missile, tilt 0.1
+[ELETest] crate CHECK contents kept: PASS
+[ELETest] crate drove 6.6 m in 6 s, most tilt 0.5, still holding True
+[ELETest] crate Putting it down
+[ELETest] crate down after reload: 3.6 s, holding False, Ready
+[ELETest] crate CHECK set down after reload: PASS
+[ELETest] flight ready
+[ELETest] crate ELE Stratohaul 28 parts, sections 4
+[ELETest] crate ramp 51.5 Down
+[ELETest] crate toe is 9.3 m behind the last section
+[ELETest] crate ELE Forklift: 5 parts, 6.75 t, type Plane, tilt 1.3, moved 2.74
+[ELETest] crate ELE Missile Crate: 1 parts, 1.56 t, type Plane, tilt 0.1, moved 2.99
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate pick up: 1.3 s, holding True, ELE Missile Crate, 1.6 t
+[ELETest] crate CHECK crate on the forks: PASS
+[ELETest] crate to go 16.8 m
+[ELETest] crate drove 17.3 m in 14 s, most tilt 12.7, still holding True
+[ELETest] crate crate above floor of section True, held True
+[ELETest] crate Putting it down
+[ELETest] crate put down: 2.8 s, holding False, Ready
+[ELETest] crate drove -7.5 m in 5 s, most tilt 14.7, still holding False
+[ELETest] crate drove -15.5 m in 10 s, most tilt 13.4, still holding False
+[ELETest] crate tied 1, parts 28 -> 29, crate vessel is plane True
+[ELETest] crate CHECK crate tied down in the hold: PASS
+[ELETest] crate CHECK aircraft weapon list does not gain it: PASS
+[ELETest] crate CHECK refresh works aboard: PASS
+[ELETest] crate CHECK released again as its own craft: PASS
+[ELETest] crate after release: ELE Missile Crate, type Plane, tilt 0.1
+[ELETest] crate drove 23.3 m in 17 s, most tilt 14.9, still holding False
+[ELETest] crate Picking up ELE Missile Crate
+[ELETest] crate unload: 0.5 s, holding True, ELE Missile Crate, 1.6 t
+[ELETest] crate CHECK forklift takes it out again: PASS
+[ELETest] crate drove -17.4 m in 10 s, most tilt 13.1, still holding True
+[ELETest] crate Putting it down
+[ELETest] crate outside: 1.5 s, holding False, Ready
+[ELETest] crate CHECK unloaded on the ground: PASS
+[ELETest] ALLDONE

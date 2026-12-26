@@ -1,0 +1,125 @@
+[ELETest] flight ready
+[ELETest] load ELE Munitions Loader: 11 parts, 6.5 t, landed True, stock 2 bahaMk82Bomb, 2 bahaAim120, 2 bahaAim9
+NullReferenceException: Object reference not set to an instance of an object @ (wrapper dynamic-method) Highlighting.Highlighter.Highlighting.Highlighter.UpdateRenderers_Patch0(Highlighting.Highlighter) | Highlighting.Highlighter.UpdateHighlighting (System.Boolean isDepthAvailable) (at <4b449f2841f84227adfaad3149c8fdba>:0) | Highlighting.HighlightingSystem.HighlightersChanged () (at <4b449f2841f84227adfaad3149c8fdba>:0) | Highlighting.HighlightingSystem.OnPreRender () (at <4b449f2841f84227adfaad3149c8fdba>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] load spawned BDA - Test Plane - AA 70 parts None
+[ELETest] load plane height of pylons 0.2/3.9 0.3/4.1 0.3/4.2 0.4/3.2 0.4/2.7, truck tilt 1.0, plane parts 70
+[ELETest] load slots bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaAim120, bahaAim120, bahaAim120, bahaAim120
+[ELETest] load swap: Loading 2
+[ELETest] load swap 0.0: Loading Mk82 Bomb
+[ELETest] crate DECOUPLE bahaMk82Bomb
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] crate DECOUPLE bahaMk82Bomb
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] crate DECOUPLE bahaAim120
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] load swap took 43.9 s, moved 2, status Ready, stock 4 bahaAim120, 2 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaMk82Bomb, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK loadout swap: PASS
+[ELETest] load CHECK stock follows: PASS
+[ELETest] load CHECK no part lost: PASS
+[ELETest] load CHECK weapon manager lists the bombs: PASS
+[ELETest] load asking for what is not there: Nothing to do
+[ELETest] load first shot: weapon manager has bahaAim9, same vessel True
+[ELETest] crate DECOUPLE bahaAim9
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Weapons.Missiles.MissileLauncher.BDArmory.Weapons.Missiles.MissileLauncher.FireMissile_Patch4 (BDArmory.Weapons.Missiles.MissileLauncher ) [0x00000] in <ca4729408eaa4644aacefe9b36296e96>:0 
+  at BDArmory.Control.MissileFire.BDArmory.Control.MissileFire.FireCurrentMissile_Patch1 (BDArmory.Control.MissileFire , BDArmory.Weapons.Missiles.MissileBase , System.Boolean , Vessel , BDArmory.Control.MissileFire+TargetData ) [0x00000] in <ca4729408eaa4644aacefe9b36296e96>:0 
+  at System.Reflection.MonoMethod.InternalInvoke (System.Object obj, System.Object[] parameters, System.Exception& exc) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at System.Reflection.MonoMethod.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at LoadTest+<FireOne>d__24.MoveNext () [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] load first shot: fired gone, went 297 m, top speed 381 m/s, craft parts 70 -> 69
+[ELETest] load CHECK empty pylon remembered: PASS
+[ELETest] load fill: Loading 1
+[ELETest] load fill 0.0: Loading AIM-9 Sidewinder Missile
+[ELETest] crate DECOUPLE bahaAim9
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] load fill took 16.3 s, moved 1, status Ready, stock 4 bahaAim120, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaMk82Bomb, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK pylon refilled: PASS
+[ELETest] load CHECK stock down by one: PASS
+[ELETest] load joint True, hangs 0.06 m from the rail, tilt to plane 0.0
+[ELETest] load unload: Unloading 1
+[ELETest] load unload 0.0: Unloading Mk82 Bomb
+[ELETest] crate DECOUPLE bahaMk82Bomb
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Avionics.Hardpoints.Take (Part m) [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.Hardpoints+<Exchange>d__26.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Trip>d__146.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at BDArmory.Avionics.ModuleELELoader+<Work>d__142.MoveNext () [0x00000] in <a55343724a4748a593cb93811b3aba96>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] load unload took 6.2 s, moved 1, status Ready, stock 4 bahaAim120, 1 bahaMk82Bomb, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, -, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK unload to rack: PASS
+[ELETest] load truck pulled away, 29 m
+[ELETest] load loaded missile: weapon manager has bahaAim9, same vessel True
+[ELETest] crate DECOUPLE bahaAim9
+  at System.Environment.get_StackTrace () [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at CrateTest.Dc (Part p) [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at EventData`1[T].Fire (T data) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Decoupling (System.Single breakForce) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at Part.Part.decouple_Patch2 (Part , System.Single ) [0x00000] in <4b449f2841f84227adfaad3149c8fdba>:0 
+  at BDArmory.Weapons.Missiles.MissileLauncher.BDArmory.Weapons.Missiles.MissileLauncher.FireMissile_Patch4 (BDArmory.Weapons.Missiles.MissileLauncher ) [0x00000] in <ca4729408eaa4644aacefe9b36296e96>:0 
+  at BDArmory.Control.MissileFire.BDArmory.Control.MissileFire.FireCurrentMissile_Patch1 (BDArmory.Control.MissileFire , BDArmory.Weapons.Missiles.MissileBase , System.Boolean , Vessel , BDArmory.Control.MissileFire+TargetData ) [0x00000] in <ca4729408eaa4644aacefe9b36296e96>:0 
+  at System.Reflection.MonoMethod.InternalInvoke (System.Object obj, System.Object[] parameters, System.Exception& exc) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at System.Reflection.MonoMethod.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <9577ac7a62ef43179789031239ba8798>:0 
+  at LoadTest+<FireOne>d__24.MoveNext () [0x00000] in <a9b8d8b004ec42e1a70d3bd8d93d64a0>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <12e76cd50cc64cf19e759e981cb725af>:0 
+[ELETest] load loaded missile: fired gone, went 251 m, top speed 350 m/s, craft parts 69 -> 68
+[ELETest] load CHECK loaded missile fired: PASS
+[ELETest] load end: truck 11 parts, plane 68 parts
+[ELETest] ALLDONE

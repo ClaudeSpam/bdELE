@@ -1,0 +1,8 @@
+# install_ground.sh: the ground force into the user's play copy, with a backup first. Refuses while their game runs. Undo: undo_ground.sh
+main() { cd /d/KSP_Dev; [ "$(powershell -NoProfile -c "@(Get-Process KSP_x64 -ea 0 | ? { -not \$_.Path -or \$_.Path -like 'D:\KSP_Dev\KSP_Retooled\*' }).Count")" = 0 ] || { echo "your game is open: nothing installed"; exit 3; }
+S=bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics; G=KSP_Retooled; D=$G/GameData; T=$D/BDArmoryAvionics; B=old_retooled_$(date +%Y%m%d_%H%M%S); mkdir -p $B/GameData
+cp -r $D/BDArmoryAvionics $B/GameData/ && cp -r $G/Ships/SPH $B/Ships_SPH && cp -r $G/saves/eletest $B/save_eletest || { echo "backup failed"; exit 5; }; echo $B > testqueue/last_ground_backup.txt; echo "backup $B $(du -sh $B | cut -f1)"
+for d in Parts Patches Spaces; do cp -ru $S/$d $T/; done; cp -r $S/Parts/Ground $T/Parts/; cp $S/Patches/ELE_Ground.cfg $T/Patches/; cp out/stock/BDArmoryAvionics.dll $T/Plugins/; cp out/retooled/BDArmoryAvionics.dll $T/Plugins/BDArmoryAvionics.zRetooled.dll
+for d in $G/Ships/SPH $G/saves/eletest/Ships/SPH; do cp bdELE/BDArmoryAvionics/Ships/SPH/ELE\ {Bastion,Thunderhead,Hailstorm,Outrider,Mason,Infantry,Warhaul\ SAM,Warhaul\ LR,Warhaul\ Storm,Warhaul\ Air,Missile\ Carrier}*.craft $d/; for f in Warhaul\ SAM\ Launcher Warhaul\ LR-240\ Launcher Warhaul\ Storm\ Shadow\ Launcher Warhaul\ Air\ Defence Missile\ Carrier\ {Firebrand,ICBM,Nightfall,Scud,Tomahawk,empty}; do rm -f "$d/ELE $f.loadmeta"; done; done
+rm -f $D/ModuleManager.ConfigCache $D/ModuleManager.ConfigSHA; echo installed; diff -rq $S $T | grep -v "PluginData\|Plugins\|thumbs"; ls $G/Ships/SPH | grep -cE "craft$"; }
+main "$@"; exit

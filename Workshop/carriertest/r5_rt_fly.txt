@@ -1,0 +1,181 @@
+STATE done after 1340s
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exce
+[ELETest] carrier mount of harpScud 6.5 t: part 22/22, joints 1100/1100
+[ELETest] carrier ORDINARY mount: fell at 7.4 m/s, 11 of 11 parts, lean 0.1
+[ELETest] carrier ==== ELE Missile Carrier Scud: 1.45x10.00x1 hatch, 13.6 m, 4 axles, 16.1 t, 11 parts 25.8 t, lean 0.1, wheels down 8, height 1.03, Scud Missile (Conventiona…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Scud stands: PASS
+[ELETest] carrier mount of harpScud 6.5 t: part 22/22, joints 5000000/5000000
+[ELETest] carrier strong mount: fell at 7.4 m/s, 11 of 11 parts, lean 0.1
+[ELETest] carrier CHECK ELE Missile Carrier Scud survives a 3 m drop: PASS
+[ELETest] carrier drove 121 m, top 9.4 m/s, turned 348, worst lean 4.9, stopped in 1.2 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Scud drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Scud whole after driving: PASS
+[ELETest] carrier after reload: 1.45x10.00x1 hatch, 13.6 m, 4 axles, 16.1 t, 11 parts, lean 0.1, Scud Missile (Conventiona…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Scud save keeps the setting: PASS
+[ELETest] carrier -- fire harpScud from tube 1, node tube1, agmballistic, drop 0 eject 0 thrust 215 mass 6.5
+[ELETest] carrier left after 12.9 s at 90 degrees, hatch 108/0, lean 0.2
+[ELETest] carrier CHECK harpScud waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 4 m, 12 m/s, Boost
+[ELETest] carrier tail out after 0.60 s at 25 m/s, 0.3 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 73 m, 57 m/s, Boost
+[ELETest] carrier   t4.0 up 231 m, 100 m/s, Boost
+[ELETest] carrier   t6.0 up 467 m, 140 m/s, Boost
+[ELETest] carrier   t8.0 up 763 m, 176 m/s, Boost
+[ELETest] carrier   t10.0 up 1097 m, 206 m/s, Boost
+[ELETest] carrier   t12.0 up 1433 m, 204 m/s, Cruise
+[ELETest] carrier missile flying, 206 m/s, 1934 m away, truck lean most 0.3, parts 10 of 10
+[ELETest] carrier CHECK harpScud leaves cleanly: PASS
+[ELETest] carrier CHECK harpScud truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.4, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Scud lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier Tomahawk: 1.85x4.25x1 hatch, 7.8 m, 4 axles, 12.9 t, 11 parts 17.2 t, lean 0.1, wheels down 8, height 1.03, Tomahawk Cruise Missile (…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk stands: PASS
+[ELETest] carrier mount of harpTomahawkConv 1.3 t: part 22/22, joints 5000000/5000000
+[ELETest] carrier strong mount: fell at 7.6 m/s, 11 of 11 parts, lean 0.1
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk survives a 3 m drop: PASS
+[ELETest] carrier drove 128 m, top 10.4 m/s, turned 647, worst lean 4.1, stopped in 0.9 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk whole after driving: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(
+[ELETest] carrier after reload: 1.85x4.25x1 hatch, 7.8 m, 4 axles, 12.9 t, 11 parts, lean 0.1, Tomahawk Cruise Missile (…: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk save keeps the setting: PASS
+[ELETest] carrier -- fire harpTomahawkConv from tube 1, node tubeRail1, cruise, drop 1 eject 5 thrust 15 mass 1.3
+[ELETest] carrier left after 12.9 s at 90 degrees, hatch 109/0, lean 0.4
+[ELETest] carrier CHECK harpTomahawkConv waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 3 m, 30 m/s, Drop
+[ELETest] carrier tail out after 0.17 s at 28 m/s, 0.0 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 49 m, 22 m/s, Boost
+[ELETest] carrier   t4.0 up 91 m, 25 m/s, Boost
+[ELETest] carrier   t6.0 up 124 m, 32 m/s, Cruise
+[ELETest] carrier   t8.0 up 146 m, 41 m/s, Cruise
+[ELETest] carrier   t10.0 up 158 m, 52 m/s, Cruise
+[ELETest] carrier   t12.0 up 161 m, 63 m/s, Cruise
+[ELETest] carrier missile flying, 74 m/s, 495 m away, truck lean most 0.4, parts 10 of 10
+[ELETest] carrier CHECK harpTomahawkConv leaves cleanly: PASS
+[ELETest] carrier CHECK harpTomahawkConv truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.3, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Tomahawk lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier ICBM: 3.55x16.75x1 blast, 20.3 m, 9 axles, 37.4 t, 21 parts 77.4 t, lean 0.3, wheels down 18, height 1.01, Reckoning ICBM: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier ICBM stands: PASS
+[ELETest] carrier mount of ELE.Reckoning 34.0 t: part 900000/900000, joints 5000000/5000000
+[ELETest] carrier strong mount: fell at 7.6 m/s, 21 of 21 parts, lean 0.3
+[ELETest] carrier CHECK ELE Missile Carrier ICBM survives a 3 m drop: PASS
+[ELETest] carrier drove 121 m, top 10.8 m/s, turned 179, worst lean 10.4, stopped in 1.6 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier ICBM drives, turns and stops: FAIL
+[ELETest] carrier CHECK ELE Missile Carrier ICBM whole after driving: PASS
+[ELETest] carrier after reload: 3.55x16.75x1 blast, 20.3 m, 9 axles, 37.4 t, 21 parts, lean 0.2, Reckoning ICBM: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier ICBM save keeps the setting: PASS
+[ELETest] carrier -- fire ELE.Reckoning from tube 1, node tube1, agmballistic, drop 0 eject 3 thrust 1150 mass 34
+[ELETest] carrier left after 11.1 s at 89 degrees, hatch 0/0, lean 0.7
+[ELETest] carrier CHECK ELE.Reckoning waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 9 m, 12 m/s, Boost
+[ELETest] carrier tail out after 0.82 s at 30 m/s, 0.7 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 79 m, 59 m/s, Boost
+[ELETest] carrier   t4.0 up 245 m, 107 m/s, Boost
+[ELETest] carrier   t6.0 up 504 m, 154 m/s, Boost
+[ELETest] carrier   t8.0 up 855 m, 201 m/s, Boost
+[ELETest] carrier   t10.0 up 1294 m, 248 m/s, Boost
+[ELETest] carrier   t12.0 up 1815 m, 293 m/s, Boost
+[ELETest] carrier missile flying, 331 m/s, 2463 m away, truck lean most 0.7, parts 20 of 20
+[ELETest] carrier CHECK ELE.Reckoning leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Reckoning truck unharmed: PASS
+[ELETest] carrier left over: parts 0, lean 90.0, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier ICBM lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier Nightfall: 1.40x6.00x2 blast, 9.5 m, 4 axles, 16.4 t, 12 parts 22.4 t, lean 0.1, wheels down 8, height 1.04, Nightfall Nuclear Cruise …: fits / Nightfall Nuclear Cruise …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall stands: PASS
+[ELETest] carrier mount of ELE.Nightfall 1.5 t: part 900000/900000, joints 5000000/5000000
+[ELETest] carrier mount of ELE.Nightfall 1.5 t: part 900000/900000, joints 5000000/5000000
+[ELETest] carrier strong mount: fell at 7.6 m/s, 12 of 12 parts, lean 0.1
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall survives a 3 m drop: PASS
+[ELETest] carrier drove 125 m, top 9.7 m/s, turned 524, worst lean 2.2, stopped in 1.1 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall whole after driving: PASS
+[ELETest] carrier after reload: 1.40x6.00x2 blast, 9.5 m, 4 axles, 16.4 t, 12 parts, lean 0.3, Nightfall Nuclear Cruise …: fits / Nightfall Nuclear Cruise …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall save keeps the setting: PASS
+[ELETest] carrier -- fire ELE.Nightfall from tube 1, node tube1, cruise, drop 0.3 eject 7 thrust 60 mass 1.5
+[ELETest] carrier left after 11.1 s at 89 degrees, hatch 0/0, lean 0.7
+[ELETest] carrier CHECK ELE.Nightfall waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 3 m, 12 m/s, Drop
+[ELETest] carrier tail out after 0.56 s at 17 m/s, 0.4 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 64 m, 57 m/s, Boost
+[ELETest] carrier   t4.0 up 169 m, 98 m/s, Boost
+[ELETest] carrier   t6.0 up 220 m, 140 m/s, Cruise
+[ELETest] carrier   t8.0 up 239 m, 152 m/s, Cruise
+[ELETest] carrier   t10.0 up 244 m, 165 m/s, Cruise
+[ELETest] carrier   t12.0 up 245 m, 177 m/s, Cruise
+[ELETest] carrier missile flying, 188 m/s, 1685 m away, truck lean most 0.7, parts 11 of 11
+[ELETest] carrier CHECK ELE.Nightfall leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Nightfall truck unharmed: PASS
+[ELETest] carrier -- fire ELE.Nightfall from tube 2, node tube2, cruise, drop 0.3 eject 7 thrust 60 mass 1.5
+[ELETest] carrier left after 11.0 s at 89 degrees, hatch 0/0, lean 0.6
+[ELETest] carrier CHECK ELE.Nightfall waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 3 m, 12 m/s, Drop
+[ELETest] carrier tail out after 0.57 s at 17 m/s, 0.4 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 64 m, 57 m/s, Boost
+[ELETest] carrier   t4.0 up 167 m, 98 m/s, Boost
+[ELETest] carrier   t6.0 up 218 m, 139 m/s, Cruise
+[ELETest] carrier   t8.0 up 237 m, 151 m/s, Cruise
+[ELETest] carrier   t10.0 up 242 m, 164 m/s, Cruise
+[ELETest] carrier   t12.0 up 242 m, 176 m/s, Cruise
+[ELETest] carrier missile flying, 187 m/s, 1677 m away, truck lean most 0.6, parts 10 of 10
+[ELETest] carrier CHECK ELE.Nightfall leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Nightfall truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.1, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier Firebrand: 1.35x7.00x2 hatch, 10.6 m, 4 axles, 17.2 t, 12 parts 25.3 t, lean 0.1, wheels down 8, height 1.04, Firebrand Ramjet Nuclear …: fits / Firebrand Ramjet Nuclear …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand stands: PASS
+[ELETest] carrier mount of ELE.Firebrand 2.6 t: part 900000/900000, joints 5000000/5000000
+[ELETest] carrier mount of ELE.Firebrand 2.6 t: part 900000/900000, joints 5000000/5000000
+[ELETest] carrier strong mount: fell at 7.4 m/s, 12 of 12 parts, lean 0.1
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand survives a 3 m drop: PASS
+[ELETest] carrier drove 129 m, top 9.4 m/s, turned 482, worst lean 2.4, stopped in 1.2 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand whole after driving: PASS
+[ELETest] carrier after reload: 1.35x7.00x2 hatch, 10.6 m, 4 axles, 17.2 t, 12 parts, lean 0.3, Firebrand Ramjet Nuclear …: fits / Firebrand Ramjet Nuclear …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand save keeps the setting: PASS
+[ELETest] carrier -- fire ELE.Firebrand from tube 1, node tube1, cruise, drop 0.3 eject 7 thrust 230 mass 2.6
+[ELETest] carrier left after 12.9 s at 90 degrees, hatch 109/0, lean 0.7
+[ELETest] carrier CHECK ELE.Firebrand waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 4 m, 12 m/s, Drop
+[ELETest] carrier tail out after 0.54 s at 28 m/s, 0.0 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 138 m, 141 m/s, Boost
+[ELETest] carrier   t4.0 up 523 m, 281 m/s, Boost
+[ELETest] carrier   t6.0 up 990 m, 394 m/s, Boost
+[ELETest] carrier   t8.0 up 1357 m, 488 m/s, Boost
+[ELETest] carrier   t10.0 up 1617 m, 535 m/s, Cruise
+[ELETest] carrier   t12.0 up 1815 m, 578 m/s, Cruise
+[ELETest] carrier missile flying, 628 m/s, 5152 m away, truck lean most 0.7, parts 11 of 11
+[ELETest] carrier CHECK ELE.Firebrand leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Firebrand truck unharmed: PASS
+[ELETest] carrier -- fire ELE.Firebrand from tube 2, node tube2, cruise, drop 0.3 eject 7 thrust 230 mass 2.6
+[ELETest] carrier left after 12.8 s at 90 degrees, hatch 110/110, lean 0.6
+[ELETest] carrier CHECK ELE.Firebrand waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 4 m, 12 m/s, Drop
+[ELETest] carrier tail out after 0.53 s at 28 m/s, 0.0 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 138 m, 141 m/s, Boost
+[ELETest] carrier   t4.0 up 518 m, 279 m/s, Boost
+[ELETest] carrier   t6.0 up 989 m, 394 m/s, Boost
+[ELETest] carrier   t8.0 up 1359 m, 489 m/s, Boost
+[ELETest] carrier   t10.0 up 1616 m, 535 m/s, Cruise
+[ELETest] carrier   t12.0 up 1815 m, 579 m/s, Cruise
+[ELETest] carrier missile flying, 629 m/s, 5153 m away, truck lean most 0.6, parts 10 of 10
+[ELETest] carrier CHECK ELE.Firebrand leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Firebrand truck unharmed: PASS
+[ELETest] carrier left over: parts 10, lean 0.1, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier empty: 1.10x10.50x1 hatch, 14.1 m, 4 axles, 15.5 t, 10 parts 18.5 t, lean 0.4, wheels down 8, height 1.01, Empty / Empty
+[ELETest] carrier CHECK ELE Missile Carrier empty stands: PASS
+[ELETest] carrier strong mount: fell at 7.4 m/s, 10 of 10 parts, lean 0.4
+[ELETest] carrier CHECK ELE Missile Carrier empty survives a 3 m drop: PASS
+[ELETest] carrier drove 114 m, top 10.2 m/s, turned 305, worst lean 11.7, stopped in 1.0 s, missile moved in its tube 0.000 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier empty drives, turns and stops: FAIL
+[ELETest] carrier CHECK ELE Missile Carrier empty whole after driving: PASS
+[ELETest] carrier up in 10.9 s, lean 0.1, hatch 110/0
+[ELETest] carrier CHECK ELE Missile Carrier empty raises empty: PASS
+[ELETest] carrier CHECK ELE Missile Carrier empty lowers: PASS
+[ELETest] ALLDONE

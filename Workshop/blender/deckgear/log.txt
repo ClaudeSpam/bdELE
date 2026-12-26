@@ -1,0 +1,10 @@
+GEAR Tug size 3.8 x 1.8 x 1.5 faces 2901 open 0
+GEAR Fire size 4.1 x 1.8 x 2.5 faces 5112 open 0
+GEAR Crane size 10.9 x 3.2 x 6.8 faces 3831 open 0
+GEAR Cart size 3.4 x 1.1 x 0.8 faces 2556 open 0
+GEAR Power size 4.4 x 1.3 x 1.5 faces 2082 open 0
+GEAR Edge size 6.0 x 2.3 x 6.9 faces 1438 open 0
+Info: Saved as "quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

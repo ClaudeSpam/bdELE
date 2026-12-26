@@ -1,0 +1,446 @@
+## BDArmory.Competition.BDTeam
+  Boolean IsEnemy(BDTeam)
+  Boolean IsFriendly(BDTeam)
+  Boolean Neutral
+  static BDTeam Get(String)
+  static Boolean op_Equality(BDTeam, BDTeam)
+  static Boolean op_Inequality(BDTeam, BDTeam)
+  String Name
+## BDArmory.Competition.CompetitionScores
+## BDArmory.Control.BDAirspeedControl
+  Single targetSpeed
+  Single throttleOverride
+  Vessel vessel
+  Void SetThrottle(FlightCtrlState, Single)
+## BDArmory.Control.BDGenericAIBase
+  Boolean ActivatePilot()
+  Boolean get_pilotEnabled()
+  Boolean TakingOff
+  Int32 get_commandFollowIndex()
+  MissileFire get_WeaponManager()
+  ModuleWingCommander get_commandLeader()
+  PilotCommands command
+  PilotCommands get_currentCommand()
+  Vector3 waypointPosition
+  Vessel targetVessel
+  Void CommandAttack(Vector3)
+  Void CommandFlyTo(Vector3)
+  Void DeactivatePilot()
+  Void ReleaseCommand(Boolean, Boolean)
+  Void SetStatus(String)
+  Void TogglePilot()
+  Void UpdateWaypoint()
+## BDArmory.Control.BDModulePilotAI
+  Boolean get_UpToEleven()
+  Boolean standbyMode
+  Single cornerSpeed
+  Single defaultAltitude
+  Single idleSpeed
+  Single maxAllowedGForce
+  Single maxAltitude
+  Single maxSpeed
+  Single minAltitude
+  Single minSpeed
+  Single takeOffSpeed
+  Void set_UpToEleven(Boolean)
+## BDArmory.Control.BDModuleSurfaceAI
+  Single CombatAltitude
+## BDArmory.Control.BDModuleVTOLAI
+  Boolean ActivatePilot()
+  Boolean orderedToExtend
+  Single MaxSpeed
+  Void .ctor()
+  Void DeactivatePilot()
+  Void OnStart(StartState)
+## BDArmory.Control.IBDAIControl
+  Boolean get_pilotEnabled()
+  Void CommandAttack(Vector3)
+  Void CommandFlyTo(Vector3)
+  Void ReleaseCommand(Boolean, Boolean)
+## BDArmory.Control.MissileFire
+  BDTeam get_Team()
+  Boolean engageSLW
+  Boolean guardMode
+  Boolean HasWeaponsAndAmmo()
+  Boolean missileIsIncoming
+  Boolean underFire
+  GPSTargetInfo designatedGPSInfo
+  IBDWeapon get_selectedWeapon()
+  IBDWeapon[] weaponArray
+  Int32 designatedGPSCoordsIndex
+  List`1<ModuleTargetingCamera> get_targetingPods()
+  MissileBase CurrentMissile
+  MissileBase PreviousMissile
+  RadarWarningReceiver get_rwr()
+  Single incomingMissileDistance
+  Single incomingMissileTime
+  Single maxMissilesOnTarget
+  String selectedWeaponString
+  TargetInfo currentTarget
+  ValueTuple`2<Int32,Int32> GetMissilesAway(TargetInfo)
+  Vector3d get_designatedGPSCoords()
+  Vessel get_incomingMissileVessel()
+  VesselRadarData vesselRadarData
+  Void AGFire(KSPActionParam)
+  Void AGFireGunsToggle(KSPActionParam)
+  Void CycleWeapon(Boolean)
+  Void CycleWeapon(Int32)
+  Void set_selectedWeapon(IBDWeapon)
+  Void SetOverrideTarget(TargetInfo)
+  Void SetTarget(TargetInfo)
+  Void SetTeam(BDTeam)
+  Void ToggleGuardMode()
+## BDArmory.Control.MissileFire+TargetData
+## BDArmory.Control.ModuleWingCommander
+  Vector2 GetFormationPosition(Int32)
+## BDArmory.Control.PilotCommands
+## BDArmory.CounterMeasure.CMDropper
+  Boolean DropCM()
+  CountermeasureTypes cmType
+  String countermeasureType
+## BDArmory.CounterMeasure.CMDropper+CountermeasureTypes
+## BDArmory.CounterMeasure.ModuleECMJammer
+  Boolean alwaysOn
+  Boolean isMissileECM
+  Boolean jammerEnabled
+  Boolean lockBreaker
+  Boolean rcsReduction
+  Boolean signalSpam
+  Single jammerStrength
+  Single lockBreakerStrength
+  Single rcsOverride
+  Single rcsReductionFactor
+  Void DisableJammer()
+  Void EnableJammer()
+  Void Toggle()
+## BDArmory.CounterMeasure.VesselECMJInfo
+  Boolean get_jammerEnabled()
+  Single get_jammerStrength()
+  Single get_lockBreakStrength()
+## BDArmory.Damage.HitpointTracker
+  Single GetMaxHitpoints()
+  Single Hitpoints
+  Single maxHitPoints
+## BDArmory.Extensions.DictionaryExtensions
+  static M1 GetValueOrDefault(Dictionary`2<M0,M1>, M0, M1)
+## BDArmory.Extensions.ExplosionSourceType
+## BDArmory.Extensions.PartExtensions
+  static Single AddBallisticDamage(Part, Single, Single, Single, Single, Single, Single, ExplosionSourceType, Boolean)
+  static Single GetArmorThickness(Part)
+## BDArmory.Extensions.VesselExtensions
+  static ActiveController ActiveController(Vessel)
+  static Single GetRadius(Vessel, Vector3, Vector3, Boolean)
+  static Vector3d Velocity(Vessel, Boolean)
+  static Void SetVelocity(Vessel, Vector3)
+## BDArmory.FX.BDAGaplessParticleEmitter
+## BDArmory.FX.BulletHitFX
+  static Void CreateBulletHit(Part, Vector3, RaycastHit, Vector3, Boolean, Single, Single, String, Vector3)
+## BDArmory.FX.ExplosionFx
+  KSPParticleEmitter[] get_pEmitters()
+  Single get_Power()
+  static Void CreateExplosion(Vector3, Single, String, String, ExplosionSourceType, Single, Part, String, String, String, Vector3, Single, Boolean, Single, Single, Single, WarheadTypes, Part, Single, Single, Vector3, Boolean, Single)
+  String get_SourceWeaponName()
+  Vector3 get_Position()
+## BDArmory.FX.ExplosionFx+WarheadTypes
+## BDArmory.Radar.IRSTDisplayData
+  ModuleIRST detectedByIRST
+  TargetSignatureData targetData
+  Vessel vessel
+## BDArmory.Radar.ModuleIRST
+## BDArmory.Radar.ModuleRadar
+  Boolean canLock
+  Boolean canScan
+  Boolean get_locked()
+  Boolean radarEnabled
+  FloatCurve radarDetectionCurve
+  FloatCurve radarLockTrackCurve
+  MissileFire get_WeaponManager()
+  Single get_radarMaxDistanceDetect()
+  Single get_radarMaxDistanceLockTrack()
+  SonarModes sonarMode
+  Void DisableRadar()
+  Void EnableRadar()
+  Void UnlockAllTargets()
+## BDArmory.Radar.ModuleRadar+SonarModes
+## BDArmory.Radar.RadarDisplayData
+  Boolean locked
+  ModuleRadar detectedByRadar
+  TargetSignatureData targetData
+  Vessel vessel
+## BDArmory.Radar.RadarUtils
+  Single[,] RCSMatrix
+  static Boolean TerrainCheck(Vector3, Vector3)
+  static Single GetVesselRadarSignatureAtAspect(TargetInfo, Vector3, Single)
+  static Single RCSMatrixEval(Single[,], Single, Single, Single)
+  static TargetInfo GetVesselRadarSignature(Vessel, Boolean)
+  static TargetInfo RenderVesselRadarSnapshot(Vessel, Transform, TargetInfo, Boolean)
+  static Void ForceUpdateRadarCrossSections(List`1<Vessel>)
+## BDArmory.Radar.RadarWarningReceiver
+  Boolean rwrEnabled
+  static Void add_OnMissileLaunch(MissileLaunchWarning)
+  static Void add_OnRadarPing(RadarPing)
+  static Void remove_OnMissileLaunch(MissileLaunchWarning)
+  static Void remove_OnRadarPing(RadarPing)
+## BDArmory.Radar.RadarWarningReceiver+MissileLaunchWarning
+  Void .ctor(Object, IntPtr)
+## BDArmory.Radar.RadarWarningReceiver+RadarPing
+  Void .ctor(Object, IntPtr)
+  Void Invoke(Vessel, Vector3, RWRThreatTypes, Single, Vessel)
+## BDArmory.Radar.RadarWarningReceiver+RWRThreatTypes
+## BDArmory.Radar.VesselRadarData
+  Boolean get_guiEnabled()
+  Boolean locked
+  Boolean SwitchActiveLockedTarget(Vessel)
+  Boolean TryLockTarget(Vessel, Boolean)
+  Int32 get_numLockedTargets()
+  MissileFire weaponManager
+  RadarDisplayData get_lockedTargetData()
+  Vessel get_vessel()
+  Void LinkVRD(VesselRadarData)
+  Void SlaveTurrets()
+  Void TryLockTarget(Vector3, Boolean)
+  Void UnlockCurrentTarget()
+## BDArmory.Settings.BDArmorySettings
+  Boolean DEBUG_RADAR
+  Boolean HEART_BLEED_ENABLED
+  Boolean PAINTBALL_MODE
+  Single TARGET_WINDOW_SCALE
+  static Single get_UI_SCALE_ACTUAL()
+## BDArmory.Shaders.BDAShaderLoader
+  Shader GrayscaleEffectShader
+## BDArmory.Targeting.GPSTargetInfo
+  Boolean EqualsTarget(GPSTargetInfo)
+  String name
+  Vector3d get_worldPos()
+  Vector3d gpsCoordinates
+  Vessel gpsVessel
+  Void .ctor(Vector3d, String, Vessel)
+## BDArmory.Targeting.ModuleTargetingCamera
+  Boolean cameraEnabled
+  Boolean gimbalLimitReached
+  Boolean groundStabilized
+  Boolean radarLock
+  Boolean slaveTurrets
+  Boolean surfaceDetected
+  Boolean windowIsOpen
+  IEnumerator PointToPositionRoutine(Vector3, Single, Vessel, Boolean, Part)
+  Int32 currentFovIndex
+  MissileFire get_WeaponManager()
+  ModuleTargetingCamera activeCam
+  Single gimbalLimit
+  Single maxRayDistance
+  String zoomFOVs
+  Transform cameraParentTransform
+  Vector3 groundTargetPosition
+  Vector3 targetPointPosition
+  Vessel lockedVessel
+  Void DisableCamera()
+  Void EnableCamera()
+  Void set_bodyRelativeGTP(Vector3)
+## BDArmory.Targeting.TargetInfo
+  BDTeam Team
+  Boolean get_isUnderwater()
+  Boolean isMissile
+  Single radarBaseSignature
+  Single radarModifiedSignature
+  Single[,] radarSignatureMatrix
+  Vector3 get_position()
+  Vessel get_Vessel()
+## BDArmory.Targeting.TargetingCamera
+  Boolean nvMode
+  RenderTexture targetCamRenderTexture
+  TargetingCamera Instance
+## BDArmory.Targeting.TargetSignatureData
+  BDTeam Team
+  Boolean exists
+  static TargetSignatureData get_noTarget()
+  TargetInfo targetInfo
+  Vector3 get_predictedPosition()
+  Vector3 velocity
+  Vessel vessel
+## BDArmory.UI.BDArmorySetup
+  BDArmorySetup Instance
+  Boolean GAME_UI_ENABLED
+  Boolean toolbarButtonAdded
+  Boolean windowBDAToolBarEnabled
+  GUISkin BDGuiSkin
+  GUIStyle ButtonStyle
+  GUIStyle CloseButtonStyle
+  GUIStyle CloseButtonStyleDark
+  GUIStyle SelectedButtonStyle
+  MissileFire get_ActiveWeaponManager()
+  Rect WindowRectRadar
+  Rect WindowRectTargetingCam
+  Rect WindowRectToolbar
+  String textureDir
+## BDArmory.UI.BDATargetManager
+  BDATargetManager Instance
+  List`1<IBDWeapon> FiredMissiles
+  List`1<Vessel> LoadedVessels
+  static List`1<GPSTargetInfo> GPSTargetList(BDTeam)
+  static List`1<TargetInfo> TargetList(BDTeam)
+  Void SaveGPSTargets(ConfigNode)
+## BDArmory.UI.LoadedVesselSwitcher
+  GUISkin VSPUISkin
+## BDArmory.Utils.ActiveController
+  BDModulePilotAI get_PilotAI()
+  IBDAIControl get_AI()
+  MissileFire get_WM()
+## BDArmory.Utils.BDKrakensbane
+  static Vector3d get_FloatingOriginOffset()
+## BDArmory.Utils.BodyUtils
+  static String FormattedGeoPosShort(Vector3d, Boolean)
+## BDArmory.Utils.GUIUtils
+  Dictionary`2<Int32,ExtraGUIRect> extraGUIRects
+  static Boolean MouseIsInRect(Rect, Vector2)
+  static Boolean WorldToGUIPos(Vector3, ref Vector2)
+  static Camera GetMainCamera()
+  static Int32 RegisterGUIRect(Rect)
+  static Texture2D get_resizeTexture()
+  static Void DragWindow()
+  static Void SetGUIRectVisible(Int32, Boolean)
+  static Void UpdateGUIRect(Rect, Int32)
+## BDArmory.Utils.GUIUtils+ExtraGUIRect
+  Boolean visible
+  Rect rect
+## BDArmory.Utils.OtherUtils
+  static Single[] ParseToFloatArray(String)
+## BDArmory.Utils.SoundUtils
+  static AudioClip GetAudioClip(String, Boolean)
+## BDArmory.Utils.VectorUtils
+  static Single GetAngleOnPlane(Vector3d, Vector3d, Vector3d)
+  static Single GetElevation(Vector3, Vector3, Single, Single)
+  static Vector3 GetNorthVector(Vector3, CelestialBody)
+  static Vector3d WorldPositionToGeoCoords(Vector3d, CelestialBody)
+## BDArmory.Utils.VesselModuleRegistry
+  HashSet`1<VesselType> IgnoredVesselTypes
+  static List`1<M0> GetModules(Vessel)
+  static List`1<ModuleEngines> GetModuleEngines(Vessel)
+  static M0 GetModule(Vessel, Boolean)
+## BDArmory.VesselSpawning.SingleVesselSpawning
+  IEnumerator SpawnVessel(String, Double, Double, Double, Single, Single)
+  SingleVesselSpawning Instance
+## BDArmory.VesselSpawning.SpawnFailureReason
+## BDArmory.VesselSpawning.VesselSpawnerBase
+  Boolean get_vesselSpawnSuccess()
+  Boolean get_vesselsSpawning()
+  SpawnFailureReason get_spawnFailureReason()
+## BDArmory.WeaponMounts.BDDeployableRail
+## BDArmory.WeaponMounts.BDRotaryRail
+## BDArmory.WeaponMounts.MissileTurret
+  Boolean turretEnabled
+  Void FireMissile(MissileLauncher, Vessel, TargetData)
+## BDArmory.WeaponMounts.ModuleTurret
+  Boolean ReturnTurret(Boolean, Boolean, Boolean)
+  Single maxPitch
+  Single minPitch
+  Transform pitchTransform
+  Transform yawTransform
+## BDArmory.Weapons.BDExplosivePart
+  Single blastRadius
+## BDArmory.Weapons.BDWarheadBase
+  Boolean Armed
+  Void DetonateIfPossible()
+  Void set_sourcevessel(Vessel)
+  Void set_Team(BDTeam)
+## BDArmory.Weapons.EngageableWeapon
+  Boolean engageAir
+  Boolean engageSLW
+  Single engageRangeMax
+  Single engageRangeMin
+  String GetShortName()
+  String shortName
+## BDArmory.Weapons.IBDWeapon
+  ModuleWeapon GetWeaponModule()
+  String GetShortName()
+  WeaponClasses GetWeaponClass()
+## BDArmory.Weapons.Missiles.BDModularGuidance
+  Int32 GuidanceIndex
+  Single MaxSteer
+  Single StagesNumber
+  Single SteerDamping
+  Single SteerMult
+  static PartModule FindFirstDecoupler(Part, PartModule)
+  String GuidanceLabel
+  Void GuidanceSteer(FlightCtrlState)
+## BDArmory.Weapons.Missiles.MissileBase
+  BDTeam get_Team()
+  Boolean get_ActiveRadar()
+  Boolean get_HasExploded()
+  Boolean get_HasFired()
+  Boolean get_HasMissed()
+  Boolean get_TargetAcquired()
+  Boolean guidanceActive
+  Boolean launched
+  GuidanceModes GuidanceMode
+  MissileStates get_MissileState()
+  ModuleMissileRearm reloadableRail
+  Single dropTime
+  Single get_TimeIndex()
+  Single get_TimeToImpact()
+  Single GetEngageRange()
+  Single LoftAngle
+  Single maxStaticLaunchRange
+  TargetInfo get_targetVessel()
+  TargetingModes get_TargetingMode()
+  Transform MissileReferenceTransform
+  Vector3 get_TargetPosition()
+  Vector3 GetForwardTransform()
+  Vector3d targetGPSCoords
+  Vessel get_SourceVessel()
+  Void FireMissile()
+  Void set_TargetingMode(TargetingModes)
+  Void set_TargetPosition(Vector3)
+  Void set_targetVessel(TargetInfo)
+  WeaponClasses GetWeaponClass()
+## BDArmory.Weapons.Missiles.MissileBase+GuidanceModes
+## BDArmory.Weapons.Missiles.MissileBase+MissileStates
+## BDArmory.Weapons.Missiles.MissileBase+TargetingModes
+## BDArmory.Weapons.Missiles.MissileLauncher
+  Boolean torpedo
+  Boolean useFuel
+  MissileTurret missileTurret
+  Single boosterFuelMass
+  Single boostTime
+  Single cruiseDelay
+  Single cruiseFuelMass
+  Single cruiseThrust
+  Single cruiseTime
+  Single simpleDrag
+  Single thrust
+  String homingType
+## BDArmory.Weapons.Missiles.ModuleMissileMagazine
+  Single ammoCount
+  Single ammoRemaining
+## BDArmory.Weapons.Missiles.ModuleMissileRearm
+  Int32 get_ammoCount()
+  Single railAmmo
+  Single reloadTime
+## BDArmory.Weapons.ModuleWeapon
+  Boolean aiControlled
+  Boolean isOverheated
+  Boolean isReloading
+  Boolean slaved
+  Double ammoCount
+  List`1<String> ammoList
+  ModuleTurret turret
+  Single AmmoTypeNum
+  Single baseRPM
+  Single bulletVelocity
+  Single caliber
+  Single customTurretID
+  Single maxEffectiveDistance
+  Single roundsPerMinute
+  Single timeFired
+  String ammoName
+  String currentType
+  String WeaponName
+  Transform[] fireTransforms
+  Vector3 finalAimTarget
+  Void DisableWeapon()
+  Void SetupAmmo(BaseField, Object)
+  WeaponStates weaponState
+## BDArmory.Weapons.ModuleWeapon+WeaponStates
+## BDArmory.Weapons.RippleOption
+## BDArmory.Weapons.WeaponClasses
+TOTAL types 78 members 367

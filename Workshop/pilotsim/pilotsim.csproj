@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net48</TargetFramework><LangVersion>preview</LangVersion><AssemblyName>pilotsim</AssemblyName><EnableDefaultCompileItems>false</EnableDefaultCompileItems><NoWarn>MSB3277;CS0649;CS0436;CS0414</NoWarn><PlatformTarget>x64</PlatformTarget><R>D:\KSP_Dev\bdELE\_LocalDev\KSPRefs\</R></PropertyGroup><ItemGroup>
+<Compile Include="*.cs" /><Compile Include="..\bdELE\BDArmoryAvionics\Source\Pilot\Pilot*.cs" />
+<Reference Include="UnityEngine.CoreModule"><HintPath>$(R)UnityEngine.CoreModule.dll</HintPath></Reference></ItemGroup></Project>

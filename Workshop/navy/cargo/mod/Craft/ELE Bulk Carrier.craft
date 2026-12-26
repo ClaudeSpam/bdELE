@@ -1,0 +1,35 @@
+ship = ELE Bulk Carrier
+version = 1.12.5
+description = Civil traffic for the fleet AI. She sails by herself and cannot be steered. Launched by hand she goes to deep water and sails off.
+type = SPH
+size = 23,30,150
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.CargoShipTB_4210002001
+	partName = Part
+	pos = 0,8,0
+	attPos = 0,0,0
+	attPos0 = 0,8,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+}

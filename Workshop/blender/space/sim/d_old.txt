@@ -1,0 +1,115 @@
+0 Ascent h 90 v 0 thr 2111 Climbing, 0 km high point gap vh 0 pad ahead 0 side NaN fall-gap ahead 0 drag 11.0
+100 Ascent h 27418 v 1160 thr 2308 Climbing, 50 km high point gap vh 1025 pad ahead -28042 side 1 fall-gap ahead 0 drag 11.0
+292 Coast h 98322 v 1571 thr 0 Coasting to 100 km, 40 s gap vh 1568 pad ahead -289374 side 26 fall-gap ahead 0 drag 11.0
+1362 Deorbit h 100289 v 2042 thr 0 Braking in 50 s gap vh 2042 pad ahead 264435 side 207 fall-gap ahead 0 drag 11.0
+1733 Trim h 81227 v 2046 thr 0 On the way to the pad, 20.0 km off gap vh 2043 pad ahead 599382 side 108 fall-gap ahead 0 drag 11.0
+1735 Trim h 80957 v 2047 thr 0 On the way to the pad, 13.8 km off gap vh 2044 pad ahead 599563 side 108 fall-gap ahead 0 drag 11.0
+1738 Trim h 80684 v 2048 thr 0 On the way to the pad, 13.8 km off gap vh 2045 pad ahead 599712 side 108 fall-gap ahead 0 drag 11.0
+1740 Trim h 80411 v 2049 thr 0 On the way to the pad, 13.8 km off gap vh 2046 pad ahead 599831 side 108 fall-gap ahead 0 drag 11.0
+1742 Trim h 80136 v 2050 thr 0 On the way to the pad, 13.8 km off gap vh 2047 pad ahead 599918 side 107 fall-gap ahead 0 drag 11.0
+1745 Trim h 79860 v 2051 thr 0 On the way to the pad, 13.8 km off gap vh 2048 pad ahead 599974 side 107 fall-gap ahead 0 drag 11.0
+1747 Trim h 79583 v 2052 thr 0 On the way to the pad, 13.8 km off gap vh 2049 pad ahead 599999 side 107 fall-gap ahead 0 drag 11.0
+1750 Trim h 79304 v 2053 thr 0 On the way to the pad, 13.8 km off gap vh 2050 pad ahead 599992 side 107 fall-gap ahead 0 drag 11.0
+1752 Trim h 79024 v 2054 thr 0 Correcting the fall, 13.8 km off gap vh 2051 pad ahead 599954 side 107 fall-gap ahead 0 drag 11.0
+1754 Trim h 78743 v 2054 thr 0 Correcting the fall, 13.8 km off gap vh 2051 pad ahead 599884 side 7 fall-gap ahead 0 drag 11.0
+1757 Trim h 78461 v 2055 thr 0 Correcting the fall, 13.8 km off gap vh 2052 pad ahead 599783 side 209 fall-gap ahead 0 drag 11.0
+1759 Trim h 78177 v 2056 thr 0 Correcting the fall, 1.6 km off gap vh 2053 pad ahead 599650 side 209 fall-gap ahead 0 drag 11.0
+1762 Trim h 77892 v 2057 thr 0 Correcting the fall, 1.6 km off gap vh 2054 pad ahead 599485 side 209 fall-gap ahead 0 drag 11.0
+1764 Trim h 77606 v 2058 thr 0 Correcting the fall, 1.6 km off gap vh 2055 pad ahead 599289 side 209 fall-gap ahead 0 drag 11.0
+1766 Trim h 77319 v 2059 thr 0 Correcting the fall, 1.6 km off gap vh 2056 pad ahead 599060 side 209 fall-gap ahead 0 drag 11.0
+1769 Trim h 77030 v 2060 thr 0 Correcting the fall, 1.0 km off gap vh 2057 pad ahead 598799 side 62 fall-gap ahead 0 drag 11.0
+1771 Trim h 76741 v 2061 thr 0 Correcting the fall, 1.0 km off gap vh 2058 pad ahead 598507 side 63 fall-gap ahead 0 drag 11.0
+1774 Trim h 76450 v 2062 thr 0 Correcting the fall, 1.0 km off gap vh 2059 pad ahead 598182 side 63 fall-gap ahead 0 drag 11.0
+1776 Trim h 76158 v 2064 thr 0 Correcting the fall, 0.3 km off gap vh 2060 pad ahead 597825 side 77 fall-gap ahead 0 drag 11.0
+1778 Trim h 75865 v 2065 thr 0 Correcting the fall, 0.3 km off gap vh 2061 pad ahead 597435 side 77 fall-gap ahead 0 drag 11.0
+1781 Trim h 75571 v 2066 thr 0 Correcting the fall, 0.3 km off gap vh 2062 pad ahead 597013 side 77 fall-gap ahead 0 drag 11.0
+1783 Trim h 75276 v 2067 thr 0 Correcting the fall, 0.3 km off gap vh 2063 pad ahead 596559 side 77 fall-gap ahead 0 drag 11.0
+1786 Trim h 74980 v 2068 thr 0 Correcting the fall, 0.3 km off gap vh 2064 pad ahead 596072 side 147 fall-gap ahead 0 drag 11.0
+1788 Trim h 74683 v 2069 thr 0 Correcting the fall, 0.3 km off gap vh 2066 pad ahead 595553 side 417 fall-gap ahead 0 drag 11.0
+1790 Trim h 74386 v 2070 thr 0 Correcting the fall, 0.3 km off gap vh 2067 pad ahead 595000 side 417 fall-gap ahead 0 drag 11.0
+1793 Trim h 74087 v 2072 thr 0 On the way to the pad, 2.6 km off gap vh 2068 pad ahead 594415 side 417 fall-gap ahead 0 drag 11.0
+1795 Trim h 73788 v 2073 thr 0 On the way to the pad, 2.6 km off gap vh 2069 pad ahead 593798 side 417 fall-gap ahead 0 drag 11.0
+1798 Trim h 73487 v 2074 thr 0 On the way to the pad, 2.6 km off gap vh 2070 pad ahead 593147 side 417 fall-gap ahead 0 drag 11.0
+1800 Trim h 73186 v 2075 thr 0 On the way to the pad, 2.6 km off gap vh 2071 pad ahead 592463 side 417 fall-gap ahead 0 drag 11.0
+1875 Fall h 63389 v 2111 thr 0 Falling engines first, 1.6 km off gap vh 2107 pad ahead 554090 side 405 fall-gap ahead -590 drag 11.0
+1975 Fall h 50063 v 2156 thr 0 Falling engines first, 41.9 km off gap vh 2153 pad ahead 451775 side 372 fall-gap ahead 28671 drag 17.3
+2075 Fall h 37423 v 2151 thr 0 Falling engines first, 61.8 km off gap vh 2148 pad ahead 296603 side 334 fall-gap ahead 55203 drag 21.8
+2169 EntryBurn h 23877 v 1828 thr 634 Braking burn, 1828 m/s, 61.9 km off gap vh 1818 pad ahead 126559 side 309 fall-gap ahead 61078 drag 22.4
+2171 EntryBurn h 23502 v 1783 thr 629 Braking burn, 1783 m/s, 61.5 km off gap vh 1773 pad ahead 123182 side 310 fall-gap ahead 60765 drag 22.4
+2173 EntryBurn h 23126 v 1737 thr 623 Braking burn, 1737 m/s, 61.1 km off gap vh 1727 pad ahead 119885 side 312 fall-gap ahead 60394 drag 22.4
+2175 EntryBurn h 22748 v 1692 thr 618 Braking burn, 1692 m/s, 60.8 km off gap vh 1681 pad ahead 116669 side 313 fall-gap ahead 60174 drag 22.3
+2177 EntryBurn h 22367 v 1647 thr 613 Braking burn, 1647 m/s, 60.3 km off gap vh 1636 pad ahead 113534 side 316 fall-gap ahead 59712 drag 22.1
+2179 EntryBurn h 21982 v 1602 thr 607 Braking burn, 1602 m/s, 60.0 km off gap vh 1590 pad ahead 110480 side 318 fall-gap ahead 59424 drag 21.9
+2181 EntryBurn h 21592 v 1556 thr 602 Braking burn, 1556 m/s, 59.4 km off gap vh 1544 pad ahead 107509 side 322 fall-gap ahead 58925 drag 21.7
+2183 EntryBurn h 21197 v 1511 thr 597 Braking burn, 1511 m/s, 59.0 km off gap vh 1498 pad ahead 104620 side 326 fall-gap ahead 58527 drag 21.4
+2185 EntryBurn h 20795 v 1467 thr 592 Braking burn, 1467 m/s, 58.7 km off gap vh 1453 pad ahead 101814 side 331 fall-gap ahead 58252 drag 21.1
+2187 EntryBurn h 20387 v 1421 thr 587 Braking burn, 1421 m/s, 58.3 km off gap vh 1406 pad ahead 99091 side 337 fall-gap ahead 57850 drag 20.9
+2189 EntryBurn h 19972 v 1376 thr 582 Braking burn, 1376 m/s, 57.9 km off gap vh 1359 pad ahead 96453 side 344 fall-gap ahead 57530 drag 20.7
+2191 EntryBurn h 19548 v 1329 thr 578 Braking burn, 1329 m/s, 57.6 km off gap vh 1312 pad ahead 93902 side 353 fall-gap ahead 57214 drag 20.6
+2193 EntryBurn h 19115 v 1282 thr 575 Braking burn, 1282 m/s, 57.5 km off gap vh 1263 pad ahead 91440 side 364 fall-gap ahead 57160 drag 20.6
+2195 EntryBurn h 18673 v 1234 thr 572 Braking burn, 1234 m/s, 57.4 km off gap vh 1214 pad ahead 89069 side 377 fall-gap ahead 57076 drag 20.6
+2197 EntryBurn h 18221 v 1185 thr 571 Braking burn, 1185 m/s, 57.2 km off gap vh 1163 pad ahead 86790 side 392 fall-gap ahead 56963 drag 20.7
+2199 EntryBurn h 17757 v 1136 thr 573 Braking burn, 1136 m/s, 57.2 km off gap vh 1111 pad ahead 84607 side 412 fall-gap ahead 56911 drag 20.9
+2201 EntryBurn h 17280 v 1085 thr 581 Braking burn, 1085 m/s, 57.2 km off gap vh 1058 pad ahead 82523 side 435 fall-gap ahead 56934 drag 21.1
+2203 EntryBurn h 16790 v 1034 thr 597 Braking burn, 1034 m/s, 57.3 km off gap vh 1004 pad ahead 80539 side 463 fall-gap ahead 57081 drag 21.3
+2205 EntryBurn h 16284 v 982 thr 614 Braking burn, 982 m/s, 57.4 km off gap vh 948 pad ahead 78660 side 495 fall-gap ahead 57159 drag 21.6
+2207 EntryBurn h 15763 v 930 thr 608 Braking burn, 930 m/s, 57.5 km off gap vh 892 pad ahead 76885 side 527 fall-gap ahead 57295 drag 21.9
+2209 EntryBurn h 15229 v 878 thr 602 Braking burn, 878 m/s, 57.8 km off gap vh 836 pad ahead 75218 side 559 fall-gap ahead 57579 drag 22.1
+2211 EntryBurn h 14684 v 826 thr 596 Braking burn, 826 m/s, 57.8 km off gap vh 779 pad ahead 73657 side 590 fall-gap ahead 57587 drag 22.3
+2213 EntryBurn h 14130 v 775 thr 590 Braking burn, 775 m/s, 58.0 km off gap vh 723 pad ahead 72204 side 620 fall-gap ahead 57800 drag 22.4
+2215 EntryBurn h 13570 v 724 thr 584 Braking burn, 724 m/s, 58.0 km off gap vh 668 pad ahead 70858 side 649 fall-gap ahead 57866 drag 22.4
+2217 EntryBurn h 13008 v 675 thr 579 Braking burn, 675 m/s, 58.0 km off gap vh 613 pad ahead 69617 side 677 fall-gap ahead 57817 drag 22.4
+2219 EntryBurn h 12445 v 627 thr 573 Braking burn, 627 m/s, 58.1 km off gap vh 560 pad ahead 68478 side 703 fall-gap ahead 57956 drag 22.3
+2221 EntryBurn h 11887 v 580 thr 567 Braking burn, 580 m/s, 58.0 km off gap vh 509 pad ahead 67439 side 728 fall-gap ahead 57878 drag 22.1
+2223 EntryBurn h 11338 v 531 thr 562 Braking burn, 531 m/s, 58.1 km off gap vh 457 pad ahead 66500 side 749 fall-gap ahead 57993 drag 21.9
+2225 EntryBurn h 10805 v 482 thr 556 Braking burn, 482 m/s, 58.1 km off gap vh 405 pad ahead 65661 side 766 fall-gap ahead 58034 drag 21.7
+2227 Glide h 10273 v 458 thr 0 Steering with the fins, 58260 m off gap vh 370 pad ahead 64907 side 823 fall-gap ahead 58150 drag 21.4
+2229 Glide h 9736 v 435 thr 0 Steering with the fins, 58266 m off gap vh 344 pad ahead 64210 side 819 fall-gap ahead 58160 drag 21.1
+2231 Glide h 9210 v 411 thr 0 Steering with the fins, 58140 m off gap vh 319 pad ahead 63562 side 801 fall-gap ahead 58037 drag 20.9
+2233 Glide h 8700 v 387 thr 0 Steering with the fins, 58087 m off gap vh 294 pad ahead 62963 side 783 fall-gap ahead 57988 drag 20.7
+2235 Glide h 8205 v 363 thr 0 Steering with the fins, 58044 m off gap vh 269 pad ahead 62412 side 766 fall-gap ahead 57948 drag 20.6
+2237 Glide h 7728 v 340 thr 0 Steering with the fins, 57944 m off gap vh 246 pad ahead 61908 side 749 fall-gap ahead 57851 drag 20.6
+2239 Glide h 7265 v 322 thr 0 Steering with the fins, 57917 m off gap vh 226 pad ahead 61447 side 732 fall-gap ahead 57827 drag 20.6
+2241 Glide h 6809 v 310 thr 0 Steering with the fins, 57897 m off gap vh 211 pad ahead 61018 side 715 fall-gap ahead 57809 drag 20.7
+2243 Glide h 6356 v 301 thr 0 Steering with the fins, 57849 m off gap vh 198 pad ahead 60617 side 699 fall-gap ahead 57763 drag 20.9
+2245 Glide h 5903 v 294 thr 0 Steering with the fins, 57767 m off gap vh 187 pad ahead 60238 side 682 fall-gap ahead 57683 drag 21.1
+2247 Glide h 5448 v 289 thr 0 Steering with the fins, 57754 m off gap vh 178 pad ahead 59879 side 664 fall-gap ahead 57673 drag 21.3
+2249 Glide h 4991 v 285 thr 0 Steering with the fins, 57673 m off gap vh 169 pad ahead 59538 side 646 fall-gap ahead 57594 drag 21.6
+2251 Glide h 4530 v 282 thr 0 Steering with the fins, 57663 m off gap vh 161 pad ahead 59212 side 628 fall-gap ahead 57585 drag 21.9
+2253 Glide h 4066 v 280 thr 0 Steering with the fins, 57654 m off gap vh 155 pad ahead 58901 side 609 fall-gap ahead 57578 drag 22.1
+2255 Landing h 3598 v 277 thr 0 Landing, 3508 m up, 58618 m off gap vh 147 pad ahead 58602 side 593 fall-gap ahead 57516 drag 22.3
+2257 Landing h 3135 v 259 thr 368 Landing, 3045 m up, 58348 m off gap vh 125 pad ahead 58333 side 600 fall-gap ahead 57519 drag 22.4
+2259 Landing h 2689 v 243 thr 418 Landing, 2599 m up, 58124 m off gap vh 103 pad ahead 58109 side 619 fall-gap ahead 57522 drag 22.4
+2261 Landing h 2259 v 226 thr 472 Landing, 2169 m up, 57939 m off gap vh 84 pad ahead 57926 side 637 fall-gap ahead 57524 drag 22.4
+2263 Landing h 1852 v 209 thr 527 Landing, 1762 m up, 57787 m off gap vh 71 pad ahead 57773 side 642 fall-gap ahead 57526 drag 22.3
+2265 Landing h 1475 v 190 thr 582 Landing, 1385 m up, 57657 m off gap vh 61 pad ahead 57644 side 627 fall-gap ahead 57528 drag 22.1
+2267 Landing h 1135 v 170 thr 638 Landing, 1045 m up, 57542 m off gap vh 56 pad ahead 57529 side 586 fall-gap ahead 57531 drag 21.9
+2269 Landing h 835 v 150 thr 694 Landing, 745 m up, 57433 m off gap vh 54 pad ahead 57421 side 521 fall-gap ahead 57533 drag 21.7
+2271 Landing h 579 v 129 thr 732 Landing, 489 m up, 57324 m off gap vh 56 pad ahead 57313 side 446 fall-gap ahead 57536 drag 21.7
+2273 Landing h 372 v 107 thr 794 Landing, 282 m up, 57212 m off gap vh 57 pad ahead 57202 side 388 fall-gap ahead 57538 drag 21.7
+2275 Landing h 220 v 87 thr 870 Landing, 130 m up, 57096 m off gap vh 61 pad ahead 57085 side 331 fall-gap ahead 57540 drag 21.7
+2277 Landing h 143 v 72 thr 754 Landing, 53 m up, 56965 m off gap vh 70 pad ahead 56954 side 270 fall-gap ahead 57542 drag 21.7
+2279 Landing h 126 v 65 thr 437 Landing, 36 m up, 56829 m off gap vh 65 pad ahead 56819 side 258 fall-gap ahead 57544 drag 21.7
+2281 Landing h 122 v 58 thr 366 Landing, 32 m up, 56707 m off gap vh 58 pad ahead 56697 side 255 fall-gap ahead 57546 drag 21.7
+2283 Landing h 119 v 52 thr 348 Landing, 29 m up, 56597 m off gap vh 52 pad ahead 56587 side 251 fall-gap ahead 57548 drag 21.7
+2285 Landing h 117 v 47 thr 337 Landing, 27 m up, 56498 m off gap vh 47 pad ahead 56489 side 246 fall-gap ahead 57549 drag 21.7
+2287 Landing h 115 v 42 thr 328 Landing, 25 m up, 56410 m off gap vh 42 pad ahead 56401 side 240 fall-gap ahead 57551 drag 21.7
+2289 Landing h 111 v 37 thr 305 Landing, 21 m up, 56332 m off gap vh 37 pad ahead 56323 side 233 fall-gap ahead 57553 drag 21.7
+2291 Landing h 104 v 33 thr 311 Landing, 14 m up, 56262 m off gap vh 32 pad ahead 56254 side 224 fall-gap ahead 57554 drag 21.7
+2293 Landing h 97 v 29 thr 349 Landing, 7 m up, 56202 m off gap vh 28 pad ahead 56194 side 213 fall-gap ahead 57555 drag 21.7
+2295 Landing h 93 v 26 thr 302 Landing, 3 m up, 56148 m off gap vh 26 pad ahead 56140 side 207 fall-gap ahead 57557 drag 21.7
+==== 100 km, 0 deg, drag x1
+      128 s Ascent      -> Coast       h    43.4 km  v  1824  orbit -286x101  fuel 39.5 t  off -1.00 km
+      321 s Coast       -> Circularise h   100.3 km  v  1562  orbit -286x100  fuel 39.5 t  off -1.00 km
+      346 s Circularise -> Payload     h   100.4 km  v  2041  orbit 100x100  fuel 31.1 t  off -1.00 km
+      376 s Payload     -> PlanReturn  h   100.4 km  v  2041  orbit 100x100  fuel 31.1 t  off -1.00 km
+          inclination 0.08
+      376 s PlanReturn  -> Deorbit     h   100.4 km  v  2041  orbit 100x100  fuel 31.1 t  off -1.00 km
+     1418 s Deorbit     -> Trim        h   100.3 km  v  1977  orbit 25x100  fuel 30.1 t  off -1.00 km
+     1801 s Trim        -> Fall        h    73.0 km  v  2076  orbit 24x100  fuel 30.1 t  off 2.62 km
+     2168 s Fall        -> EntryBurn   h    24.0 km  v  1842  orbit -254x31  fuel 30.1 t  off 61.64 km
+     2225 s EntryBurn   -> Glide       h    10.8 km  v   479  orbit -582x15  fuel 19.3 t  off 58.16 km
+     2254 s Glide       -> Landing     h     3.9 km  v   279  orbit -594x7  fuel 19.3 t  off 58.83 km
+TOUCH 1.5 m/s down, 24.7 m/s sideways, 56160 m off, lean 4.0 deg, fuel left 12.2 t, max q 41 kPa
+     2297 s Landing     -> Down        h     0.1 km  v     0  orbit -598x0  fuel 12.2 t  off 56.10 km
+end phase Down Landed, 56098 m from the middle of the pad, day 0.1

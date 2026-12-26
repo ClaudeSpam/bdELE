@@ -1,0 +1,29 @@
+[ELETest] flight ready
+[ELETest] crate ELE Munitions Loader rack bahaMk82Bomb,bahaMk82Bomb,bahaAim120,bahaAim120,bahaAim9,bahaAim9
+[ELETest] crate   t0.0 crate (3.4, -1.2, -1.2) want (3.4, -1.2, 0.0), speed 0.0, truck speed 0.0 brakes True
+[ELETest] crate   t0.5 crate (3.4, -1.2, -0.3) want (3.4, -1.2, 0.0), speed 4.0, truck speed 0.0 brakes True
+[ELETest] crate   t1.0 crate (3.4, -1.2, 0.3) want (3.4, -1.2, 0.0), speed 0.0, truck speed 0.0 brakes True
+[ELETest] crate   t1.5 crate (3.4, -1.2, 0.3) want (3.4, -1.2, 0.0), speed 0.0, truck speed 0.0 brakes True
+[ELETest] crate   t2.0 crate (3.4, -1.2, 0.3) want (3.4, -1.2, 0.0), speed 0.0, truck speed 0.0 brakes True
+[ELETest] crate   t2.5 crate (3.4, -1.2, 0.3) want (3.4, -1.2, 0.0), speed 0.0, truck speed 0.0 brakes True
+[ELETest] crate ELE Missile Crate: 1 parts, 1.56 t, type Plane, tilt 0.1, moved 0.32
+[ELETest] crate crate 8 of 8 AIM-120 AMRAAM Missile, gap -0.6, in reach 1
+[ELETest] crate 6 put back
+[ELETest] crate CHECK rack cleared: PASS
+[ELETest] crate Taking 6 from the crate
+[ELETest] crate took 52 s, status Ready, rack bahaAim120,bahaAim120,bahaAim120,bahaAim120,bahaAim120,bahaAim120, crate 2 of 8 AIM-120 AMRAAM Missile
+[ELETest] crate CHECK rack filled from the crate: PASS
+[ELETest] crate CHECK crate went down by as many: PASS
+[ELETest] crate CHECK they are part of the truck: PASS
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaAim120 joint True state ACTIVE colliders 1
+[ELETest] crate 6 put back
+[ELETest] crate second time: Taking 6 from the crate
+[ELETest] crate CHECK filled again after refresh: PASS
+[ELETest] crate drove 8.6 m in 7 s, most tilt 0.1, still holding 
+[ELETest] crate CHECK truck still whole after driving: PASS
+[ELETest] ALLDONE

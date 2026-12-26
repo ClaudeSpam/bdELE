@@ -1,0 +1,14 @@
+00:03.984  blend            | Read blend: "D:\KSP_Dev\blender\space\Relay.blend"
+Traceback (most recent call last):
+  File "D:\KSP_Dev\blender\space\export.py", line 56, in <module>
+    if len(mv[n])<5: mover(n)
+                     ~~~~~^^^
+  File "D:\KSP_Dev\blender\space\export.py", line 47, in mover
+    A,T,vi,_=raw(p); sid=np.empty(len(bpy.data.objects[p].data.vertices),int); bpy.data.objects[p].data.attributes['sid'].data.foreach_get('value',sid); shut=np.load(H+'/umbrella_shut.npy')[sid]; a2,_=raw(p,shut)
+                                                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+KeyError: 'bpy_prop_collection[key]: key "sid" not found'
+
+Error: script failed, file: 'export.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

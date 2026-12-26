@@ -1,0 +1,20 @@
+[ELETest] flight ready
+[ELETest] load report KSC harbour at 0.0002, -74.4229
+[ELETest] load CHECK harbour stands: PASS
+[ELETest] load 3199 m away, ground at the root 2.5, at 45 m -6.0, at the head -17.3, beside it -15.2, sea level error 0.16
+[ELETest] load CHECK deep water at the head: PASS
+[ELETest] load   ELE Pier floor 0.2, ground 2.5
+[ELETest] load   ELE Crane floor 2.7, ground -15.0
+[ELETest] load   ELE Store floor 11.4, ground 8.0
+[ELETest] load   ELE Boxes floor 8.8, ground 5.2
+[ELETest] load   ELE Light floor 11.1, ground 7.5
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load   ship (84.1, 0.2, 60.1) LANDED speed 0.0 parts 49
+[ELETest] load ship ELE Halberd Destroyer LANDED speed 0.0 full 1.00 parts 49 of 49
+[ELETest] load CHECK ship is filled up at the pier: PASS
+[ELETest] load CHECK ship is whole: PASS
+[ELETest] ALLDONE

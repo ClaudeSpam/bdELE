@@ -1,0 +1,5 @@
+KITQ {'CA': 308, 'CB': 1815, 'CF': 308, 'CM': 308, 'CS': 950, 'SB': 1815, 'SM': 308, 'SS': 950, 'TA': 308, 'TB': 1815, 'TF': 308, 'TM': 308, 'TS': 950}
+Info: Saved as "quick_hull.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,5 @@
+import sys; from PIL import Image,ImageDraw,ImageFont
+N=sys.argv[2:]; w,h=800,496; r=(len(N)+1)//2; S=Image.new('RGB',(w*2,h*r)); d=ImageDraw.Draw(S); f=ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf',22)
+T=dict(park='Deck gear parked forward of the island',crane='Crash crane aft of the island lift',edge='Deck edge: walkway, net, rafts, aerial',tow='Tractor and carts at a jet',bowedge='Deck edge at the bow',port='Deck edge, port side',trunk='Missile trunk under the deck edge',gun='Own close-in gun, built in',cells='Missile cells, two lids open',crew='Catapult crew signalling',poses='Every crew signal the plugin uses',all='Whole ship',top='From above',aft='Stern, landing strip and wires',island='Island',hangar='Hangar',lift='Edge lifts and hangar openings',cats='Bow catapults, deflector up',bridge='Bridge',plot='Flag plot',stair='Stairs to the hangar',under='Shafts and rudders')
+for i,n in enumerate(N): im=Image.open(f'out/look_{n}.png').convert('RGB').resize((w,h)); p=(i%2*w,i//2*h); S.paste(im,p); d.text((p[0]+12,p[1]+8),T[n],font=f,fill='white',stroke_width=2,stroke_fill='black')
+S.save(sys.argv[1])

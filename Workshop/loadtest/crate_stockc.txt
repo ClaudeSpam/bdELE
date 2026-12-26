@@ -1,0 +1,54 @@
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] crate ELE Warhaul Reload Crane rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3
+[ELETest] crate ELE Long Missile Crate: 1 parts, 3.98 t, type Plane, tilt 0.1, moved 0.85
+[ELETest] crate crate 11 of 11 PAC-3 Intercept Missile, gap -5.1, in reach 1
+[ELETest] crate 4 put back
+[ELETest] crate CHECK rack cleared: PASS
+[ELETest] crate Taking 4 from the crate
+[ELETest] crate took 30 s, status Ready, rack bahaPac-3,bahaPac-3,bahaPac-3,bahaPac-3, crate 7 of 11 PAC-3 Intercept Missile
+[ELETest] crate CHECK rack filled from the crate: PASS
+[ELETest] crate CHECK crate went down by as many: PASS
+[ELETest] crate CHECK they are part of the truck: PASS
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate   bahaPac-3 joint True state ACTIVE colliders 1
+[ELETest] crate 4 put back
+[ELETest] crate second time: Taking 4 from the crate
+[ELETest] crate CHECK filled again after refresh: PASS
+[ELETest] crate drove 8.6 m in 7 s, most tilt 0.4, still holding 
+[ELETest] crate CHECK truck still whole after driving: PASS
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[ELETest] flight ready
+[ELETest] crate heavy loader 13 parts 21.5 t lean 0.3 rails 2 rail1(-0.70, -10.40, -0.70)- rail2(0.70, -10.40, -0.70)- rail3(0.70, -10.40, -0.70)- rail4(0.70, -10.40, -0.70)-
+[ELETest] crate   harpScud wide 0.96
+[ELETest] crate   ELE.Reckoning wide 2.90
+[ELETest] crate   bahaPac-3 wide 0.44
+[ELETest] crate   ELE.LRSam wide 0.62
+[ELETest] crate   ELE.StormShadow wide 1.34
+[ELETest] crate   tsarBomba wide 2.94
+[ELETest] crate   ELE.Nightfall wide 1.12
+[ELETest] crate   ELE.Firebrand wide 0.98
+[ELETest] crate   harpMGM wide 0.68
+[ELETest] crate   lowest -4.39
+[ELETest] crate test scud: 2 parts, 10.25 t, type Plane, tilt 89.2, moved 0.91
+[ELETest] crate slots 1 harpScud (Part), near 1
+[ELETest] crate Unloading 1
+[ELETest] crate unload Scud: Unloading Scud Missile (Conventional)
+[ELETest] crate unload Scud took 8 s, Ready, rack harpScud,-, slots -
+[ELETest] crate CHECK Scud taken onto the rails: PASS
+[ELETest] crate rail1(-0.70, -12.27, -0.67)harpScud rail2(0.70, -10.40, -0.70)- rail3(0.70, -10.40, -0.70)- rail4(0.70, -10.40, -0.70)-
+[ELETest] crate lean 2.2
+[ELETest] crate Loading 1
+[ELETest] crate load Scud back: Loading Scud Missile (Conventional)
+[ELETest] crate load Scud back took 10 s, Ready, rack -,-, slots harpScud
+[ELETest] crate CHECK Scud back on its launcher: PASS
+[ELETest] crate Scud off its place 0.002 m, joint True
+[ELETest] crate Unloading 1
+[ELETest] crate unload again: Unloading Scud Missile (Conventional)
+[ELETest] crate unload again took 8 s, Ready, rack harpScud,-, slots -
+[ELETest] crate drove at 10.8 m/s, turned 175, most lean 2.5, stopped in 5.4 m, parts 14 -> 14, mass 28.0
+[ELETest] crate CHECK drives and stays whole: PASS
+[ELETest] crate CHECK Scud still aboard: PASS
+[ELETest] ALLDONE

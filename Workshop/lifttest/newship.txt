@@ -1,0 +1,15 @@
+clear
+state start
+man
+wait 3
+cam nship_stern -8 -66 8 0 -40 3 45
+cam nship_side 34 -16 11 0 -3 5 50
+cam nship_all 46 -76 22 0 -4 3 50
+cam nship_bow 28 60 12 0 12 4 45
+sail 1 0 24
+sail 1 1 18
+state turned
+cam nship_wake -14 -72 10 0 -30 4 50
+iva
+walk
+state end

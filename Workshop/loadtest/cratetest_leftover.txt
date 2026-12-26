@@ -1,0 +1,1 @@
+pallet,fork,yard,stock,hold,edit

@@ -1,0 +1,13 @@
+wait 2
+air 7500 210
+fire Nightfall 22
+wait 3
+fire Ember 6
+wait 3
+fire Anvil 2
+watch 150
+fire OldKing 2
+watch 120
+fire Firebrand 38
+watch 90
+state end

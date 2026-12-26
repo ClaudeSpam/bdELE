@@ -1,0 +1,1 @@
+cd /d/KSP_Dev/pilotsim; dotnet build -c Release -o out -v q -nologo -p:UseSharedCompilation=false 2>&1 | grep -E "error" | sort -u | cut -c1-220; for k in "$@"; do timeout 220 ./out/pilotsim.exe $k; done

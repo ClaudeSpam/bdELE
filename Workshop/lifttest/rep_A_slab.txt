@@ -1,0 +1,91 @@
+Wed Dec 23 18:32:57 EST 2026
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stiletto Attack Sub
+[LT] done wait 6
+[LT] crew 9 of 9, controllable True, interior ELE_SubAIVA
+[LT] done man
+[LT] shot slab_on
+[LT] done cam slab_on 28,-34,12 0,-14,0 50
+[LT] shot slab_far
+[LT] done cam slab_far 60,-60,30 0,0,0 60
+[LT] light Scaledspace SunLight on True shadows None height 0.96
+[LT] light SunLight on True shadows Soft height 0.96
+[LT] light IVASun on True shadows Hard height -0.54
+[LT] light reentryGlowLight on False shadows Soft height -0.56
+[LT]   thing 6x model_filler_1x_type1_v1 / localSpace / KSP/Scenery/Diffuse Ground KSC size (87, 145, 124) at 3509 m
+[LT]   thing 4x obj_base / localSpace / KSP/Scenery/Diffuse size (9, 15, 13) at 2537 m
+[LT]   thing 4x obj_tank / localSpace / KSP/Scenery/Bumped Specular size (14, 13, 18) at 2570 m
+[LT]   thing 4x Tank Base / localSpace / KSP/Scenery/Diffuse size (12, 14, 18) at 2570 m
+[LT]   thing 3x obj_tower / localSpace / KSP/Scenery/Bumped Specular size (35, 12, 30) at 2539 m
+[LT]   thing 3x obj_tank / localSpace / KSP/Scenery/Specular size (15, 13, 16) at 2623 m
+[LT]   thing 3x Satellite Dish / localSpace / KSP/Scenery/Specular size (44, 34, 42) at 3114 m
+[LT]   thing 3x Lower Assembly Pipes / localSpace / KSP/Specular size (8, 1, 9) at 3108 m
+[LT]   thing 3x Lower Assembly AC Units / localSpace / KSP/Scenery/Specular size (13, 5, 14) at 3110 m
+[LT]   thing 3x Lower Assembly / localSpace / KSP/Scenery/Specular size (21, 11, 23) at 3109 m
+[LT]   thing 3x Foundation / localSpace / KSP/Scenery/Specular size (21, 31, 28) at 3111 m
+[LT]   thing 2x TumblerHundreds / _UIMaster / Shader Forge/Tumbler size (29, 80, 76) at 4035 m
+[LT]   thing 2x model_crew_exterior_ground_flagbase_v30 / localSpace / KSP/Scenery/Diffuse size (7, 11, 9) at 3497 m
+[LT]   thing 2x Pole / localSpace / KSP/Scenery/Specular size (38, 1, 27) at 3497 m
+[LT]   thing 2x Flag / localSpace / KSP/Scenery/Diffuse Detail size (6, 6, 7) at 3497 m
+[LT]   thing 2x model_runway_new_fx_flare_wide_01 / localSpace / KSP/Alpha/Translucent Additive size (11, 32, 16) at 1743 m
+[LT]   thing 2x model_filler_2x_type1_v1 / localSpace / KSP/Scenery/Diffuse Ground KSC size (90, 118, 127) at 3215 m
+[LT]   thing 1x New Game Object / localSpace / EVE/Invisible size (26033, 47320, 38006) at 4128 m
+[LT]   thing 1x TumblerThousands / _UIMaster / Shader Forge/Tumbler size (29, 80, 76) at 4024 m
+[LT]   thing 1x TumblerTenThousands / _UIMaster / Shader Forge/Tumbler size (29, 80, 76) at 4012 m
+[LT]   thing 1x TumblerHundredThousands / _UIMaster / Shader Forge/Tumbler size (29, 80, 76) at 4001 m
+[LT]   thing 1x TumblerDigits / _UIMaster / Shader Forge/Tumbler size (25, 68, 65) at 4015 m
+[LT]   thing 1x TumblerTens / _UIMaster / Shader Forge/Tumbler size (25, 68, 65) at 4010 m
+[LT]   thing 1x polySurface877 / localSpace / KSP/Specular size (6, 53, 8) at 3586 m
+[LT]   thing 1x polySurface876 / localSpace / KSP/Scenery/Specular size (15, 54, 16) at 3585 m
+[LT]   thing 1x emissives / localSpace / KSP/Scenery/Emissive/Specular size (28, 74, 32) at 3582 m
+[LT]   thing 1x polySurface872 / localSpace / KSP/Scenery/Specular size (10, 18, 15) at 3584 m
+[LT]   thing 1x polySurface869 / localSpace / KSP/Scenery/Specular size (14, 25, 20) at 3584 m
+[LT]   thing 1x polySurface635 / localSpace / KSP/Scenery/Specular size (11, 15, 12) at 3602 m
+[LT]   thing 1x pCube68 / localSpace / KSP/Scenery/Specular size (11, 18, 15) at 3584 m
+[LT]   thing 1x pCube62 / localSpace / KSP/Scenery/Specular size (1, 14, 1) at 3570 m
+[LT]   thing 1x polySurface852 / localSpace / KSP/Scenery/Specular size (28, 74, 32) at 3582 m
+[LT]   thing 1x pool / localSpace / KSP/Scenery/Reflective Water size (20, 34, 28) at 3541 m
+[LT]   thing 1x administration_building_modern_ground / localSpace / KSP/Scenery/Diffuse Ground KSC size (72, 201, 100) at 3567 m
+[LT]   thing 1x model_crew_exterior_main_v30 / localSpace / KSP/Scenery/Specular size (101, 170, 132) at 3405 m
+[LT]   thing 1x model_crew_exterior_decal_multiply_v30 / localSpace / KSP/Scenery/Decal/Blended size (99, 167, 130) at 3406 m
+[LT]   thing 1x model_crew_exterior_ground_v46n / localSpace / KSP/Scenery/Diffuse size (153, 302, 218) at 3432 m
+[LT]   thing 1x launchpad_ramps / localSpace / KSP/Scenery/Diffuse size (16, 60, 22) at 2594 m
+[LT]   thing 1x model_launchpad_ground_v46n / localSpace / KSP/Scenery/Diffuse Ground KSC size (211, 418, 301) at 2609 m
+[LT]   thing 1x model_launchpad_ground_decal_multiply_v43 / localSpace / KSP/Scenery/Decal/Blended size (62, 65, 85) at 2624 m
+[LT]   thing 1x obj_pipes / localSpace / KSP/Scenery/Specular size (30, 117, 43) at 2585 m
+[LT]   thing 1x launchpad_shoulders / localSpace / KSP/Scenery/Diffuse size (35, 40, 48) at 2642 m
+[LT]   thing 1x obj_pad / localSpace / KSP/Scenery/Bumped Specular size (51, 41, 71) at 2627 m
+[LT]   thing 1x Launch Pad Grate / localSpace / Legacy Shaders/Transparent/Cutout/Bumped Diffuse size (7, 13, 11) at 2611 m
+[LT]   thing 1x model_control_exterior_decal_multiply_v30 / localSpace / KSP/Scenery/Decal/Blended size (17, 88, 17) at 3049 m
+[LT] done around
+[LT] done shadows 0
+[LT] shot slab_off
+[LT] done cam slab_off 28,-34,12 0,-14,0 50
+[LT] done shadows 1
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3346 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.1 vs -0.03 heading 90 noise 0.30 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3357 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.4 vs -0.02 heading 90 noise 0.30 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3361 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 0.9 vs 0.01 heading 90 noise 0.30 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3355 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 1.5 vs 0.02 heading 90 noise 0.31 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3346 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 2.1 vs 0.02 heading 90 noise 0.33 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3345 depth 2.8 order 0 pitch -0.5 roll 0.0 speed 2.8 vs -0.01 heading 90 noise 0.35 Very quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3350 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 3.4 vs -0.02 heading 90 noise 0.37 Quiet SPLASHED 
+[LT] sail 0.7/0: parts 18 mass 3367 water 0 leak 0 pushes 3356 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 4.0 vs -0.01 heading 90 noise 0.39 Quiet SPLASHED 
+[LT] done sail 0.7 0 8
+[LT] to 30: parts 18 mass 3525 water 159 leak 0 pushes 3490 depth 3.2 order 30 pitch -1.4 roll 0.0 speed 5.8 vs -0.26 heading 90 noise 0.75 Quiet SPLASHED 
+[LT] to 30: parts 18 mass 3685 water 318 leak 0 pushes 3679 depth 3.9 order 30 pitch -2.7 roll 0.0 speed 7.3 vs -0.17 heading 90 noise 0.87 Audible SPLASHED 
+[LT] to 30: parts 18 mass 3833 water 466 leak 0 pushes 3788 depth 4.8 order 30 pitch -4.4 roll 0.0 speed 8.7 vs -0.46 heading 90 noise 1.06 Audible, cavitating SPLASHED 
+[LT] to 30: parts 18 mass 3888 water 522 leak 0 pushes 3887 depth 6.7 order 30 pitch -7.1 roll 0.0 speed 9.9 vs -0.70 heading 90 noise 1.91 LOUD, cavitating SPLASHED 
+[LT] to 30: parts 18 mass 3932 water 565 leak 0 pushes 3912 depth 9.4 order 30 pitch -9.1 roll 0.0 speed 11.0 vs -1.09 heading 90 noise 2.33 LOUD, cavitating SPLASHED 
+[LT] to 30: parts 18 mass 3919 water 551 leak 0 pushes 3912 depth 13.3 order 30 pitch -8.1 roll 0.0 speed 11.9 vs -1.40 heading 90 noise 2.85 LOUD, cavitating SPLASHED 
+[LT] to 30: parts 18 mass 3908 water 541 leak 0 pushes 3912 depth 17.7 order 30 pitch -5.7 roll 0.0 speed 12.6 vs -1.35 heading 90 noise 3.23 LOUD, cavitating SPLASHED 
+[LT] to 30: parts 18 mass 3902 water 535 leak 0 pushes 3912 depth 21.6 order 30 pitch -3.9 roll 0.0 speed 13.2 vs -1.09 heading 90 noise 3.52 LOUD, cavitating SPLASHED 
+[LT] done order 30 25
+[LT] stick 0.7: parts 18 mass 3885 water 518 leak 0 pushes 3912 depth 22.6 order 23 pitch -2.6 roll 0.0 speed 13.4 vs -0.95 heading 90 noise 3.85 LOUD, cavitating SPLASHED 
+[LT] done stick 0.7 1
+[LT] moving dive: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.49 rot 0 0] needleDepth[0.65 -16.75 rot 0 149] needleSpeed[0.65 -16.75 rot 0 317] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 301] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] moving dive later: wdoor0[-0.35 -5.83 rot 174 0] scope1[-0.87 -11.90 rot 0 0] yokeHelm[0.45 -16.55 rot 0 0] yokeDive[0.45 -16.49 rot 0 0] needleDepth[0.65 -16.75 rot 0 145] needleSpeed[0.65 -16.75 rot 0 328] sweep1[0.30 -8.80 rot 0 0] rotor1[-1.35 14.10 rot 0 153] beacon0[1.80 -12.30 rot 0 0] breech1[-1.21 -17.97 rot 0 0] breech2[-1.21 -17.97 rot 0 0] stowed 16
+[LT] done inside dive
+[LT] let go: parts 18 mass 3862 water 495 leak 0 pushes 3912 depth 13.8 order 16 pitch 6.2 roll 0.0 speed 14.5 vs 2.30 heading 90 noise 5.53 LOUD, cavitating SPLASHED 
+[LT] let go: parts 18 mass 3880 water 513 leak 0 pushes 3912 depth 11.5 order 16 pitch 3.7 roll 0.0 speed 14.5 vs 2.19 heading 90 noise 5.76 LOUD, cavitating SPLASHED 
+[LT] done stickoff 2
+[LT] done all

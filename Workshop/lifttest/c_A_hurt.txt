@@ -1,0 +1,9 @@
+wait 4
+man
+sail 0.5 0 10
+order 60 45
+sail 0 0 4
+hole Hull 12 40
+mend
+blow 60
+state

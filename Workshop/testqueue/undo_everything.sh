@@ -1,0 +1,4 @@
+# undo_everything.sh: puts mods and crafts back as they were before install_everything. The save is left alone (its old copy is in the backup). New folders are moved out, nothing is deleted.
+main() { cd /d/KSP_Dev; [ "$(powershell -NoProfile -c "@(Get-Process KSP_x64 -ea 0 | ? { -not \$_.Path -or \$_.Path -like 'D:\KSP_Dev\KSP_Retooled\*' }).Count")" = 0 ] || { echo "your game is open"; exit 3; }
+B=$(cat testqueue/last_backup.txt); D=KSP_Retooled/GameData; [ -d "$B/GameData/BDArmoryAvionics" ] || { echo "no backup"; exit 4; }; O=$B/taken_out_$(date +%H%M%S); mkdir -p $O; for n in BDArmoryAvionics ELESilo MissileFoundry ELEFactions ELEKonstructs ELESupercarrier ELEStealthDestroyer ELEAmphib ELECargoShips ELEFleet; do [ -d $D/$n ] && mv $D/$n $O/; done; cp -r $B/GameData/* $D/; cp $B/Ships_SPH/*.craft KSP_Retooled/Ships/SPH/; echo "back to $B"; }
+main "$@"; exit

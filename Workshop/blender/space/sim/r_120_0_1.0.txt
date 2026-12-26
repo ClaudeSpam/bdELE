@@ -1,0 +1,15 @@
+==== 120 km, 0 deg, drag x1
+      130 s Ascent      -> Coast       h    44.9 km  v  1924  orbit -238x121  fuel 37.6 t  off -1.00 km
+      380 s Coast       -> Circularise h   120.4 km  v  1601  orbit -238x120  fuel 37.6 t  off -1.00 km
+      403 s Circularise -> Payload     h   120.4 km  v  2004  orbit 120x120  fuel 30.6 t  off -1.00 km
+      433 s Payload     -> PlanReturn  h   120.4 km  v  2004  orbit 120x120  fuel 30.6 t  off -1.00 km
+          inclination 0.07
+      433 s PlanReturn  -> Deorbit     h   120.4 km  v  2004  orbit 120x120  fuel 30.6 t  off -1.00 km
+     1496 s Deorbit     -> Trim        h   120.3 km  v  1924  orbit 25x120  fuel 29.4 t  off -1.00 km
+     1972 s Trim        -> Fall        h    73.0 km  v  2092  orbit 23x120  fuel 29.4 t  off 4.16 km
+     2280 s Fall        -> EntryBurn   h    24.0 km  v  1865  orbit -241x32  fuel 29.0 t  off 1.62 km
+     2333 s EntryBurn   -> Glide       h    13.0 km  v   479  orbit -579x15  fuel 17.7 t  off 0.29 km
+     2371 s Glide       -> Landing     h     4.2 km  v   284  orbit -595x8  fuel 17.7 t  off 1.08 km
+TOUCH 1.3 m/s down, 0.0 m/s sideways, 0 m off, lean 0.1 deg, fuel left 11.1 t, max q 38 kPa
+     2417 s Landing     -> Down        h     0.1 km  v     0  orbit -598x0  fuel 11.1 t  off 0.00 km
+end phase Down Landed, 0 m from the middle of the pad, day 0.1

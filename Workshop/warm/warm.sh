@@ -1,0 +1,5 @@
+# warm.sh : newest build into the test copy, start the game, keep it up. warm.sh stop : end the game this script started.
+main() { cd /d/KSP_Dev; mkdir -p warm/run; if [ -f warm/run/pid.txt ]; then powershell -NoProfile -c "\$p=Get-Process -Id $(tr -d '\r\n' < warm/run/pid.txt) -ea 0; if(\$p -and \$p.Path -like '*KSP_PlayCheck*'){Stop-Process -Id \$p.Id -Force; Start-Sleep 2}"; rm -f warm/run/pid.txt; fi; [ "$1" = stop ] && return
+G=KSP_PlayCheck; S=bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics; bash inst_to.sh $G; cp -ru $S/Parts $S/Patches $S/Spaces $S/PluginData $G/GameData/BDArmoryAvionics/; mkdir -p $G/GameData/WarmHost $G/GameData/ELETest; cp warm/host/out/WarmHost.dll $G/GameData/WarmHost/; cp KSP_Tanker/GameData/ELETest/ELETest.dll $G/GameData/ELETest/; [ -d warm/extra ] && cp -r warm/extra/* $G/GameData/
+rm -f $G/GameData/ELEFleet/Plugins/ELEFleet.relinked; cp navy/fleet/out/stock/ELEFleet.dll $G/GameData/ELEFleet/Plugins/ELEFleet.dll; printf "ELE Forklift" > $G/eletest_craft.txt; rm -f $G/eletest_cmd.txt $G/eletest_out.txt $G/KSP.log warm/run/out.txt; bash warm/go.sh "$1" || return 1; powershell -NoProfile -File warm/start.ps1; }
+main "$@"; exit

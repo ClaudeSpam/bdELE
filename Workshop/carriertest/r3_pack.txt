@@ -1,0 +1,18 @@
+STATE done after 528s
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exce
+[ELETest] carrier   spawn 1 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier   spawn 2 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier   spawn 3 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier   spawn 4 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier   spawn 5 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier   spawn 6 ELE Missile Carrier Scud ordinary: 11 of 11 parts
+[ELETest] carrier ELE Missile Carrier Scud ORDINARY mount: 0 of 6 spawns lost a part
+[ELETest] carrier   spawn 1 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier   spawn 2 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier   spawn 3 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier   spawn 4 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier   spawn 5 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier   spawn 6 ELE Missile Carrier Scud strong: 11 of 11 parts
+[ELETest] carrier ELE Missile Carrier Scud strong mount: 0 of 6 spawns lost a part
+[ELETest] carrier CHECK ELE Missile Carrier Scud stays whole when spawned: PASS
+[ELETest] ALLDONE

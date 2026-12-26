@@ -1,0 +1,50 @@
+[LT] flight ready ELE Stratohaul
+[LT] ? signs
+[LT] done signs
+[LT] a parked: parts 28 mass 89.9 CoM y -11.27 speed 0.1 vs 0.0 agl 3.6 pitch 0.1 bank 0.0 hdg 90 gear down 5 aoa 1.8 g 0.99
+[LT] a roll out stick -0.01: parts 28 mass 89.9 CoM y -11.39 speed 6.0 vs 0.0 agl 3.6 pitch 0.1 bank -0.1 hdg 90 gear down 5 aoa 0.2 g 1.05
+[LT] a roll out stick 0.00: parts 28 mass 89.8 CoM y -11.79 speed 26.1 vs 0.0 agl 3.6 pitch 0.1 bank -0.1 hdg 90 gear down 5 aoa 0.2 g 1.16
+[LT] a roll out stick -0.01: parts 28 mass 89.8 CoM y -12.29 speed 51.2 vs -0.1 agl 3.7 pitch 0.1 bank -0.1 hdg 90 gear down 5 aoa 0.2 g 1.18
+[LT] a roll out stick 0.27: parts 26 mass 84.7 CoM y -12.58 speed 71.5 vs 2.2 agl 7.0 pitch 4.5 bank 18.6 hdg 88 gear down 0 aoa 2.7 g 1.27
+[LT] a takeoff OK: 622 m, 73 m/s, 14 s, parts 26 of 28
+[LT] a climb t0 stick 1.00: parts 26 mass 84.7 CoM y -11.18 speed 72.5 vs 3.2 agl 14.2 pitch 2.6 bank 60.3 hdg 66 gear down 0 aoa 5.8 g 1.66
+[LT] a climb t4 stick 1.00: parts 26 mass 84.6 CoM y -11.11 speed 11.3 vs 10.4 agl 16.2 pitch -21.8 bank -106.7 hdg 167 gear down 0 aoa 110.4 g 7.75
+[LT] a climb t8 stick 1.00: parts 26 mass 84.6 CoM y -11.32 speed 8.4 vs 1.3 agl 3.0 pitch -3.6 bank 8.6 hdg 162 gear down 0 aoa -31.6 g 1.33
+[LT] a climb clean t0 stick 1.00: parts 26 mass 84.6 CoM y -11.25 speed 5.0 vs -0.3 agl 3.0 pitch -0.7 bank -0.2 hdg 67 gear down 0 aoa 48.3 g 1.07
+[LT] a climb clean t4 stick 1.00: parts 26 mass 84.5 CoM y -11.19 speed 0.2 vs 0.1 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -40.4 g 1.02
+[LT] a climb clean t8 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.2 bank 0.0 hdg 38 gear down 0 aoa -152.6 g 0.99
+[LT] a climb clean t12 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.2 bank 0.0 hdg 38 gear down 0 aoa -168.6 g 1.00
+[LT] a level t0 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.2 bank 0.0 hdg 38 gear down 0 aoa -168.0 g 1.00
+[LT] a level t4 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -171.7 g 0.99
+[LT] a level t8 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -172.8 g 0.99
+[LT] a level t12 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -172.6 g 0.99
+[LT] a bank right t0 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -171.0 g 0.99
+[LT] a bank right t2 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -170.9 g 0.99
+[LT] a bank right t4 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -172.3 g 0.99
+[LT] a bank left t0 stick 1.00: parts 26 mass 84.5 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -174.0 g 0.99
+[LT] a bank left t2 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -169.7 g 1.00
+[LT] a bank left t4 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -172.2 g 0.99
+[LT] a bank left t6 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -170.7 g 0.99
+[LT] a bank left t8 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -169.4 g 0.99
+[LT] a wings level t0 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -169.1 g 1.00
+[LT] a wings level t3 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -170.8 g 0.99
+[LT] a hands off t0 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -173.9 g 0.99
+[LT] a hands off t2 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -169.2 g 0.99
+[LT] a hands off t4 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -173.8 g 0.99
+[LT] a hands off t6 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -171.6 g 0.99
+[LT] a hands off t8 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -168.7 g 0.99
+[LT] a SAS only t0 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -170.0 g 0.99
+[LT] a SAS only t4 stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 0.0 vs 0.0 agl 2.9 pitch -1.1 bank 0.0 hdg 39 gear down 0 aoa -170.8 g 1.00
+[LT] a flight done: parts 26 of 28, loads 0
+[LT] done fly a
+[LT] a approach stick 1.00: parts 26 mass 84.4 CoM y 4981.79 speed 0.0 vs 0.0 agl 2.9 pitch 3.5 bank 0.0 hdg 90 gear down 0 aoa -128.6 g 0.99
+[LT] a approach stick 1.00: parts 26 mass 84.4 CoM y -11.18 speed 70.6 vs -8.2 agl 155.8 pitch -3.0 bank 59.6 hdg 70 gear down 0 aoa 4.5 g 1.34
+[LT] a approach stick -1.00: parts 26 mass 84.3 CoM y -11.25 speed 9.8 vs 6.7 agl 14.2 pitch -13.9 bank 152.3 hdg 43 gear down 0 aoa 72.0 g 0.34
+InvalidOperationException: Sequence contains no matching element @ System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) (at <351e49e2a5bf4fd6beabb458ce2255f3>:0) | LiftFlight.Nose (Vessel v) (at <df5fd355bf4347c68985f14fd0ed3fcd>:0) | LiftFlight.Pitch (Vessel v) (at <df5fd355bf4347c68985f14fd0ed3fcd>:0) | LiftFlight.AP (FlightCtrlState s) (at <df5fd355bf4347c68985f14fd0ed3fcd>:0) | Vessel.FeedInputFeed () (at <4b449f2841f84227adfaad3149c8fdba>:0) | FlightInputHandler.FixedUpdate () (at <4b449f2841f84227adfaad3149c8fdba>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exception, Object) | 
+[LT] TEST ERROR in land a: System.InvalidOperationException: Sequence contains no matching element
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <351e49e2a5bf4fd6beabb458ce2255f3>:0 
+  at LiftFlight.Nose (Vessel v) [0x00000] in <df5fd355bf4347c68985f14fd0ed3fcd>:0 
+  at LiftFlight.St (Vessel v, System.String w) [0x00007] in <df5fd355bf4347c68985f14fd0ed3fcd>:0 
+  at LiftFlight+<Land>d__48.MoveNext () [0x00723] in <df5fd355bf4347c68985f14fd0ed3fcd>:0 
+  at LiftFlight+<Run>d__73.MoveNext () [0x005d9] in <df5fd355bf4347c68985f14fd0ed3fcd>:0 
+[LT] done land a

@@ -1,0 +1,334 @@
+ship = ELE Remora Drone
+version = 1.12.5
+description = Uncrewed wingman. Launch it, then fly your own jet: it takes off after you and flies on your wing. Alt+J opens the pilot window, page Drones, for orders. G is the gear, U the lights, action group 1 the bay doors. Armed with two AIM-120.
+type = SPH
+size = 6.6,2.0,7.2
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.RemBody_4200000001
+	partName = Part
+	pos = 0,1.07,0
+	attPos = 0,0,0
+	attPos0 = 0,1.07,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.RemWing_4200000002
+	link = ELE.RemWing_4200000003
+	link = ELE.RemTail_4200000004
+	link = ELE.RemTail_4200000005
+	link = ELE.RemGearR_4200000006
+	link = ELE.RemGearL_4200000007
+	link = ELE.RemGearN_4200000008
+	link = missileController_4200000009
+	link = bdPilotAI_4200000010
+	link = bahaAim120_4200000500
+	link = bahaAim120_4200000501
+	attN = mount1,bahaAim120_4200000500
+	attN = mount2,bahaAim120_4200000501
+}
+PART
+{
+	part = ELE.RemWing_4200000002
+	partName = Part
+	pos = 0.74,1.05,0
+	attPos = 0,0,0
+	attPos0 = 0.74,1.05,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemWing_4200000003
+	partName = Part
+	pos = -0.74,1.05,0
+	attPos = 0,0,0
+	attPos0 = -0.74,1.05,0
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemTail_4200000004
+	partName = Part
+	pos = 0.868317,1.63791,-2.85781
+	attPos = 0,0,0
+	attPos0 = 0.868317,1.63791,-2.85781
+	rot = 0.645974,0.287606,0.287606,0.645974
+	attRot = 0,0,0,1
+	attRot0 = 0.645974,0.287606,0.287606,0.645974
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemTail_4200000005
+	partName = Part
+	pos = -0.868317,1.63791,-2.85781
+	attPos = 0,0,0
+	attPos0 = -0.868317,1.63791,-2.85781
+	rot = 0.287606,0.645974,0.645974,0.287606
+	attRot = 0,0,0,1
+	attRot0 = 0.287606,0.645974,0.645974,0.287606
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemGearR_4200000006
+	partName = Part
+	pos = 0.6,0.6,-0.72
+	attPos = 0,0,0
+	attPos0 = 0.6,0.6,-0.72
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemGearL_4200000007
+	partName = Part
+	pos = -0.6,0.6,-0.72
+	attPos = 0,0,0
+	attPos0 = -0.6,0.6,-0.72
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = ELE.RemGearN_4200000008
+	partName = Part
+	pos = 0,0.6,2.02
+	attPos = 0,0,0
+	attPos0 = 0,0.6,2.02
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = missileController_4200000009
+	partName = Part
+	pos = 0,1.14,1.35
+	attPos = 0,0,0
+	attPos0 = 0,1.14,1.35
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = bdPilotAI_4200000010
+	partName = Part
+	pos = 0,1.14,1.05
+	attPos = 0,0,0
+	attPos0 = 0,1.14,1.05
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.RemBody_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000500
+	partName = Part
+	pos = -0.185,0.905,0.275
+	attPos = 0,0,0
+	attPos0 = -0.185,0.905,0.275
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.RemBody_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000501
+	partName = Part
+	pos = 0.185,0.905,0.275
+	attPos = 0,0,0
+	attPos0 = 0.185,0.905,0.275
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.RemBody_4200000001
+}

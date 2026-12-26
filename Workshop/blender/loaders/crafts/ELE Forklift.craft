@@ -1,0 +1,147 @@
+ship = ELE Forklift
+version = 1.12.5
+description = Drive with WASD (rover controls), B is the brake. 1 picks up a crate and puts it down, I and K move the forks.
+type = SPH
+size = 1.6,2.4,4.9
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Rover
+PART
+{
+	part = ELE.Forklift_4200000001
+	partName = Part
+	pos = 0,0.92,0
+	attPos = 0,0,0
+	attPos0 = 0,0.92,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.TruckWheelDrive_4200000010
+	link = ELE.TruckWheelDrive_4200000011
+	link = ELE.TruckWheelSteer_4200000012
+	link = ELE.TruckWheelSteer_4200000013
+	attN = wheel1L,ELE.TruckWheelDrive_4200000010
+	attN = wheel1R,ELE.TruckWheelDrive_4200000011
+	attN = wheel2L,ELE.TruckWheelSteer_4200000012
+	attN = wheel2R,ELE.TruckWheelSteer_4200000013
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000010
+	partName = Part
+	pos = -0.8,0.54,0.95
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,0.95
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.Forklift_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000011
+	partName = Part
+	pos = 0.8,0.54,0.95
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,0.95
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.Forklift_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000012
+	partName = Part
+	pos = -0.8,0.54,-1
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,-1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.Forklift_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000013
+	partName = Part
+	pos = 0.8,0.54,-1
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,-1
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.Forklift_4200000001
+}

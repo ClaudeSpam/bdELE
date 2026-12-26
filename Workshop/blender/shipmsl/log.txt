@@ -1,0 +1,7 @@
+SOLID Booster open edges 0 faces 384 volume 0
+SOLID Upper stage open edges 0 faces 583 volume 0
+SOLID Body open edges 0 faces 592 volume 0
+Info: Saved as "quick.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

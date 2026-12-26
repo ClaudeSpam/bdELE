@@ -1,0 +1,295 @@
+ship = ELE Missile Carrier empty
+version = 1.12.5
+description = Right-click the truck for tube size, one or two tubes and hatch or explosive cap. Drive with WASD (rover controls), B is the brake. Fire with BDArmory.
+type = SPH
+size = 2.2,4,14.1
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Rover
+PART
+{
+	part = ELE.MissileCarrier_4200000001
+	partName = Part
+	pos = 0,1.22,0
+	attPos = 0,0,0
+	attPos0 = 0,1.22,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.HeavyWheelSteer_4200000010
+	link = ELE.HeavyWheelSteer_4200000011
+	link = ELE.HeavyWheelSteer_4200000012
+	link = ELE.HeavyWheelSteer_4200000013
+	link = ELE.HeavyWheelSteer_4200000014
+	link = ELE.HeavyWheelSteer_4200000015
+	link = ELE.HeavyWheelSteer_4200000016
+	link = ELE.HeavyWheelSteer_4200000017
+	link = missileController_4200000060
+	attN = wheel1L,ELE.HeavyWheelSteer_4200000010
+	attN = wheel1R,ELE.HeavyWheelSteer_4200000011
+	attN = wheel2L,ELE.HeavyWheelSteer_4200000012
+	attN = wheel2R,ELE.HeavyWheelSteer_4200000013
+	attN = wheel3L,ELE.HeavyWheelSteer_4200000014
+	attN = wheel3R,ELE.HeavyWheelSteer_4200000015
+	attN = wheel4L,ELE.HeavyWheelSteer_4200000016
+	attN = wheel4R,ELE.HeavyWheelSteer_4200000017
+	MODULE
+	{
+		name = ModuleELECarrier
+		isEnabled = True
+		diameter = 1.1
+		length = 10.5
+		tubes = 1
+		cap = hatch
+	}
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000010
+	partName = Part
+	pos = -0.8,0.62,1.5
+	attPos = 0,0,0
+	attPos0 = -0.8,0.62,1.5
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000011
+	partName = Part
+	pos = 0.8,0.62,1.5
+	attPos = 0,0,0
+	attPos0 = 0.8,0.62,1.5
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000012
+	partName = Part
+	pos = -0.8,0.62,0.3
+	attPos = 0,0,0
+	attPos0 = -0.8,0.62,0.3
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000013
+	partName = Part
+	pos = 0.8,0.62,0.3
+	attPos = 0,0,0
+	attPos0 = 0.8,0.62,0.3
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000014
+	partName = Part
+	pos = -0.8,0.62,-10.7
+	attPos = 0,0,0
+	attPos0 = -0.8,0.62,-10.7
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000015
+	partName = Part
+	pos = 0.8,0.62,-10.7
+	attPos = 0,0,0
+	attPos0 = 0.8,0.62,-10.7
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000016
+	partName = Part
+	pos = -0.8,0.62,-9.4
+	attPos = 0,0,0
+	attPos0 = -0.8,0.62,-9.4
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = ELE.HeavyWheelSteer_4200000017
+	partName = Part
+	pos = 0.8,0.62,-9.4
+	attPos = 0,0,0
+	attPos0 = 0.8,0.62,-9.4
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.MissileCarrier_4200000001
+}
+PART
+{
+	part = missileController_4200000060
+	partName = Part
+	pos = 0.44,3.08,0.62
+	attPos = 0,0,0
+	attPos0 = 0.44,3.08,0.62
+	rot = -0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = -0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.MissileCarrier_4200000001
+}

@@ -1,0 +1,20 @@
+wait 5
+man
+state afloat
+masts 1
+masts 0
+sail 0.6 0 24
+order 60 70
+sail 0 0 30
+order 120 60
+sail 0.7 0 20
+cam subA_deep 24,46,9 0,2,0 48
+sail 0.7 1 24
+sail 0.7 0 6
+stick 0.6 14
+stickoff 14
+sail 1 0 24
+silent 1
+sail 0.15 0 16
+silent 0
+order 0 70

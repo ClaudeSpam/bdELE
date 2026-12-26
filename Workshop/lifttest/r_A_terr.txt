@@ -1,0 +1,45 @@
+other game running: D:\KSP_Dev\KSP_Retooled2\KSP_x64.exe
+[LT] removed BDArmory.Avionics.SolidAir+Patch_Tree from Integrate
+[LT] flight ready ELE Stiletto Attack Sub
+[LT] terrain t0: 1065 tiles, 0 sun rays of 121 blocked
+[LT] done terrain t0
+[LT] shot terr0
+[LT] done cam terr0 60,-60,30 0,0,0 60
+[LT] terrain t1: 1091 tiles, 0 sun rays of 121 blocked
+[LT] done terrain t1
+[LT] done wait 5
+[LT] shot terr1
+[LT] done cam terr1 60,-60,30 0,0,0 60
+[LT] terrain t2: 1091 tiles, 0 sun rays of 121 blocked
+[LT] done terrain t2
+[LT] done wait 10
+[LT] shot terr2
+[LT] done cam terr2 60,-60,30 0,0,0 60
+[LT] terrain t3: 1091 tiles, 0 sun rays of 121 blocked
+[LT] done terrain t3
+[LT] terrain rebuilt
+[LT] done rebuild
+[LT] shot terr3
+[LT] done cam terr3 60,-60,30 0,0,0 60
+[LT] terrain after: 1016 tiles, 0 sun rays of 121 blocked
+[LT] done terrain after
+[LT] done wait 8
+[LT] shot terr4
+[LT] done cam terr4 60,-60,30 0,0,0 60
+[LT] terrain after2: 1016 tiles, 0 sun rays of 121 blocked
+[LT] done terrain after2
+[LT] crew 9 of 9, controllable True, interior ELE_SubAIVA
+[LT] done man
+[LT] screens: inside True ui True map False test mouse  mode IVA count 50 alt -3
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 193.11 s ago, drawn 183.11 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_CAM 0.7 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 193.11 s ago, drawn 183.11 s ago, bright 0.00
+[LT]   screen ELE_MFD 0.8 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 193.11 s ago, drawn 183.11 s ago, bright 0.00
+[LT]   screen ELE_MFD 1.7 m live True shown 0.00 s ago, drawn -0.08 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 193.11 s ago, drawn 183.11 s ago, bright 0.00
+[LT]   screen ELE_MFD_WALL_RDR 2.3 m live True shown 0.00 s ago, drawn 0.04 s ago, bright 0.00
+[LT] done screens
+[LT] state: parts 18 mass 3367 water 0 leak 0 pushes 3353 depth 2.8 order 0 pitch -0.4 roll 0.0 speed 0.0 vs 0.01 heading 90 noise 0.30 Very quiet SPLASHED | hover 0 trim 0.06 pump 0/s planes 0.05 tanks 0 of 2575/0 of 656/0 of 681 drive 0 kN
+[LT] done state
+[LT] done all

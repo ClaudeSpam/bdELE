@@ -1,0 +1,1 @@
+cd /d/KSP_Dev/navy/cargo; "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -t 3 --factory-startup --python-exit-code 1 -P build.py -- $1 full > bake_$1.txt 2>&1; echo "$1 $?"; grep -E "^KIT|Error|line [0-9]+" bake_$1.txt | tail -4 | cut -c1-300

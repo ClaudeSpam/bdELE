@@ -1,0 +1,17 @@
+wait 3
+man
+sail 0.5 0 12
+order 60 60
+sail 0 0 30
+order 120 50
+sail 0.7 0 20
+cam subA_deep 24,46,9 0,2,0 48
+sail 0.7 1 24
+sail 0.7 0 6
+stick 0.6 14
+stickoff 14
+sail 1 0 30
+silent 1
+sail 0.15 0 16
+silent 0
+order 0 80

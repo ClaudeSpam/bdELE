@@ -1,0 +1,13 @@
+STATE done after 380s
+[ELETest] load swap took 43.9 s, moved 2, status Ready, stock 4 bahaAim120, 2 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaMk82Bomb, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK loadout swap: PASS
+[ELETest] load CHECK stock follows: PASS
+[ELETest] load CHECK no part lost: PASS
+[ELETest] load CHECK weapon manager lists the bombs: PASS
+[ELETest] load CHECK empty pylon remembered: PASS
+[ELETest] load fill took 16.3 s, moved 1, status Ready, stock 4 bahaAim120, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, bahaMk82Bomb, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK pylon refilled: PASS
+[ELETest] load CHECK stock down by one: PASS
+[ELETest] load unload took 6.2 s, moved 1, status Ready, stock 4 bahaAim120, 1 bahaMk82Bomb, 1 bahaAim9 | craft: bahaHarm, bahaAim9, bahaAim9, bahaHarm, bahaAim9, bahaAim9, -, bahaAim120, bahaMk82Bomb, bahaAim120
+[ELETest] load CHECK unload to rack: PASS
+[ELETest] load CHECK loaded missile fired: PASS

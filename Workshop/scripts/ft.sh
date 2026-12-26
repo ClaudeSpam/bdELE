@@ -1,0 +1,1 @@
+bash /d/KSP_Dev/flytest.sh "ELE Kestrel Armed" 480 quick "ELE Kestrel" "quick land" > /d/KSP_Dev/fly8.txt 2>&1; cd /d/KSP_Dev; grep -E "touchdown|stopped|lost|EVENT|missiles |bay |before|pull|hands|roll:|steep|done|xception" fly_out.txt | cut -c1-260 | head -60; grep -A24 touchdown fly_out.txt | grep trace | cut -c1-110

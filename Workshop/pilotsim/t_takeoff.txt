@@ -1,0 +1,8 @@
+== takeoff
+  ok   Kestrel              off at 405 m (guess 390), Vr 53, side 0.5, tail hits 0, bank 0, away in 16 s, now 151 m 93 m/s
+  ok   Stratohaul           off at 2425 m (guess 2061), Vr 84, side 0.3, tail hits 0, bank 0, away in 53 s, now 150 m 114 m/s
+  ok   Meridian             off at 2272 m (guess 1943), Vr 87, side 1.1, tail hits 0, bank 0, away in 49 s, now 150 m 132 m/s
+  ok   Prop trainer         off at 309 m (guess 259), Vr 31, side 0.5, tail hits 0, bank 0, away in 22 s, now 150 m 55 m/s
+  ok   Badly predicted jet  off at 630 m (guess 404), Vr 49, side 0.5, tail hits 0, bank 0, away in 21 s, now 151 m 85 m/s
+  ok   Under-predicted jet  off at 574 m (guess 501), Vr 52, side 0.7, tail hits 0, bank 0, away in 21 s, now 151 m 93 m/s
+0 failed, 93 ms

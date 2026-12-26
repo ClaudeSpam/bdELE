@@ -1,0 +1,213 @@
+--- bdELE/BDArmoryAvionics/Source/Loading/ModuleELELoader.cs	2026-12-24 12:34:35.548893200 -0500
++++ carriertest/loader/ModuleELELoader.cs	2026-12-24 13:25:58.550345500 -0500
+@@ -105,7 +105,7 @@
+         /// <summary>How much closer the nearest useful crate has to be, negative when there is none about.</summary>
+         public float CrateGap() { var l = ModuleELECrate.All.Where(c => c != null && c.vessel != null && c.vessel.loaded && c.Capacity > 0 && Carries(c.Prefab) && (c.part.transform.position - part.transform.position).magnitude < range).Select(CrateShort).ToList(); return l.Count == 0 ? -1 : l.Min(); }
+         bool Carries(Part m) => m != null && m.mass <= maxMass && Wide(m) <= Room && Rack().Count > 0 && (!crane || heavy || Hardpoints.OwnNode(m, Rack()[0]) != null);
+-        float CrateShort(ModuleELECrate c) { float need = 0; if (heavy && !Busy) Cargo(c.Prefab); for (int i = 0; i < c.Capacity; i += Mathf.Max(1, c.Capacity - 1)) need = Mathf.Max(need, (Tip(Mid(c, i), .15f) - Pivot).magnitude); return need - extended; }
++        float CrateShort(ModuleELECrate c) { float need = 0; if (heavy && !Busy) Cargo(c.Prefab); for (int i = 0; i < c.Capacity; i += Mathf.Max(1, c.Capacity - 1)) need = Mathf.Max(need, (Tip(Mid(c, i), .15f) - Pivot).magnitude); return need - Mathf.Min(extended, 21f); }
+         Pose Mid(ModuleELECrate c, int i) { var p = c.Cell(i); return new Pose(p.position + p.rotation * Hardpoints.Size(c.Prefab).center, p.rotation); }
+ 
+         /// <summary>Fills the empty rack places from the crates in reach, a fair share from each.</summary>
+@@ -162,19 +162,22 @@
+         /// <summary>How far out of reach a hardpoint is, zero when it can be served.</summary>
+         float Short(Part m, Hardpoint s)
+         {
+-            float need = 0; assume = crane && s.parent.FindModuleImplementing<ModuleELEErector>() != null; if (heavy) Cargo(m); var way = Way(m, s); assume = false; foreach (var w in way) need = Mathf.Max(need, (Tip(w, .15f) - Pivot).magnitude); return Mathf.Max(0, need - extended);
++            float need = 0; assume = crane && s.parent.FindModuleImplementing<ModuleELEErector>() != null ? LoadAngle(s.parent) : null; if (heavy) Cargo(m); var way = Way(m, s); assume = null; foreach (var w in way) need = Mathf.Max(need, (Tip(w, .15f) - Pivot).magnitude); return Mathf.Max(0, need - extended);
+         }
+         // the munition's middle and attitude on its way out of the hardpoint: [0] in place, [last] clear of it
+         List<Pose> Way(Part m, Hardpoint s)
+         {
+-            var mid = Hardpoints.Size(m).center; var fit = Hardpoints.Fit(m, s); var a = Frame(s); var rot = a.rotation * fit.rotation; var at = a.position + a.rotation * fit.position + rot * mid; var nose = rot * Hardpoints.NoseOf(m);
++            m = Rest(m); var mid = Hardpoints.Size(m).center; var fit = Hardpoints.Fit(m, s); var a = Frame(s); var rot = a.rotation * fit.rotation; var at = a.position + a.rotation * fit.position + rot * mid; var nose = rot * Hardpoints.NoseOf(m);
+             if (s.axial && Open(m, s, at, nose)) return WayOut(new Pose(at, rot), nose);
+-            if (s.axial) { float l = Hardpoints.Length(m) + .5f; return new() { new Pose(at, rot), new Pose(at + nose * l, rot) }; }
++            if (s.axial && heavy && Vector3.Dot(nose, (Vector3)vessel.upAxis) > .7f) return WayOut(new Pose(at, rot), nose, Mathf.Max(Hardpoints.Length(m), s.parent.FindModuleImplementing<ModuleELECarrier>()?.length ?? 0) + .8f);      // straight up out of a standing tube, then tipped over
++            if (s.axial) { float l = Mathf.Max(Hardpoints.Length(m), s.parent.FindModuleImplementing<ModuleELECarrier>()?.length ?? 0) + .5f; return new() { new Pose(at, rot), new Pose(at + nose * l, rot) }; }
+             var below = at + a.rotation * s.outward * .7f; var to = Vector3.ProjectOnPlane(Pivot - below, Up); var side = Mathf.Min(1.2f, Mathf.Max(0, to.magnitude - 1.5f)) * to.normalized;
+             return new() { new Pose(at, rot), new Pose(below, rot), new Pose(below + side, rot) };
+         }
+         /// <summary>The part's frame, or where a raised launcher has swung it.</summary>
+-        const float LoadAngle = 35f; static bool assume;
++        /// <summary>The heavy crane loads a launcher standing straight up; the small one cannot reach over the top.</summary>
++        float LoadAngle(Part p) => heavy ? Mathf.Min(90f, p.FindModuleImplementing<BDArmory.WeaponMounts.ModuleTurret>()?.maxPitch ?? 90f) : 35f;
++        static float? assume;      // the angle a launcher will be raised to, while its reach is worked out
+         static Pose Frame(Hardpoint h)
+         {
+             var p = h.parent.transform; var t = h.parent.FindModuleImplementing<MissileTurret>(); var f = t != null ? h.parent.FindModelTransform(t.finalTransformName) : null;
+@@ -182,7 +185,7 @@
+             var pf = f == null ? null : live != null ? h.parent : h.parent.partInfo.partPrefab; var f0 = live != null ? live : pf != null ? pf.FindModelTransform(t.finalTransformName) : null;
+             if (f0 == null) return new Pose(p.position, p.rotation);
+             var q0 = Quaternion.Inverse(pf.transform.rotation) * f0.rotation; var p0 = pf.transform.InverseTransformPoint(f0.position);        // at rest, in part space
+-            var turned = assume ? f.parent.rotation * Quaternion.Euler(-LoadAngle, 0, 0) : f.rotation; var rot = turned * Quaternion.Inverse(q0); return new Pose(f.position - rot * p0, rot);
++            var turned = assume != null ? f.parent.rotation * Quaternion.Euler(-assume.Value, 0, 0) : f.rotation; var rot = turned * Quaternion.Inverse(q0); return new Pose(f.position - rot * p0, rot);
+         }
+ 
+         // ---------------- working
+@@ -192,7 +195,7 @@
+             var rel = t.transform.position - part.transform.position; bool here() => !stop && t != null && t.loaded && !vessel.packed && !t.packed && (t.transform.position - part.transform.position - rel).magnitude < .6f && part.State != PartStates.DEAD;
+             if (erect != null && crane)
+             {
+-                was = erect.launchAngle; erect.launchAngle = LoadAngle; erect.raised = true; status = "Raising launcher"; float to = Time.time + 20f;
++                was = erect.launchAngle; erect.launchAngle = LoadAngle(erect.part); erect.raised = true; status = "Raising launcher"; float to = Time.time + 20f;
+                 while (here() && !erect.Up && Time.time < to) yield return null;
+             }
+             while (jobs.Count > 0 && here())
+@@ -217,7 +220,7 @@
+ 
+         IEnumerator Trip(Job j, Part up, Part down, Func<bool> here)
+         {
+-            var part0 = up ?? down; if (heavy) Cargo(part0); float half = Mathf.Min(Hardpoints.Size(part0).size.x, Hardpoints.Size(part0).size.y) / 2f;
++            var part0 = Rest(up ?? down); if (heavy) Cargo(part0); float half = Mathf.Min(Hardpoints.Size(part0).size.x, Hardpoints.Size(part0).size.y) / 2f;
+             bool later = Frame(j.slot).rotation != j.slot.parent.transform.rotation && Quaternion.Angle(Frame(j.slot).rotation, j.slot.parent.transform.rotation) > .5f;
+             Func<Pose> rk(Part m, int i) => () => RackWay(m, j.rack)[i]; Func<Pose> sl(Part m, int i) => () => Way(m, j.slot)[i];
+             var way0 = Way(part0, j.slot); int n = way0.Count - 1; float h = half; bool tube = j.slot.axial && !Open(part0, j.slot, way0[0].position, way0[0].rotation * Hardpoints.NoseOf(part0));
+@@ -228,15 +231,16 @@
+                 Hold(up); for (int i = 1; i < 3; i++) { yield return Go(rk(up, i - 1), rk(up, i), h, here); if (!here()) yield break; }
+                 yield return Arc(rk(up, 2), sl(up, n), h, here); if (!here()) yield break;
+             }
+-            else { yield return Swing(sl(down, n), h, here); if (!here()) yield break; }
++            else { bool deep = heavy && tube && n > 1; yield return Swing(sl(down, deep ? 1 : n), h, here); if (!here()) yield break; if (deep) { mouth = sl(down, 1); yield return Go(sl(down, 1), sl(down, 0), h, here); if (!here()) yield break; } }      // the empty bar goes down to the nose
+             GameObject swap = null;
+             if (up != null)
+             {
+-                for (int i = n; i > 0; i--) { mouth = tube ? sl(up, n) : null; yield return Go(sl(up, i), sl(up, i - 1), h, here); if (!here()) yield break; }
++                for (int i = n; i > 0; i--) { mouth = tube && i == 1 ? sl(up, 1) : null; yield return Go(sl(up, i), sl(up, i - 1), h, here); if (!here()) yield break; }
+                 if (down != null) Veil(down);        // the exchange: the new one is home, the old one leaves on the boom
+                 swap = load; load = null;
++                if (heavy && tube && n > 1 && down == null) { mouth = sl(up, 1); yield return Go(sl(up, 0), sl(up, 1), h, here); if (!here()) { if (swap != null) standIns.Add(swap); yield break; } }      // and comes back up after letting go
+             }
+-            if (down != null) { if (up == null) Hold(down); else { load = Copy(down); if (heavy) Cargo(down); } }
++            if (down != null) { if (up == null) Hold(down); else { load = Copy(down); if (heavy) Cargo(Rest(down)); } }
+             if (later) { if (swap != null) { var f = j.slot.parent.FindModelTransform(j.slot.parent.FindModuleImplementing<MissileTurret>().finalTransformName); swap.transform.SetParent(f, true); standIns.Add(swap); } if (hidden != null) { veiled.AddRange(off); off.Clear(); hidden = null; } settle.Add(j); }
+             else
+             {
+@@ -245,7 +249,7 @@
+             }
+             if (down != null)
+             {
+-                for (int i = 0; i < n; i++) { mouth = tube ? sl(down, n) : null; yield return Go(sl(down, i), sl(down, i + 1), h, here); if (!here()) yield break; }
++                for (int i = 0; i < n; i++) { mouth = tube && i == 0 ? sl(down, 1) : null; yield return Go(sl(down, i), sl(down, i + 1), h, here); if (!here()) yield break; }
+                 yield return Arc(sl(down, n), rk(down, 2), h, here); if (!here()) yield break;
+                 for (int i = 2; i > 0; i--) { yield return Go(rk(down, i), rk(down, i - 1), h, here); if (!here()) yield break; }
+                 if (up == null && !later) { Ready(down, j.rack); var x = Hardpoints.Exchange(j.rack, j.slot); while (x.MoveNext()) { Brace(); yield return x.Current; } Brace(); }
+@@ -257,14 +261,14 @@
+         /// <summary>In the rack, out of its row, and up clear of everything.</summary>
+         List<Pose> RackWay(Part m, Hardpoint r)
+         {
+-            r = For(m, r);
++            r = For(m, r); m = Rest(m);
+             var fit = Hardpoints.Fit(m, r); var rot = part.transform.rotation * fit.rotation; var at = part.transform.TransformPoint(fit.position + fit.rotation * Hardpoints.Size(m).center); var l = part.transform.InverseTransformPoint(at);
+             float s = Mathf.Sign(l.x); bool top = topRow != 0 && -r.at.z > topRow; float x = rackExit.x == 0 || top ? l.x : rackExit.y > 0 ? 0f : l.x + s * rackExit.x;
+             var b = new Vector3(x, l.y, l.z); var c = new Vector3(x, l.y, -Mathf.Max(rackExit.z, -l.z + .3f));
+             return new() { new Pose(at, rot), new Pose(part.transform.TransformPoint(b), rot), new Pose(part.transform.TransformPoint(c), rot) };
+         }
+ 
+-        Pose now; float grip;
++        Pose now, barAt; float grip;
+         IEnumerator Go(Func<Pose> a, Func<Pose> b, float half, Func<bool> here)
+         {
+             float d = (a().position - b().position).magnitude; float turn = Quaternion.Angle(a().rotation, b().rotation); if (d < .01f && turn < .5f) yield break; float dur = Mathf.Max(Mathf.Max(.6f, turn / 11f), d / (mouth != null ? speed * .8f : speed)), t = 0; var from = a();
+@@ -279,7 +283,7 @@
+             {
+                 var p = a(); var q = b(); var up = Up; var c = Pivot; Vector3 pa = p.position - c, qa = q.position - c; float ha = Vector3.Dot(pa, up), hb = Vector3.Dot(qa, up); Vector3 fa = pa - up * ha, fb = qa - up * hb; float ang = Vector3.SignedAngle(fa, fb, up);
+                 if (dur == 0) dur = Mathf.Max(1.5f, Mathf.Max(Mathf.Abs(ang) * Mathf.Deg2Rad * Mathf.Max(fa.magnitude, fb.magnitude) * .7f, Mathf.Abs(ha - hb)) / speed);
+-                t = Mathf.Min(1, t + Time.deltaTime / dur); float u = t * t * (3 - 2 * t), v = Mathf.Clamp01(u * 1.25f), w = Mathf.Clamp01((u - .35f) / .65f); w = w * w * (3 - 2 * w);      // turns first, then changes height
++                t = Mathf.Min(1, t + Time.deltaTime / dur); bool rise = heavy && hb > ha + 2f; float u = t * t * (3 - 2 * t), k = rise ? 1 - u : u, v = Mathf.Clamp01(k * 1.25f), w = Mathf.Clamp01((k - .35f) / .65f); w = w * w * (3 - 2 * w); if (rise) { v = 1 - v; w = 1 - w; }      // turns first, then comes down; going up it lifts first, then turns
+                 var dir = Quaternion.AngleAxis(ang * v, up) * fa.normalized;
+                 Carry(new Pose(c + dir * Mathf.Lerp(fa.magnitude, fb.magnitude, u) + up * Mathf.Lerp(ha, hb, w), Quaternion.Slerp(p.rotation, q.rotation, u)), half); yield return null;
+             }
+@@ -287,12 +291,13 @@
+         /// <summary>Moves the empty boom.</summary>
+         IEnumerator Swing(Func<Pose> to, float half, Func<bool> here)
+         {
+-            if (now.rotation == default) { var h0 = pitch.position + pitch.forward * aLen; now = new Pose(part.transform.InverseTransformPoint(crane ? h0 - Up * 1.5f : h0 + Up * (half + .24f)), Quaternion.Inverse(part.transform.rotation) * to().rotation); }
++            if (now.rotation == default) { var h0 = pitch.position + pitch.forward * aLen; if (heavy) { var q = new Pose(h0, to().rotation); h0 -= Hang(q) - h0; }      // the bar starts at the tip, wherever the munition will hang from
++                now = new Pose(part.transform.InverseTransformPoint(crane ? h0 - Up * 1.5f : h0 + Up * (half + .24f)), Quaternion.Inverse(part.transform.rotation) * to().rotation); }
+             var start = now; yield return Arc(() => new Pose(part.transform.TransformPoint(start.position), part.transform.rotation * start.rotation), to, half, here);
+         }
+         void Carry(Pose p, float half, Pose? stay = null)
+         {
+-            var hang = stay ?? p; now = new Pose(part.transform.InverseTransformPoint(hang.position), Quaternion.Inverse(part.transform.rotation) * hang.rotation); grip = half; working = true;
++            var hang = stay ?? p; barAt = new Pose(part.transform.InverseTransformPoint(p.position), Quaternion.Inverse(part.transform.rotation) * p.rotation); now = new Pose(part.transform.InverseTransformPoint(hang.position), Quaternion.Inverse(part.transform.rotation) * hang.rotation); grip = half; working = true;
+             if (load != null) { load.transform.rotation = p.rotation; load.transform.position = p.position - p.rotation * loadMid; }
+             Aim();
+         }
+@@ -303,15 +308,26 @@
+             var at = part.transform.TransformPoint(now.position); hookRot = part.transform.rotation * now.rotation; hook = at; var d = part.transform.InverseTransformDirection(Tip(new Pose(at, hookRot), grip) - Pivot); float flat = new Vector2(d.x, d.y).magnitude;
+             aYaw = Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg; aPitch = Mathf.Atan2(-d.z, flat) * Mathf.Rad2Deg; aLen = d.magnitude; Pose();
+         }
++        /// <summary>A long boom has more sections, each inside the one before.</summary>
++        readonly List<Transform> more = new();
++        void More()
++        {
++            if (more.Count > 0 || ext2 == null) return; var on = ext2; var mesh = ext2.Find("ext2Mesh"); if (mesh == null) return;
++            for (int left = Mathf.CeilToInt((extended - retracted) / 6.6f) - 2; left > 0; left--)
++            {
++                var g = new GameObject("boomExt" + (more.Count + 3)) { layer = ext2.gameObject.layer }.transform; g.SetParent(on, false); float k = Mathf.Pow(.86f, more.Count + 1);
++                var c = Instantiate(mesh.gameObject, g, false); c.name = mesh.name; c.transform.localPosition = Vector3.Scale(mesh.localPosition, new Vector3(k, k, 1)); c.transform.localScale = Vector3.Scale(mesh.localScale, new Vector3(k, k, 1)); more.Add(g); on = g;
++            }
++        }
+         void Pose()
+         {
+             if (yaw == null || pitch == null) return;
+             yaw.localRotation = Quaternion.Euler(0, aYaw, 0); pitch.localRotation = Quaternion.Euler(-aPitch, 0, 0);
+-            float e = Mathf.Clamp(aLen - retracted, -.4f, extended - retracted + .5f); if (ext1 != null) ext1.localPosition = ext1At + Vector3.forward * e / 2f; if (ext2 != null) ext2.localPosition = ext2At + Vector3.forward * e / 2f;
++            float e = Mathf.Clamp(aLen - retracted, -.4f, extended - retracted + .5f); More(); float each = e / (2 + more.Count); if (ext1 != null) ext1.localPosition = ext1At + Vector3.forward * each; if (ext2 != null) ext2.localPosition = ext2At + Vector3.forward * each; foreach (var x in more) x.localPosition = Vector3.forward * each;
+             if (head == null) return;
+             if (!working) { head.localRotation = Quaternion.identity; head.localPosition = head0; if (cables != null) foreach (var c in cables) c.gameObject.SetActive(false); return; }
+             var nose = Vector3.forward; var m = load != null ? loadNose : nose; var ahead = hookRot * m;
+-            if (heavy) HeavyHead(new Pose(hook, hookRot));
++            if (heavy) HeavyHead(new Pose(part.transform.TransformPoint(barAt.position), part.transform.rotation * barAt.rotation));
+             else if (crane)
+             {
+                 // spreader bar over the munition, on two slings from the hook line
+@@ -346,10 +362,12 @@
+ 
+         // ---------------- the munition's looks on the boom
+         Vector3 loadMid, loadNose; float loadLength;
++        /// <summary>A raised launcher tips the model inside its missile and leaves the part lying: then the untipped one is measured and copied.</summary>
++        static Part Rest(Part m) { var pre = m.partInfo?.partPrefab; return pre != null && pre != m && Vector3.Angle(Hardpoints.NoseOf(m), Hardpoints.NoseOf(pre)) > 1f ? pre : m; }
+         void Hold(Part m) { load = Copy(m); Hide(m); }
+         GameObject Copy(Part m)
+         {
+-            loadMid = Hardpoints.Size(m).center; loadNose = Hardpoints.NoseOf(m); loadLength = Hardpoints.Length(m); var g = Hardpoints.Looks(m);
++            var q = Rest(m); loadMid = Hardpoints.Size(q).center; loadNose = Hardpoints.NoseOf(q); loadLength = Hardpoints.Length(q); var g = Hardpoints.Looks(q);
+             if (hiddenNow.Contains(m)) foreach (var r in g.GetComponentsInChildren<Renderer>(true)) if (r is MeshRenderer || r is SkinnedMeshRenderer) r.enabled = true;
+             return g;
+         }
+--- bdELE/BDArmoryAvionics/Source/Loading/LoaderRails.cs	2026-12-24 13:19:21.655268900 -0500
++++ carriertest/loader/LoaderRails.cs	2026-12-24 13:25:58.542367200 -0500
+@@ -125,7 +125,7 @@
+         /// <summary>The rack place as it will be with this munition in it.</summary>
+         Hardpoint For(Part m, Hardpoint r)
+         {
+-            if (!heavy || r.held == m || m == null) return r;
++            if (!heavy || r.held == m || m == null) return r; m = Rest(m);
+             var own = Hardpoints.OwnNode(m, r); var nose = Hardpoints.NoseOf(m); var tail = own != null ? own.position : Hardpoints.Size(m).center - nose * Hardpoints.Length(m) / 2f;
+             return new Hardpoint { parent = r.parent, node = r.node, outward = r.outward, nose = r.nose, axial = r.axial, asBuilt = r.asBuilt, held = r.held, at = Seat(m, Number(r.node), Lying(m), tail) };
+         }
+@@ -145,9 +145,9 @@
+             }
+             return true;
+         }
+-        List<Pose> WayOut(Pose home, Vector3 nose)
++        List<Pose> WayOut(Pose home, Vector3 nose, float lift = 1.2f)
+         {
+-            var up = (Vector3)vessel.upAxis; var clear = new Pose(home.position + up * 1.2f, home.rotation); if (Vector3.Dot(nose, up) < .7f) return new() { home, clear };
++            var up = (Vector3)vessel.upAxis; var clear = new Pose(home.position + (Vector3.Dot(nose, up) < .7f ? up : nose.normalized) * lift, home.rotation); if (Vector3.Dot(nose, up) < .7f) return new() { home, clear };
+             // standing: up off the table, aside, and tipped over on the crane, across the line to the truck
+             var to = Vector3.ProjectOnPlane(Pivot - home.position, up); var off = new Pose(clear.position + to.normalized * Mathf.Clamp(to.magnitude - 5f, 0f, 3f), home.rotation);
+             var flat = Vector3.Cross(up, to).normalized; if (Vector3.Dot(flat, part.transform.up) < 0) flat = -flat;
+--- bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics/Parts/Loaders/HeavyLoader.cfg	2026-12-24 12:14:00.274881700 -0500
++++ carriertest/loader/HeavyLoader.cfg	2026-12-24 13:04:33.926708200 -0500
+@@ -81,7 +81,7 @@
+ 		crane = True
+ 		heavy = True
+ 		retracted = 8.0
+-		extended = 21.0
++		extended = 40.0
+ 		stowYaw = 180
+ 		stowPitch = 0
+ 		stowLength = 8.0

@@ -1,0 +1,5 @@
+00:03.844  blend            | Read blend: "D:\KSP_Dev\blender\space\Lifter.blend"
+EXPORT Lifter 47132 triangles, largest mesh 16702 corners, movers 18 2753 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

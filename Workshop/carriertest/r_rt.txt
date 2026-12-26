@@ -1,0 +1,60 @@
+STATE exited after 591s
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.Start () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(Exce
+[ELETest] carrier ==== heavy loader and ELE Missile Carrier Scud
+[ELETest] carrier carrier 13.6 m, 4 axles, 16.1 t Scud Missile (Conventiona…: fits / Empty, slots 4200000001/tube1,4200000001/tube2, near 1, tilt 0.1
+[ELETest] carrier unload: Unloading 1
+[ELETest] carrier unload took 25 s, Ready, rack harpScud,- tubes -,-, carrier parts 10, lean 0.1
+[ELETest] carrier CHECK ELE Missile Carrier Scud loader takes a missile out: PASS
+[ELETest] carrier fill: Loading 1
+[ELETest] carrier load took 25 s, Ready, rack -,- tubes harpScud,-, carrier parts 11, lean 0.4
+[ELETest] carrier CHECK ELE Missile Carrier Scud loader puts it back: PASS
+[ELETest] carrier tube 1 Scud Missile (Conventiona…: fits, node tube1 off 0.000, joint True
+[ELETest] carrier ==== heavy loader and ELE Missile Carrier Nightfall
+[ELETest] carrier carrier 9.5 m, 4 axles, 16.4 t Nightfall Nuclear Cruise …: fits / Nightfall Nuclear Cruise …: fits, slots 4200000001/tube1,4200000001/tube2, near 1, tilt 0.1
+[ELETest] carrier unload: Unloading 2
+[ELETest] carrier unload took 31 s, Ready, rack ELE.Nightfall,ELE.Nightfall tubes -,-, carrier parts 10, lean 0.2
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall loader takes a missile out: PASS
+[ELETest] carrier fill: Loading 2
+[ELETest] carrier load took 33 s, Ready, rack -,- tubes ELE.Nightfall,ELE.Nightfall, carrier parts 12, lean 0.2
+[ELETest] carrier CHECK ELE Missile Carrier Nightfall loader puts it back: PASS
+[ELETest] carrier tube 1 Nightfall Nuclear Cruise …: fits, node tube1 off 0.000, joint True
+[ELETest] carrier tube 2 Nightfall Nuclear Cruise …: fits, node tube2 off 0.000, joint True
+NullReferenceException: Object reference not set to an instance of an object @ JSI.RasterPropMonitor.OnDestroy () (at <58139aec46d24f42bbb109c90ea38e7c>:0) | UnityEngine.DebugLogHandler:LogException(Exception, Object) | KSP.Retooled.Modding.TaggingLogHandler:LogException(Exception, Object) | ModuleManager.UnityLogHandle.InterceptLogHandler:LogException(Exception, Object) | UnityEngine.Debug:CallOverridenDebugHandler(
+[ELETest] carrier ==== heavy loader and ELE Missile Carrier ICBM
+[ELETest] carrier carrier 20.3 m, 9 axles, 37.4 t Reckoning ICBM: fits / Empty, slots 4200000001/tube1,4200000001/tube2, near 1, tilt 0.7
+[ELETest] carrier unload: 1 too wide for 2 rails
+[ELETest] carrier unload took 0 s, Ready, rack -,- tubes ELE.Reckoning,-, carrier parts 21, lean 0.0
+[ELETest] carrier CHECK ELE Missile Carrier ICBM loader takes a missile out: FAIL
+[ELETest] carrier fill: The rack is empty
+[ELETest] carrier load took 0 s, Ready, rack -,- tubes ELE.Reckoning,-, carrier parts 21, lean 0.0
+[ELETest] carrier CHECK ELE Missile Carrier ICBM loader puts it back: PASS
+[ELETest] carrier tube 1 Reckoning ICBM: fits, node tube1 off 0.000, joint True
+[ELETest] carrier ==== ELE Missile Carrier ICBM: 3.55x16.75x1 blast, 20.3 m, 9 axles, 37.4 t, 21 parts 77.4 t, lean 0.3, wheels down 18, height 1.01, Reckoning ICBM: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier ICBM stands: PASS
+[ELETest] carrier drove 122 m, top 10.7 m/s, turned 180, worst lean 10.2, stopped in 1.6 s, missile moved in its tube 0.423 m, speed now 0.03
+[ELETest] carrier CHECK ELE Missile Carrier ICBM drives, turns and stops: FAIL
+[ELETest] carrier CHECK ELE Missile Carrier ICBM whole after driving: PASS
+[ELETest] carrier after reload: 3.55x16.75x1 blast, 20.3 m, 9 axles, 37.4 t, 21 parts, lean 0.2, Reckoning ICBM: fits / Empty
+[ELETest] carrier CHECK ELE Missile Carrier ICBM save keeps the setting: PASS
+[ELETest] carrier -- fire ELE.Reckoning from tube 1, node tube1, agmballistic, drop 0 eject 3 thrust 1150 mass 34
+[ELETest] carrier left after 11.1 s at 89 degrees, hatch 0/0, lean 0.8
+[ELETest] carrier CHECK ELE.Reckoning waits for tube and cap: PASS
+[ELETest] carrier   t0.0 up 9 m, 12 m/s, Boost
+[ELETest] carrier tail out after 0.83 s at 31 m/s, 0.7 cm off the axis, 0.0 degrees off
+[ELETest] carrier   t2.0 up 79 m, 59 m/s, Boost
+[ELETest] carrier   t4.0 up 242 m, 106 m/s, Boost
+[ELETest] carrier   t6.0 up 501 m, 154 m/s, Boost
+[ELETest] carrier   t8.0 up 851 m, 201 m/s, Boost
+[ELETest] carrier   t10.0 up 1294 m, 248 m/s, Boost
+[ELETest] carrier   t12.0 up 1815 m, 293 m/s, Boost
+[ELETest] carrier missile flying, 331 m/s, 2463 m away, truck lean most 0.8, parts 20 of 20
+[ELETest] carrier CHECK ELE.Reckoning leaves cleanly: PASS
+[ELETest] carrier CHECK ELE.Reckoning truck unharmed: PASS
+[ELETest] carrier left over: parts 2, lean 133.8, hatch 0/0
+[ELETest] carrier launcher Down, hatch 0/0
+[ELETest] carrier CHECK ELE Missile Carrier ICBM lowers after the shot: PASS
+[ELETest] carrier ==== ELE Missile Carrier Firebrand: 1.35x7.00x2 hatch, 10.6 m, 4 axles, 17.2 t, 12 parts 25.3 t, lean 0.1, wheels down 8, height 1.04, Firebrand Ramjet Nuclear …: fits / Firebrand Ramjet Nuclear …: fits
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand stands: PASS
+[ELETest] carrier drove 129 m, top 9.4 m/s, turned 124, worst lean 2.4, stopped in 1.2 s, missile moved in its tube 0.004 m, speed now 0.00
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand drives, turns and stops: PASS
+[ELETest] carrier CHECK ELE Missile Carrier Firebrand whole after driving: PASS

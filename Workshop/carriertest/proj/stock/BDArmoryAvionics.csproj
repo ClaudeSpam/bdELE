@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BDArmory Avionics & C4ISR: a separate KSP mod that runs alongside stock BDArmory.
+       Installs to GameData/BDArmoryAvionics. Build: dotnet build -c Release (or MSBuild /p:Configuration=Release).
+       KSP Retooled (KSP 1.13, Unity 6): dotnet build -c Release -p:Retooled=true -p:KSPRefs=<KSP_Retooled/KSP_x64_Data/Managed>
+       makes BDArmoryAvionics.zRetooled.dll. Both DLLs ship side by side; each game loads its own. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>preview</LangVersion>
+    <AssemblyName>BDArmoryAvionics</AssemblyName>
+    <PluginFile>BDArmoryAvionics.dll</PluginFile>
+    <RootNamespace>BDArmory.Avionics</RootNamespace>
+    <Version>2.0.0</Version>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <KSPRefs Condition="'$(KSPRefs)'==''">$(MSBuildThisFileDirectory)..\..\_LocalDev\KSPRefs</KSPRefs>
+    <BDARefs Condition="'$(BDARefs)'==''">$(MSBuildThisFileDirectory)..\..\_LocalDev\BDArmoryRef</BDARefs>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Retooled)'=='true'">
+    <PluginFile>BDArmoryAvionics.zRetooled.dll</PluginFile>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <NoCompilerStandardLib>true</NoCompilerStandardLib>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <DefineConstants>$(DefineConstants);KSP_RETOOLED</DefineConstants>
+    <NoWarn>$(NoWarn);CS0618;MSB3277</NoWarn>
+    <IntermediateOutputPath>obj\Retooled\</IntermediateOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="D:/KSP_Dev/bdELE/BDArmoryAvionics/**/*.cs" Exclude="D:/KSP_Dev/bdELE/BDArmoryAvionics/obj/**;D:/KSP_Dev/bdELE/BDArmoryAvionics/bin/**" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Retooled)'=='true'">
+    <Reference Include="mscorlib"><HintPath>$(KSPRefs)\mscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="netstandard"><HintPath>$(KSPRefs)\netstandard.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System"><HintPath>$(KSPRefs)\System.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Core"><HintPath>$(KSPRefs)\System.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Numerics"><HintPath>$(KSPRefs)\System.Numerics.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Xml"><HintPath>$(KSPRefs)\System.Xml.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Drawing"><HintPath>$(KSPRefs)\System.Drawing.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.IO.Compression"><HintPath>$(KSPRefs)\System.IO.Compression.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Net.Http"><HintPath>$(KSPRefs)\System.Net.Http.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ManagedKernelModule"><HintPath>$(KSPRefs)\UnityEngine.ManagedKernelModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UICommonModule"><HintPath>$(KSPRefs)\UnityEngine.UICommonModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>$(KSPRefs)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(KSPRefs)\Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(KSPRefs)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(KSPRefs)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(KSPRefs)\UnityEngine.IMGUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(KSPRefs)\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(KSPRefs)\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(KSPRefs)\UnityEngine.AudioModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(KSPRefs)\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(KSPRefs)\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule"><HintPath>$(KSPRefs)\UnityEngine.ParticleSystemModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AssetBundleModule"><HintPath>$(KSPRefs)\UnityEngine.AssetBundleModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(KSPRefs)\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(KSPRefs)\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>$(KSPRefs)\UnityEngine.AnimationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="KSPAssets"><HintPath>$(KSPRefs)\KSPAssets.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>$(KSPRefs)\UnityEngine.ScreenCaptureModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BDArmory"><HintPath>$(BDARefs)\BDArmory.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BDARefs)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <!-- Assemble the ready-to-install folder: GameData/BDArmoryAvionics/Plugins/BDArmoryAvionics.dll -->
+  <Target Name="CopyToGameDataFolder" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(MSBuildThisFileDirectory)GameData\BDArmoryAvionics\Plugins\$(PluginFile)" />
+  </Target>
+</Project>

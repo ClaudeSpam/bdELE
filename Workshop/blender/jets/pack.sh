@@ -1,0 +1,4 @@
+# pack.sh <plane> <Name> : export the outside and the inside, write config and craft, copy everything into the mod source
+P=$1; N=$2; cd /d/KSP_Dev/blender/jets; G=/d/KSP_Dev/bdELE/BDArmoryAvionics/GameData/BDArmoryAvionics; O=/d/KSP_Dev/blender/$P; mkdir -p $O/out $G/Parts/$N $G/Spaces/$N; B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
+rm -f $O/out/$N.mu $O/out/${N}IVA.mu; "$B" -b -t 3 --factory-startup --python-exit-code 1 -P export.py -- $P $N $(cygpath -m $O/out) 2>&1 | grep -E "rror|line |ok|MU" | grep -v HIP; [ -f $O/cockpit.blend ] && "$B" -b -t 3 --factory-startup --python-exit-code 1 -P iva.py -- $P $N $(cygpath -m $O/out) 2>&1 | grep -E "rror|line |ok|MU" | grep -v HIP
+python $O/gen_cfg.py; cp $O/out/$N.mu $G/Parts/$N/; cp $O/out/${N}IVA.mu $G/Spaces/$N/; for s in "" _NRM _GLOW; do cp $O/$P$s.dds $G/Parts/$N/$N$s.dds; cp $O/cab$s.dds $G/Spaces/$N/${N}Cab$s.dds; done; ls -la $G/Parts/$N $G/Spaces/$N | awk '{print $5,$9}'

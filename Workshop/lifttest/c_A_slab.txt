@@ -1,0 +1,13 @@
+wait 6
+man
+cam slab_on 28,-34,12 0,-14,0 50
+cam slab_far 60,-60,30 0,0,0 60
+around
+shadows 0
+cam slab_off 28,-34,12 0,-14,0 50
+shadows 1
+sail 0.7 0 8
+order 30 25
+stick 0.7 1
+inside dive
+stickoff 2

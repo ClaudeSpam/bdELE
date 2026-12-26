@@ -1,0 +1,1 @@
+cd /d/KSP_Dev/navy/base; "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -t 3 --factory-startup --python-exit-code 1 -P build.py -- full > bake.txt 2>&1; echo "exit $?"; grep -E "KIT|Error|line [0-9]+" bake.txt | tail -5

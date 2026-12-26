@@ -1,0 +1,20 @@
+== taxi
+  ok   Kestrel              parked 0.0,-1.5 m off, max 14 m/s, line 0.4 m, 111 s
+  ok   Stratohaul           parked -0.1,-1.5 m off, max 14 m/s, line 4.4 m, 118 s
+  ok   Meridian             parked -0.1,-1.5 m off, max 14 m/s, line 5.3 m, 118 s
+  ok   Prop trainer         parked 0.0,-1.5 m off, max 13 m/s, line 0.6 m, 112 s
+  ok   Badly predicted jet  parked 0.0,-1.5 m off, max 14 m/s, line 0.3 m, 111 s
+  ok   Under-predicted jet  parked 0.0,-1.6 m off, max 14 m/s, line 0.3 m, 111 s
+  ok   g.Kestrel x1         parked 0.0,-1.5 m off, max 14 m/s, line 0.0 m, 110 s
+  ok   g.Meridian x1        parked -0.1,-1.6 m off, max 13 m/s, line 4.3 m, 116 s
+  ok   g.Stratohaul x1      parked -0.1,-1.5 m off, max 13 m/s, line 4.9 m, 117 s
+  ok   g.Kestrel x0.4       parked 0.0,-1.5 m off, max 14 m/s, line 0.0 m, 110 s
+  ok   g.Meridian x0.4      parked -0.1,-1.5 m off, max 13 m/s, line 4.3 m, 116 s
+  ok   g.Stratohaul x0.4    parked -0.1,-1.5 m off, max 13 m/s, line 4.9 m, 117 s
+  ok   g.Kestrel x0.2       parked 0.0,-1.5 m off, max 14 m/s, line 0.0 m, 110 s
+  ok   g.Meridian x0.2      parked -0.1,-1.6 m off, max 13 m/s, line 4.3 m, 116 s
+  ok   g.Stratohaul x0.2    parked -0.1,-1.5 m off, max 13 m/s, line 4.9 m, 117 s
+  ok   g.Kestrel x0.1       parked 0.0,-1.6 m off, max 14 m/s, line 0.0 m, 110 s
+  ok   g.Meridian x0.1      parked -0.1,-1.6 m off, max 13 m/s, line 4.3 m, 116 s
+  ok   g.Stratohaul x0.1    parked -0.1,-1.5 m off, max 13 m/s, line 4.9 m, 117 s
+0 failed, 566 ms

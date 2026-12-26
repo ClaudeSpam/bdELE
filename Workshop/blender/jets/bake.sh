@@ -1,0 +1,1 @@
+cd /d/KSP_Dev/blender/$1; "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -t 4 --factory-startup --python-exit-code 1 -P final.py -- bake > bake.log 2>&1; grep -E "rror|BAKED|KIT " bake.log | grep -v HIP | cut -c1-200
