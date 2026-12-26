@@ -125,7 +125,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show || !HighLogic.LoadedSceneIsEditor) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "FAR aerodynamics", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "FAR aerodynamics", ELETheme.Skin);
 
         }
 
@@ -135,8 +135,8 @@ namespace BDArmory.Avionics
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             Resolve();
             if (!Available) { AvionicsDraw.ColorLabel(new Rect(8, y, w, 40), "Ferram Aerospace Research isn't installed (or its editor API changed).", AvionicsDraw.Label, AvionicsDraw.Unknown); GUI.DragWindow(); return; }

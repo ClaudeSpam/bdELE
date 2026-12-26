@@ -1,0 +1,231 @@
+ship = ELE Wraith Attack Helicopter
+version = 1.12.5
+description = Two crew, two parts and six missiles. Hold throttle up to start and climb. W/S and A/D lean, Q/E turn. Let go and it hovers; SAS keeps its speed. AUTO flies and fights by itself, with GUARD on.
+type = SPH
+size = 10,3.6,12.1
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.GunshipBody_4200000201
+	partName = Part
+	pos = 0,1.620,0
+	attPos = 0,0,0
+	attPos0 = 0,1.620,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.GunshipRotor_4200000202
+	link = bahaAGM-114_4200000203
+	link = bahaAGM-114_4200000204
+	link = bahaAGM-114_4200000205
+	link = bahaAGM-114_4200000206
+	link = bahaAGM-114_4200000207
+	link = bahaAGM-114_4200000208
+	attN = rotor,ELE.GunshipRotor_4200000202
+	attN = rail1,bahaAGM-114_4200000203
+	attN = rail2,bahaAGM-114_4200000204
+	attN = rail3,bahaAGM-114_4200000205
+	attN = rail4,bahaAGM-114_4200000206
+	attN = rail5,bahaAGM-114_4200000207
+	attN = rail6,bahaAGM-114_4200000208
+}
+PART
+{
+	part = ELE.GunshipRotor_4200000202
+	partName = Part
+	pos = 0,2.860,-0.15
+	attPos = 0,0,0
+	attPos0 = 0,2.860,-0.15
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000203
+	partName = Part
+	pos = 1.4704,1.6561,-0.3500
+	attPos = 0,0,0
+	attPos0 = 1.4704,1.6561,-0.3500
+	rot = 0,0,0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000204
+	partName = Part
+	pos = -1.4704,1.6561,-0.3500
+	attPos = 0,0,0
+	attPos0 = -1.4704,1.6561,-0.3500
+	rot = 0,0,-0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,-0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000205
+	partName = Part
+	pos = 1.2266,1.6334,-0.3500
+	attPos = 0,0,0
+	attPos0 = 1.2266,1.6334,-0.3500
+	rot = 0,0,0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000206
+	partName = Part
+	pos = -1.2266,1.6334,-0.3500
+	attPos = 0,0,0
+	attPos0 = -1.2266,1.6334,-0.3500
+	rot = 0,0,-0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,-0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000207
+	partName = Part
+	pos = 0.9829,1.6107,-0.3500
+	attPos = 0,0,0
+	attPos0 = 0.9829,1.6107,-0.3500
+	rot = 0,0,0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}
+PART
+{
+	part = bahaAGM-114_4200000208
+	partName = Part
+	pos = -0.9829,1.6107,-0.3500
+	attPos = 0,0,0
+	attPos0 = -0.9829,1.6107,-0.3500
+	rot = 0,0,-0.046431,0.998922
+	attRot = 0,0,0,1
+	attRot0 = 0,0,-0.046431,0.998922
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.GunshipBody_4200000201
+}

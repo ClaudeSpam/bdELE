@@ -58,14 +58,14 @@ namespace BDArmory.Avionics
         public float lastSeen;
         public bool isMissile;
         public bool hostile;
-        public bool byRadar, byIRST, byTeamDB, byESM;
+        public bool byRadar, byIRST, byTeamDB, byESM, bySat;
         public bool emitterJammer;     // located by its jamming
         public readonly List<NetNode> reporters = new();
         public NetNode bestRadarReporter;  // closest node holding it on radar (used for launch-on-remote)
 
         public string Label => $"T{id:00}";
         public string Name => vessel != null ? vessel.GetName() : Label;
-        public string SourceString => (byRadar ? "RDR " : "") + (byIRST ? "IRST " : "") + (byESM ? (emitterJammer ? "ESM-JAM " : "ESM ") : "") + (byTeamDB ? "TEAM" : "");
+        public string SourceString => (byRadar ? "RDR " : "") + (byIRST ? "IRST " : "") + (byESM ? (emitterJammer ? "ESM-JAM " : "ESM ") : "") + (bySat ? "SAT " : "") + (byTeamDB ? "TEAM" : "");
     }
 
     /// <summary>A team's data link network: its nodes, which of them are connected, and the fused track picture.</summary>
@@ -112,6 +112,7 @@ namespace BDArmory.Avionics
             Instance = this;
             AvionicsSettings.Load();
             Networks.Clear();
+            AutoDataLink.Clear();
         }
 
         void OnDestroy()
@@ -154,6 +155,7 @@ namespace BDArmory.Avionics
                 if (VesselModuleRegistry.IgnoredVesselTypes.Contains(v.vesselType)) continue;
                 var wm = v.ActiveController().WM;
                 if (wm == null || wm.Team == null) continue;
+                if (v.connection == null) RestoreRadio(v);
                 if (!Networks.TryGetValue(wm.Team, out var net)) Networks[wm.Team] = net = new TeamNetwork { team = wm.Team };
                 if (!nodeCache.TryGetValue(v, out var node)) nodeCache[v] = node = new NetNode { vessel = v };
                 node.wm = wm;
@@ -171,13 +173,28 @@ namespace BDArmory.Avionics
             foreach (var net in Networks.Values)
             {
                 Connect(net);
+                Orbital.Constellation.Link(net); // a relay satellite overhead joins units that cannot see each other
                 foreach (var n in net.nodes) if (!n.LinkEnabled) SetLink(n, false, LinkPath.None, 0, 0, 0); // switched off on the terminal
                 ElectronicWarfare.ApplyLinkJamming(net);
+                AutoDataLink.Update(net);
                 FuseTracks(net);
                 foreach (var n in net.nodes)
                     if (n.terminal != null)
                         n.terminal.status = !n.LinkEnabled ? "Off" : n.jammed ? "JAMMED" : !n.connected ? "No link" : $"{n.role}, {n.path}, {n.trackCount} trk{(n.jam > 0.05f ? $", jam {n.jam:F1}" : "")}";
             }
+        }
+
+        /// <summary>
+        /// KSP takes the CommNet part out of anything that starts out as debris, which an unhitched trailer does for a moment, and never puts it back:
+        /// however good its antenna, it would stay off the network for good.
+        /// </summary>
+        static void RestoreRadio(Vessel v)
+        {
+            if (!CommNet.CommNetScenario.CommNetEnabled || v.vesselType <= VesselType.Unknown || v.vesselType == VesselType.Flag || v.vesselType == VesselType.DeployedSciencePart) return;
+            if (v.gameObject.GetComponent<CommNet.CommNetVessel>() != null) return;
+            var c = v.gameObject.AddComponent<CommNet.CommNetVessel>();
+            if (!v.vesselModules.Contains(c)) v.vesselModules.Add(c);
+            Debug.Log($"[ELE.DataLink]: {v.GetName()} has its radio back");
         }
 
         /// <summary>Weapons, sensors and role of one node.</summary>
@@ -345,7 +362,7 @@ namespace BDArmory.Avionics
             foreach (var t in net.tracks.Values)
             {
                 t.reporters.Clear();
-                t.byRadar = t.byIRST = t.byTeamDB = t.byESM = t.emitterJammer = false;
+                t.byRadar = t.byIRST = t.byTeamDB = t.byESM = t.bySat = t.emitterJammer = false;
                 t.bestRadarReporter = null;
             }
             foreach (var n in net.nodes) n.trackCount = 0;
@@ -391,6 +408,8 @@ namespace BDArmory.Avionics
                     if (t != null) t.byTeamDB = true;
                 }
             }
+
+            Orbital.Constellation.Feed(net, now); // satellites overhead
 
             // Drop stale tracks
             var drop = new List<uint>();

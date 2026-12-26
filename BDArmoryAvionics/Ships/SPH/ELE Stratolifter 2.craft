@@ -1,0 +1,35 @@
+ship = ELE Stratolifter 2
+version = 1.12.5
+description = Strategic airlifter in one part. Action groups: 1 ramp, 2 tie down what stands in the hold, 3 let it go, 4 VERTICAL TAKE-OFF, 5 VERTICAL LANDING (where it is, or at your target), 6 HOVER, 7 the cranes load every pallet within 45 m, 8 mass drop, 9 side doors, 0 kneel to load. Hovering: W S A D moves, Q E turns, the throttle keys go up and down. After a vertical take-off it speeds up on its own and hands over to the autopilot. Everything else is in the right-click menu. G gear, U lights, B brakes.
+type = SPH
+size = 100,24,104
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.Strato2_4200000001
+	partName = Part
+	pos = 0,6.55,0
+	attPos = 0,0,0
+	attPos0 = 0,6.55,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+}

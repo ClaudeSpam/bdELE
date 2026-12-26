@@ -100,7 +100,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!HighLogic.LoadedSceneIsFlight || !BDArmorySetup.GAME_UI_ENABLED) return;
-            var skin = BDArmorySetup.BDGuiSkin;
+            var skin = ELETheme.Skin;
 
             if (DrawerVisible)
             {

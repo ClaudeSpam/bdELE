@@ -1,0 +1,1373 @@
+ship = ELE Halberd Destroyer
+version = 1.12.5
+description = Walkable destroyer. She moves herself from the runway to deep water when you launch. Throttle drives the propellers, A and D steer, B puts the engines astern. 24 vertical launch cells, 127 mm gun, torpedoes, bow and towed sonar.
+type = SPH
+size = 14,30,86
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.ShipHullMid_4210000001
+	partName = Part
+	pos = 0,4.6,-2
+	attPos = 0,0,0
+	attPos0 = 0,4.6,-2
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipHullFore_4210000002
+	link = ELE.ShipHullAft_4210000004
+	link = ELE.ShipHouse_4210000006
+	attN = top,ELE.ShipHullFore_4210000002
+	attN = bottom,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipHullFore_4210000002
+	partName = Part
+	pos = 0,4.6,12
+	attPos = 0,0,0
+	attPos0 = 0,4.6,12
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipHullBow_4210000003
+	link = ELE.ShipVLS_4210000013
+	link = ELE.ShipVLS_4210000022
+	attN = bottom,ELE.ShipHullMid_4210000001
+	attN = top,ELE.ShipHullBow_4210000003
+}
+PART
+{
+	part = ELE.ShipHullBow_4210000003
+	partName = Part
+	pos = 0,4.6,30
+	attPos = 0,0,0
+	attPos0 = 0,4.6,30
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipSonar_4210000010
+	link = ELE.ShipGun_4210000011
+	attN = bottom,ELE.ShipHullFore_4210000002
+}
+PART
+{
+	part = ELE.ShipHullAft_4210000004
+	partName = Part
+	pos = 0,4.6,-18
+	attPos = 0,0,0
+	attPos0 = 0,4.6,-18
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipHullStern_4210000005
+	link = ELE.ShipHangar_4210000009
+	link = ELE.ShipVLS_4210000031
+	link = ELE.ShipTubes_4210000040
+	link = ELE.ShipTubes_4210000044
+	attN = top,ELE.ShipHullMid_4210000001
+	attN = bottom,ELE.ShipHullStern_4210000005
+}
+PART
+{
+	part = ELE.ShipHullStern_4210000005
+	partName = Part
+	pos = 0,4.6,-34
+	attPos = 0,0,0
+	attPos0 = 0,4.6,-34
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipArray_4210000012
+	attN = top,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipHouse_4210000006
+	partName = Part
+	pos = 0,8.3,0
+	attPos = 0,0,0
+	attPos0 = 0,8.3,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipMast_4210000007
+	link = ELE.ShipStack_4210000008
+	srfN = srfAttach,ELE.ShipHullMid_4210000001
+}
+PART
+{
+	part = ELE.ShipMast_4210000007
+	partName = Part
+	pos = 0,13.65,0
+	attPos = 0,0,0
+	attPos0 = 0,13.65,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = missileController_4210000048
+	link = bdShipAI_4210000049
+	srfN = srfAttach,ELE.ShipHouse_4210000006
+}
+PART
+{
+	part = ELE.ShipStack_4210000008
+	partName = Part
+	pos = 0,11.05,-6.5
+	attPos = 0,0,0
+	attPos0 = 0,11.05,-6.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipHouse_4210000006
+}
+PART
+{
+	part = ELE.ShipHangar_4210000009
+	partName = Part
+	pos = 0,8.3,-19.6
+	attPos = 0,0,0
+	attPos0 = 0,8.3,-19.6
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipSonar_4210000010
+	partName = Part
+	pos = 0,0.9,35.6
+	attPos = 0,0,0
+	attPos0 = 0,0.9,35.6
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipHullBow_4210000003
+}
+PART
+{
+	part = ELE.ShipGun_4210000011
+	partName = Part
+	pos = 0,9.28655,24
+	attPos = 0,0,0
+	attPos0 = 0,9.28655,24
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipHullBow_4210000003
+}
+PART
+{
+	part = ELE.ShipArray_4210000012
+	partName = Part
+	pos = 0,8.38,-41.75
+	attPos = 0,0,0
+	attPos0 = 0,8.38,-41.75
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipHullStern_4210000005
+}
+PART
+{
+	part = ELE.ShipVLS_4210000013
+	partName = Part
+	pos = 0,8.92121,14.9
+	attPos = 0,0,0
+	attPos0 = 0,8.92121,14.9
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipZenith_4210000014
+	link = ELE.ShipZenith_4210000015
+	link = ELE.ShipZenith_4210000016
+	link = ELE.ShipZenith_4210000017
+	link = ELE.ShipPike_4210000018
+	link = ELE.ShipPike_4210000019
+	link = ELE.ShipPike_4210000020
+	link = ELE.ShipPike_4210000021
+	attN = cell1,ELE.ShipZenith_4210000014
+	attN = cell2,ELE.ShipZenith_4210000015
+	attN = cell3,ELE.ShipZenith_4210000016
+	attN = cell4,ELE.ShipZenith_4210000017
+	attN = cell5,ELE.ShipPike_4210000018
+	attN = cell6,ELE.ShipPike_4210000019
+	attN = cell7,ELE.ShipPike_4210000020
+	attN = cell8,ELE.ShipPike_4210000021
+	srfN = srfAttach,ELE.ShipHullFore_4210000002
+}
+PART
+{
+	part = ELE.ShipZenith_4210000014
+	partName = Part
+	pos = -1.17,7.12121,14.28
+	attPos = 0,0,0
+	attPos0 = -1.17,7.12121,14.28
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipZenith_4210000015
+	partName = Part
+	pos = -0.39,7.12121,14.28
+	attPos = 0,0,0
+	attPos0 = -0.39,7.12121,14.28
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipZenith_4210000016
+	partName = Part
+	pos = 0.39,7.12121,14.28
+	attPos = 0,0,0
+	attPos0 = 0.39,7.12121,14.28
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipZenith_4210000017
+	partName = Part
+	pos = 1.17,7.12121,14.28
+	attPos = 0,0,0
+	attPos0 = 1.17,7.12121,14.28
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipPike_4210000018
+	partName = Part
+	pos = -1.17,7.12121,15.52
+	attPos = 0,0,0
+	attPos0 = -1.17,7.12121,15.52
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipPike_4210000019
+	partName = Part
+	pos = -0.39,7.12121,15.52
+	attPos = 0,0,0
+	attPos0 = -0.39,7.12121,15.52
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipPike_4210000020
+	partName = Part
+	pos = 0.39,7.12121,15.52
+	attPos = 0,0,0
+	attPos0 = 0.39,7.12121,15.52
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipPike_4210000021
+	partName = Part
+	pos = 1.17,7.12121,15.52
+	attPos = 0,0,0
+	attPos0 = 1.17,7.12121,15.52
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000013
+}
+PART
+{
+	part = ELE.ShipVLS_4210000022
+	partName = Part
+	pos = 0,8.805,12.3
+	attPos = 0,0,0
+	attPos0 = 0,8.805,12.3
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipCruise_4210000023
+	link = ELE.ShipCruise_4210000024
+	link = ELE.ShipCruise_4210000025
+	link = ELE.ShipCruise_4210000026
+	link = ELE.ShipPike_4210000027
+	link = ELE.ShipPike_4210000028
+	link = ELE.ShipPike_4210000029
+	link = ELE.ShipPike_4210000030
+	attN = cell1,ELE.ShipCruise_4210000023
+	attN = cell2,ELE.ShipCruise_4210000024
+	attN = cell3,ELE.ShipCruise_4210000025
+	attN = cell4,ELE.ShipCruise_4210000026
+	attN = cell5,ELE.ShipPike_4210000027
+	attN = cell6,ELE.ShipPike_4210000028
+	attN = cell7,ELE.ShipPike_4210000029
+	attN = cell8,ELE.ShipPike_4210000030
+	srfN = srfAttach,ELE.ShipHullFore_4210000002
+}
+PART
+{
+	part = ELE.ShipCruise_4210000023
+	partName = Part
+	pos = -1.17,6.935,11.68
+	attPos = 0,0,0
+	attPos0 = -1.17,6.935,11.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipCruise_4210000024
+	partName = Part
+	pos = -0.39,6.935,11.68
+	attPos = 0,0,0
+	attPos0 = -0.39,6.935,11.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipCruise_4210000025
+	partName = Part
+	pos = 0.39,6.935,11.68
+	attPos = 0,0,0
+	attPos0 = 0.39,6.935,11.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipCruise_4210000026
+	partName = Part
+	pos = 1.17,6.935,11.68
+	attPos = 0,0,0
+	attPos0 = 1.17,6.935,11.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipPike_4210000027
+	partName = Part
+	pos = -1.17,7.005,12.92
+	attPos = 0,0,0
+	attPos0 = -1.17,7.005,12.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipPike_4210000028
+	partName = Part
+	pos = -0.39,7.005,12.92
+	attPos = 0,0,0
+	attPos0 = -0.39,7.005,12.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipPike_4210000029
+	partName = Part
+	pos = 0.39,7.005,12.92
+	attPos = 0,0,0
+	attPos0 = 0.39,7.005,12.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipPike_4210000030
+	partName = Part
+	pos = 1.17,7.005,12.92
+	attPos = 0,0,0
+	attPos0 = 1.17,7.005,12.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000022
+}
+PART
+{
+	part = ELE.ShipVLS_4210000031
+	partName = Part
+	pos = 0,8.42223,-11.3
+	attPos = 0,0,0
+	attPos0 = 0,8.42223,-11.3
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipCruise_4210000032
+	link = ELE.ShipCruise_4210000033
+	link = ELE.ShipCruise_4210000034
+	link = ELE.ShipCruise_4210000035
+	link = ELE.ShipCruise_4210000036
+	link = ELE.ShipCruise_4210000037
+	link = ELE.ShipCruise_4210000038
+	link = ELE.ShipCruise_4210000039
+	attN = cell1,ELE.ShipCruise_4210000032
+	attN = cell2,ELE.ShipCruise_4210000033
+	attN = cell3,ELE.ShipCruise_4210000034
+	attN = cell4,ELE.ShipCruise_4210000035
+	attN = cell5,ELE.ShipCruise_4210000036
+	attN = cell6,ELE.ShipCruise_4210000037
+	attN = cell7,ELE.ShipCruise_4210000038
+	attN = cell8,ELE.ShipCruise_4210000039
+	srfN = srfAttach,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipCruise_4210000032
+	partName = Part
+	pos = -1.17,6.55223,-11.92
+	attPos = 0,0,0
+	attPos0 = -1.17,6.55223,-11.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000033
+	partName = Part
+	pos = -0.39,6.55223,-11.92
+	attPos = 0,0,0
+	attPos0 = -0.39,6.55223,-11.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000034
+	partName = Part
+	pos = 0.39,6.55223,-11.92
+	attPos = 0,0,0
+	attPos0 = 0.39,6.55223,-11.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000035
+	partName = Part
+	pos = 1.17,6.55223,-11.92
+	attPos = 0,0,0
+	attPos0 = 1.17,6.55223,-11.92
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000036
+	partName = Part
+	pos = -1.17,6.55223,-10.68
+	attPos = 0,0,0
+	attPos0 = -1.17,6.55223,-10.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000037
+	partName = Part
+	pos = -0.39,6.55223,-10.68
+	attPos = 0,0,0
+	attPos0 = -0.39,6.55223,-10.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000038
+	partName = Part
+	pos = 0.39,6.55223,-10.68
+	attPos = 0,0,0
+	attPos0 = 0.39,6.55223,-10.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipCruise_4210000039
+	partName = Part
+	pos = 1.17,6.55223,-10.68
+	attPos = 0,0,0
+	attPos0 = 1.17,6.55223,-10.68
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipVLS_4210000031
+}
+PART
+{
+	part = ELE.ShipTubes_4210000040
+	partName = Part
+	pos = 4.35,8.40208,-11.4
+	attPos = 0,0,0
+	attPos0 = 4.35,8.40208,-11.4
+	rot = 0.579228,0.40558,-0.40558,0.579228
+	attRot = 0,0,0,1
+	attRot0 = 0.579228,0.40558,-0.40558,0.579228
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipTorpedo_4210000041
+	link = ELE.ShipTorpedo_4210000042
+	link = ELE.ShipTorpedo_4210000043
+	attN = tube1,ELE.ShipTorpedo_4210000041
+	attN = tube2,ELE.ShipTorpedo_4210000042
+	attN = tube3,ELE.ShipTorpedo_4210000043
+	srfN = srfAttach,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000041
+	partName = Part
+	pos = 4.65233,9.06208,-11.0026
+	attPos = 0,0,0
+	attPos0 = 4.65233,9.06208,-11.0026
+	rot = 0,0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000040
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000042
+	partName = Part
+	pos = 4.83702,9.06208,-11.5101
+	attPos = 0,0,0
+	attPos0 = 4.83702,9.06208,-11.5101
+	rot = 0,0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000040
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000043
+	partName = Part
+	pos = 4.74467,9.51208,-11.2564
+	attPos = 0,0,0
+	attPos0 = 4.74467,9.51208,-11.2564
+	rot = 0,0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000040
+}
+PART
+{
+	part = ELE.ShipTubes_4210000044
+	partName = Part
+	pos = -4.35,8.40208,-11.4
+	attPos = 0,0,0
+	attPos0 = -4.35,8.40208,-11.4
+	rot = 0.579228,-0.40558,0.40558,0.579228
+	attRot = 0,0,0,1
+	attRot0 = 0.579228,-0.40558,0.40558,0.579228
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.ShipTorpedo_4210000045
+	link = ELE.ShipTorpedo_4210000046
+	link = ELE.ShipTorpedo_4210000047
+	attN = tube1,ELE.ShipTorpedo_4210000045
+	attN = tube2,ELE.ShipTorpedo_4210000046
+	attN = tube3,ELE.ShipTorpedo_4210000047
+	srfN = srfAttach,ELE.ShipHullAft_4210000004
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000045
+	partName = Part
+	pos = -4.83702,9.06208,-11.5101
+	attPos = 0,0,0
+	attPos0 = -4.83702,9.06208,-11.5101
+	rot = 0,-0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,-0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000044
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000046
+	partName = Part
+	pos = -4.65233,9.06208,-11.0026
+	attPos = 0,0,0
+	attPos0 = -4.65233,9.06208,-11.0026
+	rot = 0,-0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,-0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000044
+}
+PART
+{
+	part = ELE.ShipTorpedo_4210000047
+	partName = Part
+	pos = -4.74467,9.51208,-11.2564
+	attPos = 0,0,0
+	attPos0 = -4.74467,9.51208,-11.2564
+	rot = 0,-0.573576,0,0.819152
+	attRot = 0,0,0,1
+	attRot0 = 0,-0.573576,0,0.819152
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.ShipTubes_4210000044
+}
+PART
+{
+	part = missileController_4210000048
+	partName = Part
+	pos = 0,19.92,-1.9
+	attPos = 0,0,0
+	attPos0 = 0,19.92,-1.9
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipMast_4210000007
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 20000
+		gunRange = 6000
+		maxMissilesOnTarget = 2
+	}
+}
+PART
+{
+	part = bdShipAI_4210000049
+	partName = Part
+	pos = 0,19.92,-0.85
+	attPos = 0,0,0
+	attPos0 = 0,19.92,-0.85
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.ShipMast_4210000007
+}

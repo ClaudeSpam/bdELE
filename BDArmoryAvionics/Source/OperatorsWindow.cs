@@ -35,7 +35,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!show || CombatOperators.Instance == null) return;
-            rect = AvionicsCore.DrawWindow(71730330, rect, Draw, "Combat Operators", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(71730330, rect, Draw, "Combat Operators", ELETheme.Skin);
         }
 
         static readonly string[] Names = ["Pilot", "Gunnery", "Weapons", "Sensors/EW", "Command"];
@@ -48,8 +48,8 @@ namespace BDArmory.Avionics
             "IADS reaction (crewed HQ / AWACS / EWR)",
         ];
 
-        static GUIStyle Btn => BDArmorySetup.ButtonStyle;
-        static GUIStyle Sel => BDArmorySetup.SelectedButtonStyle;
+        static GUIStyle Btn => ELETheme.Button;
+        static GUIStyle Sel => ELETheme.Selected;
         static void L(float x, float y, float w, string t, Color c, GUIStyle s = null) => AvionicsDraw.ColorLabel(new Rect(x, y, w, 16), t, s ?? AvionicsDraw.Label, c);
 
         void Draw(int id)

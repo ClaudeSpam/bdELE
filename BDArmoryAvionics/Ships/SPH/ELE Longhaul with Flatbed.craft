@@ -1,0 +1,287 @@
+ship = ELE Longhaul with Flatbed
+version = 1.12.5
+description = Drive with WASD (rover controls). B is the brake, U the lamps. The dash buttons work too.
+type = SPH
+size = 2.4,3,9
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Rover
+PART
+{
+	part = ELE.TruckCab_4200000001
+	partName = Part
+	pos = 0,1.02,0
+	attPos = 0,0,0
+	attPos0 = 0,1.02,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.TruckWheelSteer_4200000010
+	link = ELE.TruckWheelSteer_4200000011
+	link = ELE.TruckWheelDrive_4200000012
+	link = ELE.TruckWheelDrive_4200000013
+	link = ELE.TrailerFlat_4200000002
+	attN = wheelFL,ELE.TruckWheelSteer_4200000010
+	attN = wheelFR,ELE.TruckWheelSteer_4200000011
+	attN = wheelRL,ELE.TruckWheelDrive_4200000012
+	attN = wheelRR,ELE.TruckWheelDrive_4200000013
+	attN = hitch,ELE.TrailerFlat_4200000002
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000010
+	partName = Part
+	pos = -0.8,0.54,1.2
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,1.2
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TruckCab_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelSteer_4200000011
+	partName = Part
+	pos = 0.8,0.54,1.2
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,1.2
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TruckCab_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000012
+	partName = Part
+	pos = -0.8,0.54,-1.85
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,-1.85
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TruckCab_4200000001
+}
+PART
+{
+	part = ELE.TruckWheelDrive_4200000013
+	partName = Part
+	pos = 0.8,0.54,-1.85
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,-1.85
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TruckCab_4200000001
+}
+PART
+{
+	part = ELE.TrailerFlat_4200000002
+	partName = Part
+	pos = 0,1.27,-3.82
+	attPos = 0,0,0
+	attPos0 = 0,1.27,-3.82
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.TrailerWheel_4200000020
+	link = ELE.TrailerWheel_4200000021
+	link = ELE.TrailerWheel_4200000022
+	link = ELE.TrailerWheel_4200000023
+	attN = hitch,ELE.TruckCab_4200000001
+	attN = wheelFL,ELE.TrailerWheel_4200000020
+	attN = wheelFR,ELE.TrailerWheel_4200000021
+	attN = wheelRL,ELE.TrailerWheel_4200000022
+	attN = wheelRR,ELE.TrailerWheel_4200000023
+}
+PART
+{
+	part = ELE.TrailerWheel_4200000020
+	partName = Part
+	pos = -0.8,0.54,-5.12
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,-5.12
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TrailerFlat_4200000002
+}
+PART
+{
+	part = ELE.TrailerWheel_4200000021
+	partName = Part
+	pos = 0.8,0.54,-5.12
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,-5.12
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TrailerFlat_4200000002
+}
+PART
+{
+	part = ELE.TrailerWheel_4200000022
+	partName = Part
+	pos = -0.8,0.54,-6.04
+	attPos = 0,0,0
+	attPos0 = -0.8,0.54,-6.04
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TrailerFlat_4200000002
+}
+PART
+{
+	part = ELE.TrailerWheel_4200000023
+	partName = Part
+	pos = 0.8,0.54,-6.04
+	attPos = 0,0,0
+	attPos0 = 0.8,0.54,-6.04
+	rot = 0,1,0,0
+	attRot = 0,0,0,1
+	attRot0 = 0,1,0,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = hub,ELE.TrailerFlat_4200000002
+}

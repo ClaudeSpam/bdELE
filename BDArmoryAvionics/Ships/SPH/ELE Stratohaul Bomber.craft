@@ -1,0 +1,989 @@
+ship = ELE Stratohaul Bomber
+version = 1.12.5
+description = Heavy bomber conversion of the airlifter: two Old King superbombs, two Firebrands and two Nightfalls under the wings. Open the ramp, drive in, set the brakes, then press TIE DOWN. G is the gear, U the lights, B the brakes; action group 1 is the ramp, 2 ties down, 3 releases, 4 is the flaps, 5 reverses thrust.
+type = SPH
+size = 52,11,42
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.LiftNose_4200000001
+	partName = Part
+	pos = 0,3.6,3
+	attPos = 0,0,0
+	attPos0 = 0,3.6,3
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = missileController_4250000090
+	link = ELE.LiftHold_4200000002
+	link = ELE.LiftGearNose_4200000022
+	attN = bottom,ELE.LiftHold_4200000002
+}
+PART
+{
+	part = ELE.LiftHold_4200000002
+	partName = Part
+	pos = 0,3.6,-2.5
+	attPos = 0,0,0
+	attPos0 = 0,3.6,-2.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftHold_4200000003
+	attN = top,ELE.LiftNose_4200000001
+	attN = bottom,ELE.LiftHold_4200000003
+}
+PART
+{
+	part = ELE.LiftHold_4200000003
+	partName = Part
+	pos = 0,3.6,-7.5
+	attPos = 0,0,0
+	attPos0 = 0,3.6,-7.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftHold_4200000004
+	link = ELE.LiftHump_4200000007
+	link = ELE.LiftWingIn_4200000008
+	link = ELE.LiftWingIn_4200000009
+	attN = top,ELE.LiftHold_4200000002
+	attN = bottom,ELE.LiftHold_4200000004
+}
+PART
+{
+	part = ELE.LiftHold_4200000004
+	partName = Part
+	pos = 0,3.6,-12.5
+	attPos = 0,0,0
+	attPos0 = 0,3.6,-12.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftHold_4200000005
+	link = ELE.LiftSponson_4200000016
+	link = ELE.LiftSponson_4200000017
+	attN = top,ELE.LiftHold_4200000003
+	attN = bottom,ELE.LiftHold_4200000005
+}
+PART
+{
+	part = ELE.LiftHold_4200000005
+	partName = Part
+	pos = 0,3.6,-17.5
+	attPos = 0,0,0
+	attPos0 = 0,3.6,-17.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftTail_4200000006
+	attN = top,ELE.LiftHold_4200000004
+	attN = bottom,ELE.LiftTail_4200000006
+}
+PART
+{
+	part = ELE.LiftTail_4200000006
+	partName = Part
+	pos = 0,3.6,-20
+	attPos = 0,0,0
+	attPos0 = 0,3.6,-20
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftBoom_4200000023
+	link = ELE.LiftBoom_4200000024
+	attN = top,ELE.LiftHold_4200000005
+}
+PART
+{
+	part = ELE.LiftHump_4200000007
+	partName = Part
+	pos = 0,6.5,-8
+	attPos = 0,0,0
+	attPos0 = 0,6.5,-8
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftHold_4200000003
+}
+PART
+{
+	part = ELE.LiftWingIn_4200000008
+	partName = Part
+	pos = 4.8,5.32,-9
+	attPos = 0,0,0
+	attPos0 = 4.8,5.32,-9
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.OldKing_4250000001
+	link = ELE.LiftWingOut_4200000010
+	link = ELE.LiftEngine_4200000012
+	link = ELE.LiftEngine_4200000014
+	attN = out,ELE.LiftWingOut_4200000010
+	srfN = srfAttach,ELE.LiftHold_4200000003
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+}
+PART
+{
+	part = ELE.LiftWingIn_4200000009
+	partName = Part
+	pos = -4.8,5.32,-9
+	attPos = 0,0,0
+	attPos0 = -4.8,5.32,-9
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.OldKing_4250000002
+	link = ELE.LiftWingOut_4200000011
+	link = ELE.LiftEngine_4200000013
+	link = ELE.LiftEngine_4200000015
+	attN = out,ELE.LiftWingOut_4200000011
+	srfN = srfAttach,ELE.LiftHold_4200000003
+	MODULE
+	{
+		name = ModuleControlSurface
+		isEnabled = True
+		ACTIONS
+		{
+			ActionToggle
+			{
+				actionGroup = Custom04
+			}
+		}
+	}
+}
+PART
+{
+	part = ELE.LiftWingOut_4200000010
+	partName = Part
+	pos = 14.6,5.2024,-14.2525
+	attPos = 0,0,0
+	attPos0 = 14.6,5.2024,-14.2525
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.Nightfall_4250000005
+	link = ELE.Firebrand_4250000003
+	attN = in,ELE.LiftWingIn_4200000008
+}
+PART
+{
+	part = ELE.LiftWingOut_4200000011
+	partName = Part
+	pos = -14.6,5.2024,-14.2525
+	attPos = 0,0,0
+	attPos0 = -14.6,5.2024,-14.2525
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.Nightfall_4250000006
+	link = ELE.Firebrand_4250000004
+	attN = in,ELE.LiftWingIn_4200000009
+}
+PART
+{
+	part = ELE.LiftEngine_4200000012
+	partName = Part
+	pos = 9.6,3.2424,-7.47627
+	attPos = 0,0,0
+	attPos0 = 9.6,3.2424,-7.47627
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000008
+}
+PART
+{
+	part = ELE.LiftEngine_4200000013
+	partName = Part
+	pos = -9.6,3.2424,-7.47627
+	attPos = 0,0,0
+	attPos0 = -9.6,3.2424,-7.47627
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000009
+}
+PART
+{
+	part = ELE.LiftEngine_4200000014
+	partName = Part
+	pos = 13.9,3.1908,-10.3306
+	attPos = 0,0,0
+	attPos0 = 13.9,3.1908,-10.3306
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000008
+}
+PART
+{
+	part = ELE.LiftEngine_4200000015
+	partName = Part
+	pos = -13.9,3.1908,-10.3306
+	attPos = 0,0,0
+	attPos0 = -13.9,3.1908,-10.3306
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000009
+}
+PART
+{
+	part = ELE.LiftSponson_4200000016
+	partName = Part
+	pos = 4.5,1.6,-13.6
+	attPos = 0,0,0
+	attPos0 = 4.5,1.6,-13.6
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftGearMain_4200000018
+	link = ELE.LiftGearMain_4200000020
+	srfN = srfAttach,ELE.LiftHold_4200000004
+}
+PART
+{
+	part = ELE.LiftSponson_4200000017
+	partName = Part
+	pos = -4.5,1.6,-13.6
+	attPos = 0,0,0
+	attPos0 = -4.5,1.6,-13.6
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftGearMain_4200000019
+	link = ELE.LiftGearMain_4200000021
+	srfN = srfAttach,ELE.LiftHold_4200000004
+}
+PART
+{
+	part = ELE.LiftGearMain_4200000018
+	partName = Part
+	pos = 4.5,0.55,-12.1
+	attPos = 0,0,0
+	attPos0 = 4.5,0.55,-12.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftSponson_4200000016
+}
+PART
+{
+	part = ELE.LiftGearMain_4200000019
+	partName = Part
+	pos = -4.5,0.55,-12.1
+	attPos = 0,0,0
+	attPos0 = -4.5,0.55,-12.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftSponson_4200000017
+}
+PART
+{
+	part = ELE.LiftGearMain_4200000020
+	partName = Part
+	pos = 4.5,0.55,-15.1
+	attPos = 0,0,0
+	attPos0 = 4.5,0.55,-15.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftSponson_4200000016
+}
+PART
+{
+	part = ELE.LiftGearMain_4200000021
+	partName = Part
+	pos = -4.5,0.55,-15.1
+	attPos = 0,0,0
+	attPos0 = -4.5,0.55,-15.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftSponson_4200000017
+}
+PART
+{
+	part = ELE.LiftGearNose_4200000022
+	partName = Part
+	pos = 0,0.55,4.2
+	attPos = 0,0,0
+	attPos0 = 0,0.55,4.2
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftNose_4200000001
+}
+PART
+{
+	part = ELE.LiftBoom_4200000023
+	partName = Part
+	pos = 3.95,6.3,-23
+	attPos = 0,0,0
+	attPos0 = 3.95,6.3,-23
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftStab_4200000025
+	link = ELE.LiftFin_4200000027
+	srfN = srfAttach,ELE.LiftTail_4200000006
+}
+PART
+{
+	part = ELE.LiftBoom_4200000024
+	partName = Part
+	pos = -3.95,6.3,-23
+	attPos = 0,0,0
+	attPos0 = -3.95,6.3,-23
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.LiftStab_4200000026
+	link = ELE.LiftFin_4200000028
+	srfN = srfAttach,ELE.LiftTail_4200000006
+}
+PART
+{
+	part = ELE.LiftStab_4200000025
+	partName = Part
+	pos = 4.45,6.15,-30.2
+	attPos = 0,0,0
+	attPos0 = 4.45,6.15,-30.2
+	rot = 0.725495,0,0,0.688228
+	attRot = 0,0,0,1
+	attRot0 = 0.725495,0,0,0.688228
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftBoom_4200000023
+}
+PART
+{
+	part = ELE.LiftStab_4200000026
+	partName = Part
+	pos = -4.45,6.15,-30.2
+	attPos = 0,0,0
+	attPos0 = -4.45,6.15,-30.2
+	rot = 0,0.688228,0.725495,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.688228,0.725495,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftBoom_4200000024
+}
+PART
+{
+	part = ELE.LiftFin_4200000027
+	partName = Part
+	pos = 4.25,6.7,-28.4
+	attPos = 0,0,0
+	attPos0 = 4.25,6.7,-28.4
+	rot = 0.586218,0.395409,0.395409,0.586218
+	attRot = 0,0,0,1
+	attRot0 = 0.586218,0.395409,0.395409,0.586218
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftBoom_4200000023
+}
+PART
+{
+	part = ELE.LiftFin_4200000028
+	partName = Part
+	pos = -4.25,6.7,-28.4
+	attPos = 0,0,0
+	attPos0 = -4.25,6.7,-28.4
+	rot = 0.395409,0.586218,0.586218,0.395409
+	attRot = 0,0,0,1
+	attRot0 = 0.395409,0.586218,0.586218,0.395409
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftBoom_4200000024
+}
+PART
+{
+	part = ELE.OldKing_4250000001
+	partName = Part
+	pos = 6.6,3.49236,-9.6208
+	attPos = 0,0,0
+	attPos0 = 6.6,3.49236,-9.6208
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000008
+}
+PART
+{
+	part = ELE.OldKing_4250000002
+	partName = Part
+	pos = -6.6,3.49236,-9.6208
+	attPos = 0,0,0
+	attPos0 = -6.6,3.49236,-9.6208
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingIn_4200000009
+}
+PART
+{
+	part = ELE.Firebrand_4250000003
+	partName = Part
+	pos = 16.3,4.55174,-14.5497
+	attPos = 0,0,0
+	attPos0 = 16.3,4.55174,-14.5497
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingOut_4200000010
+}
+PART
+{
+	part = ELE.Firebrand_4250000004
+	partName = Part
+	pos = -16.3,4.55174,-14.5497
+	attPos = 0,0,0
+	attPos0 = -16.3,4.55174,-14.5497
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingOut_4200000011
+}
+PART
+{
+	part = ELE.Nightfall_4250000005
+	partName = Part
+	pos = 19.2,4.63526,-15.5043
+	attPos = 0,0,0
+	attPos0 = 19.2,4.63526,-15.5043
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingOut_4200000010
+}
+PART
+{
+	part = ELE.Nightfall_4250000006
+	partName = Part
+	pos = -19.2,4.63526,-15.5043
+	attPos = 0,0,0
+	attPos0 = -19.2,4.63526,-15.5043
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftWingOut_4200000011
+}
+PART
+{
+	part = missileController_4250000090
+	partName = Part
+	pos = 0,6.65,1
+	attPos = 0,0,0
+	attPos0 = 0,6.65,1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.LiftNose_4200000001
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+	}
+}

@@ -75,8 +75,8 @@ namespace BDArmory.Avionics
         {
             if (!Active || KillCam.Playing || !BDArmory.UI.BDArmorySetup.GAME_UI_ENABLED) return;
             var r = new Rect(Screen.width / 2f - 150, 80, 300, 24);
-            var btn = BDArmory.UI.BDArmorySetup.ButtonStyle; var sel = BDArmory.UI.BDArmorySetup.SelectedButtonStyle;
-            GUI.Box(r, "", BDArmory.UI.BDArmorySetup.BDGuiSkin.box);
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
+            GUI.Box(r, "", ELETheme.Skin.box);
             float w = (r.width - 8) / 7f, x = r.x + 4;
             for (int i = 0; i < Speeds.Length; i++) { if (GUI.Button(new Rect(x, r.y + 2, w - 2, 20), Names[i], i == Index && !Frozen ? sel : btn)) { Frozen = false; Set(i); } x += w; }
             if (GUI.Button(new Rect(x, r.y + 2, w - 2, 20), Frozen ? "▶" : "❚❚", Frozen ? sel : btn)) ToggleFreeze(); x += w;

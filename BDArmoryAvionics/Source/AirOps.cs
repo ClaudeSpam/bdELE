@@ -1,3 +1,4 @@
+using System.Linq;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -16,12 +17,12 @@ namespace BDArmory.Avionics
     {
         public string name;
         public CelestialBody body;
-        public double latA, lonA, latB, lonB;
+        public double latA, lonA, latB, lonB, lift;
 
-        public Vector3d A => body.GetWorldSurfacePosition(latA, lonA, body.TerrainAltitude(latA, lonA, true));
-        public Vector3d B => body.GetWorldSurfacePosition(latB, lonB, body.TerrainAltitude(latB, lonB, true));
-        public double Elevation => body.TerrainAltitude(latA, lonA, true);
-        public Runway Reversed => new() { name = name + " (rev)", body = body, latA = latB, lonA = lonB, latB = latA, lonB = lonA };
+        public Vector3d A => body.GetWorldSurfacePosition(latA, lonA, body.TerrainAltitude(latA, lonA, true) + lift);
+        public Vector3d B => body.GetWorldSurfacePosition(latB, lonB, body.TerrainAltitude(latB, lonB, true) + lift);
+        public double Elevation => body.TerrainAltitude(latA, lonA, true) + lift;
+        public Runway Reversed => new() { name = name + " (rev)", body = body, latA = latB, lonA = lonB, latB = latA, lonB = lonA, lift = lift };
     }
 
     public static class Runways
@@ -34,6 +35,8 @@ namespace BDArmory.Avionics
                 list.Add(new Runway { name = "KSC", body = body, latA = -0.0486, lonA = -74.7247, latB = -0.0502, lonB = -74.4910 });
             list.AddRange(FactionsScenario.RunwaysFor(body, team)); // faction bases (Kerbal Konstructs runways)
             list.AddRange(AirfieldsScenario.RunwaysFor(body, team)); // runways drawn in the Airfields window
+            foreach (var k in World.ELETowns.Strips(body)) if (!list.Any(q => q.name == k.name)) list.Add(k); // the towns' own airfields
+            foreach (var k in Airports.Learned(body)) if (!list.Any(q => q.name == k.name)) list.Add(k); // other Kerbal Konstructs runways, once seen
             if (team != null)
             {
                 var gps = BDATargetManager.GPSTargetList(team);

@@ -115,6 +115,19 @@ namespace BDArmory.Avionics
         const double JamK = 1.5e-10; // J/S = JamK * jam * R^2 / RCS for a jammer on the target: burn-through R = sqrt(RCS / (JamK * jam))
 
         static ulong Pair(uint a, uint b) => ((ulong)a << 32) | b;
+        /// <summary>Height used for lines of sight. A boat's centre lies at the waterline, where the sea itself would hide it, and a truck's a metre off the ground, far below its radar mast, so use the highest part.</summary>
+        static double EyeHeight(Vessel v)
+        {
+            if (!v.LandedOrSplashed || !v.loaded) return v.altitude;
+            double top = v.altitude; Vector3 up = (Vector3)v.mainBody.GetSurfaceNVector(v.latitude, v.longitude);
+            foreach (var p in v.parts)
+            {
+                if (p == null || p.collider == null) continue;
+                var b = p.collider.bounds; Vector3 e = b.extents;
+                top = Math.Max(top, FlightGlobals.getAltitudeAtPos(b.center) + Mathf.Abs(e.x * up.x) + Mathf.Abs(e.y * up.y) + Mathf.Abs(e.z * up.z));
+            }
+            return top;
+        }
         public static bool Masked(Vessel radar, Vessel target) => radar != null && target != null && Latest.masked.Contains(Pair(radar.persistentId, target.persistentId));
         public static bool Undetected(Vessel radar, Vessel target) => radar != null && target != null && Latest.undetected.Contains(Pair(radar.persistentId, target.persistentId));
         public static bool Deceived(Vessel radar, Vessel target) => radar != null && target != null && Latest.deceived.Contains(Pair(radar.persistentId, target.persistentId));
@@ -130,9 +143,9 @@ namespace BDArmory.Avionics
         void Update()
         {
             var body = FlightGlobals.currentMainBody;
-            TerrainGrid.Fill(body, 2); // at most ~2 x 1089 terrain samples per frame
+            if (Time.unscaledDeltaTime < .025f || Time.frameCount % 3 == 0) TerrainGrid.Fill(body, Time.unscaledDeltaTime > .025f ? 1 : 2); // at most ~2 x 1089 terrain samples per frame
             if (Time.time < nextSnap || busy || body == null) return;
-            nextSnap = Time.time + 0.2f;
+            nextSnap = Time.time + (FlightGlobals.VesselsLoaded.Count < 40 ? 0.2f : 0.6f);
             bodyRadius = body.Radius;
             string myTeam = BDArmorySetup.Instance?.ActiveWeaponManager?.Team?.Name;
             uint myId = FlightGlobals.ActiveVessel != null ? FlightGlobals.ActiveVessel.persistentId : 0;
@@ -140,7 +153,7 @@ namespace BDArmory.Avionics
             foreach (var v in FlightGlobals.VesselsLoaded)
             {
                 if (v == null || v.packed || v.vesselType == VesselType.Debris) continue;
-                var n = new Node { id = v.persistentId, lat = v.latitude, lon = v.longitude, alt = v.altitude, team = v.ActiveController().WM?.Team?.Name ?? "" };
+                var n = new Node { id = v.persistentId, lat = v.latitude, lon = v.longitude, alt = EyeHeight(v), team = v.ActiveController().WM?.Team?.Name ?? "" };
                 var ti = v.gameObject.GetComponent<TargetInfo>();
                 n.rcs = ti != null && ti.radarModifiedSignature > 0 ? ti.radarModifiedSignature : 10f;
                 var ecm = v.gameObject.GetComponent<VesselECMJInfo>();
@@ -283,20 +296,23 @@ namespace BDArmory.Avionics
             return res;
         }
 
-        /// <summary>Terrain between two points? Samples the straight line (with planet curvature) against the terrain grid.</summary>
+        /// <summary>Terrain between two points? Walks the straight line (with planet curvature) over the terrain grid, in long strides where the ground is far below.</summary>
         static bool Blocked(Vector3d pa, Vector3d pb, double R)
         {
             double dist = (pb - pa).magnitude;
             if (dist < 300) return false;
-            int steps = (int)Math.Min(400, Math.Max(16, dist / 200)); // one sample per ~200 m, up to 400
-            for (int i = 1; i < steps; i++)
+            // High above the ground the next hill that could reach the line is far off: ground steeper than 3 in 2 is not looked for.
+            double least = Math.Max(200, dist / 400), at = Math.Min(200, dist * .5); Vector3d dir = (pb - pa) / dist;
+            while (at < dist)
             {
-                Vector3d p = pa + (pb - pa) * ((double)i / steps);
+                Vector3d p = pa + dir * at;
                 double r = p.magnitude;
                 double lat = Math.Asin(p.y / r) * 180 / Math.PI, lon = Math.Atan2(p.z, p.x) * 180 / Math.PI;
                 float h = TerrainGrid.Height(lat, lon);
-                if (float.IsNaN(h)) continue; // tile still loading: assume clear
-                if (r - R < h + 5) return true;
+                if (float.IsNaN(h)) { at += least; continue; } // tile still loading: assume clear
+                // the 5 m the ground must be cleared by fades out towards both ends: a radar or target standing on flat ground is not hidden by that ground
+                double end = Math.Min(at, dist - at), clear = r - R - h - Math.Min(5, end / 400 - 3); if (clear < 0) return true;
+                at += Math.Max(least, clear / 1.5);
             }
             return false;
         }

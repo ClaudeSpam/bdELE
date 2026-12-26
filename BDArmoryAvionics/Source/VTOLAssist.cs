@@ -578,8 +578,8 @@ namespace BDArmory.Avionics
         {
             if (!available || vessel != FlightGlobals.ActiveVessel || !BDArmorySetup.GAME_UI_ENABLED || MapView.MapIsEnabled) return;
             var r = PanelRect;
-            GUI.Box(r, "", BDArmorySetup.BDGuiSkin.box);
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            GUI.Box(r, "", ELETheme.Skin.box);
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             string[] names = { "Hover", "Takeoff", "Land", "Go ▸", "Land ▸", "Cruise", "Train", "Off" };
             float bw = (r.width - 8) / names.Length;
             for (int i = 0; i < names.Length; i++)

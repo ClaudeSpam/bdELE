@@ -41,6 +41,7 @@ namespace BDArmory.Avionics
         public static Rect Draw(int id, Rect rect, GUI.WindowFunction func, string title, GUISkin skin)
         {
             titles[id] = title;
+            if (MfdWindows.Takes(id)) { MfdWindows.Offer(id, func, rect); lastRects.Remove(id); return rect; }   // up on a cockpit screen
             if (pending.TryGetValue(id, out var pos)) { rect.position = pos; pending.Remove(id); }
             if (Clean && HighLogic.LoadedSceneIsFlight) { lastRects.Remove(id); return rect; }
             bool isCollapsed = collapsed.Contains(id);
@@ -49,13 +50,15 @@ namespace BDArmory.Avionics
             var m = GUI.matrix;
             float s = BDArmorySettings.UI_SCALE_ACTUAL;
             if (s != 1) GUIUtility.ScaleAroundPivot(s * Vector2.one, draw.position);
+            var oldSkin = GUI.skin; GUI.skin = skin;   // scrollbars, sliders and fields inside match too
             draw = GUI.Window(id, draw, wid =>
             {
                 if (!isCollapsed) func(wid);
                 float bx = (isCollapsed ? draw.width : rect.width) - (isCollapsed ? 22 : 42);
-                if (GUI.Button(new Rect(bx, 2, 18, 18), isCollapsed ? "+" : "–", BDArmorySetup.CloseButtonStyle)) { if (isCollapsed) collapsed.Remove(wid); else collapsed.Add(wid); }
+                if (GUI.Button(new Rect(bx, 2, 18, 18), isCollapsed ? "+" : "–", ELETheme.Close)) { if (isCollapsed) collapsed.Remove(wid); else collapsed.Add(wid); }
                 if (isCollapsed) GUI.DragWindow();
             }, title, skin.window);
+            GUI.skin = oldSkin;
             GUI.matrix = m;
             BDAHooks.KeepOnScreen(ref draw);
             if (draw.position != before) draw.position = SnapTo(id, draw);

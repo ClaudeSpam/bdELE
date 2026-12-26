@@ -42,6 +42,16 @@ namespace BDArmory.Avionics
             if (my == null || team == null || team == my) ScreenMessages.PostScreenMessage($"<color=#7fe0ff>ATC: {text}</color>", 4f, ScreenMessageStyle.UPPER_LEFT);
         }
 
+        public static void Tell(Vessel v, string text) { if (On) Say(v, $"{Callsign(v)}, {text}"); }
+        /// <summary>Nobody about to land, rolling out or taking off.</summary>
+        public static bool RunwayFree(Vessel me, string runway, bool departing)
+        {
+            Prune(); string b = Runways.BaseName(runway);
+            foreach (var a in Arrivals) { if (a.runway != b || a.v == me) continue; var op = AirOps.OpFor(a.v); if (op != null && (op.phase == "flare" || op.phase == "rollout" || op.phase == "vacate" && a.v.srfSpeed > 0.3 || op.phase == "final" && op.finalDistance < 7000)) return false; }
+            foreach (var kv in departures) if (kv.Value.rw == b && kv.Key != me) return false; return true;
+        }
+        public static void Cleared(Vessel v, string runway) { departures[v] = (Runways.BaseName(runway), Time.time); if (On) Say(v, $"{Callsign(v)}, runway {Runways.BaseName(runway)}, line up, cleared for takeoff"); }
+
         static void Prune()
         {
             Arrivals.RemoveAll(a => a.v == null || !a.v.loaded || AirOps.OpFor(a.v)?.kind != AirOpKind.Landing);
@@ -173,13 +183,13 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show || !BDArmorySetup.GAME_UI_ENABLED) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "ATC", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "ATC", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             AirfieldsScenario.ATCEnabled = GUI.Toggle(new Rect(8, y, 120, 20), AirfieldsScenario.ATCEnabled, AirfieldsScenario.ATCEnabled ? "ATC active" : "ATC off", AirfieldsScenario.ATCEnabled ? sel : btn);
             if (GUI.Button(new Rect(132, y, 100, 20), "Airfields…", AirfieldsWindow.Show ? sel : btn)) AirfieldsWindow.Show = !AirfieldsWindow.Show;

@@ -35,7 +35,9 @@ namespace BDArmory.Avionics
         public static bool ShowRadar3D = false;
         public static bool ShowTargetList = false;
         public static bool ShowGPSManager = false;
-        public static Rect Radar3DRect = new(80, 120, 420, 470);
+        public static KeyCode KeyFightRadar = KeyCode.Minus, KeyFightTarget = KeyCode.Equals, KeyFightWeapon = KeyCode.Quote, KeyFightFire = KeyCode.Return;
+        public static bool WeaponBar = true; // shortcuts under BDArmory's weapon manager
+        public static Rect Radar3DRect = new(80, 120, 720, 540);
         public static Rect TargetListRect = new(520, 120, 560, 300);
         public static Rect GPSManagerRect = new(520, 440, 520, 320);
 
@@ -48,6 +50,7 @@ namespace BDArmory.Avionics
         public static bool Radar3DShowIRST = true;
         public static bool Radar3DShowTeam = true;
         public static bool Radar3DShowDebris = true;
+        public static bool Radar3DAuto = true, Radar3DAutoHeight = true, Radar3DPanel = true, Radar3DTrails = false, Radar3DPredict = true, Radar3DGroups = true, Radar3DIntercept = true;
 
         // Pilot AI formation keeping
         public static bool FormationAssist = true;
@@ -102,6 +105,12 @@ namespace BDArmory.Avionics
         public static bool MissileDLZ = true;
         public static bool ShowFeeds = false;
         public static int Difficulty = 1;               // PvE: 0 Recruit, 1 Regular, 2 Veteran, 3 Ace
+        public static bool Tactics = true;              // the tactician: AI aircraft break off to defend, sort targets, crank, disengage
+        public static bool BattleFX = true;             // smoke and fire from hit aircraft
+        public static bool MotorLights = true;          // missiles light their surroundings while the motor burns
+        public static int Accent = 0;                   // ELETheme accent colour
+        public static bool ThreatRing = true;           // threat ring round the screen centre
+        public static bool EventFeed = true;            // kill and event feed
         public static bool FCSAll = true;               // ELE flight control on every AI aircraft (not only craft with the part-menu toggle on)
         public static float TheatreSpawnKm = 150f;      // AI flights materialise inside this slant range (atmospheric craft only)
         public static bool RadarTerrainMask = true;     // ELE sensor engine: radars can't see through hills at any range
@@ -112,11 +121,16 @@ namespace BDArmory.Avionics
         public static bool EngineSmoke = true;          // ELE smoke / contrails on every engine
         public static float EngineSmokeAmount = 1f;              // weapon explosions drawn by the merged Volumetric Explosion FX
         public static int KillCamMode = 1;              // 0 off, 1 kills involving my craft, 2 any kill nearby
+        public static float KerbalSpeed = 2.5f;         // how much faster kerbals walk, run, climb and swim on EVA
         public static bool GEffects = true;             // grey-out / red-out / G-LOC for crewed craft
         public static bool CamShake = true;             // camera shake from G onset, hits and guns
         public static bool Callouts = true;             // PULL UP / STALL / BINGO etc. with tones
         public static bool Profiler = false;            // ELE performance profiler window
-        public static bool DynamicDamage = true;        // dents, scorch marks and bent parts from hits
+        public static bool SolidPlanes = true;          // a plane's structure is one physics body
+        public static bool CrowdStep = true;            // 25 physics steps a second when many merged craft are about
+        public static bool RigidJoints = true;          // parts do not flex against each other
+        public static bool Wrecks = true;               // a destroyed section stays as a burnt hulk that holds its neighbours
+        public static bool DynamicDamage = true;        // dents and bent parts from hits
         public static float DamageIntensity = 1f;
         public static bool VaporCones = true;           // transonic vapor cones + shock ring at Mach 1 (volumetric)
         public static bool Volumetric = true;           // real volumetric explosions / haze / shock (needs the ELE shader bundle)
@@ -132,8 +146,6 @@ namespace BDArmory.Avionics
         public static KeyCode KeyVTOLLand = KeyCode.Keypad9;    // VTOL assist: auto-land
 
         // Ejection seats
-        public static bool AutoEjectOnDestruction = true;
-        public static bool AutoEjectBeforeImpact = false; // removed feature: never ejects before ground impact
 
         // Threat warning
         public static bool ThreatBanner = true;
@@ -160,7 +172,12 @@ namespace BDArmory.Avionics
                 ShowRadar3D = GetBool(node, "ShowRadar3D", ShowRadar3D);
                 ShowTargetList = GetBool(node, "ShowTargetList", ShowTargetList);
                 ShowGPSManager = GetBool(node, "ShowGPSManager", ShowGPSManager);
-                Radar3DRect = GetRect(node, "Radar3DRect", Radar3DRect);
+                WeaponBar = GetBool(node, "WeaponBar", WeaponBar);
+                KeyFightRadar = GetKey(node, "KeyFightRadar", KeyFightRadar);
+                KeyFightTarget = GetKey(node, "KeyFightTarget", KeyFightTarget);
+                KeyFightWeapon = GetKey(node, "KeyFightWeapon", KeyFightWeapon);
+                KeyFightFire = GetKey(node, "KeyFightFire", KeyFightFire);
+                Radar3DRect = GetRect(node, "Radar3DWindow", Radar3DRect);
                 TargetListRect = GetRect(node, "TargetListRect", TargetListRect);
                 GPSManagerRect = GetRect(node, "GPSManagerRect", GPSManagerRect);
 
@@ -172,6 +189,13 @@ namespace BDArmory.Avionics
                 Radar3DShowIRST = GetBool(node, "Radar3DShowIRST", Radar3DShowIRST);
                 Radar3DShowTeam = GetBool(node, "Radar3DShowTeam", Radar3DShowTeam);
                 Radar3DShowDebris = GetBool(node, "Radar3DShowDebris", Radar3DShowDebris);
+                Radar3DAuto = GetBool(node, "Radar3DAuto", Radar3DAuto);
+                Radar3DAutoHeight = GetBool(node, "Radar3DAutoHeight", Radar3DAutoHeight);
+                Radar3DPanel = GetBool(node, "Radar3DPanel", Radar3DPanel);
+                Radar3DTrails = GetBool(node, "Radar3DTrails", Radar3DTrails);
+                Radar3DPredict = GetBool(node, "Radar3DPredict", Radar3DPredict);
+                Radar3DGroups = GetBool(node, "Radar3DGroups", Radar3DGroups);
+                Radar3DIntercept = GetBool(node, "Radar3DIntercept", Radar3DIntercept);
                 FormationAssist = GetBool(node, "FormationAssist", FormationAssist);
                 FormationMaxBank = Mathf.Clamp(GetFloat(node, "FormationMaxBank", FormationMaxBank), 5f, 60f);
                 TakeoffAssist = GetBool(node, "TakeoffAssist", TakeoffAssist);
@@ -208,7 +232,6 @@ namespace BDArmory.Avionics
                 KeyLockTarget = GetKey(node, "KeyLockTarget", KeyLockTarget);
                 KeySlewCamera = GetKey(node, "KeySlewCamera", KeySlewCamera);
                 KeyEject = GetKey(node, "KeyEject", KeyEject);
-                AutoEjectOnDestruction = GetBool(node, "AutoEjectOnDestruction", AutoEjectOnDestruction);
                 KeyCMProgram = GetKey(node, "KeyCMProgram", KeyCMProgram);
                 KeyLMStrike = GetKey(node, "KeyLMStrike", KeyLMStrike);
                 KeyLMManual = GetKey(node, "KeyLMManual", KeyLMManual);
@@ -227,7 +250,12 @@ namespace BDArmory.Avionics
                 Volumetric = GetBool(node, "Volumetric", Volumetric);
                 VaporCones = GetBool(node, "VaporCones", VaporCones);
                 DynamicDamage = GetBool(node, "DynamicDamage", DynamicDamage);
+                RigidJoints = GetBool(node, "RigidJoints", RigidJoints);
+                SolidPlanes = GetBool(node, "SolidPlanes", SolidPlanes);
+                CrowdStep = GetBool(node, "CrowdStep", CrowdStep);
+                Wrecks = GetBool(node, "Wrecks", Wrecks);
                 GEffects = GetBool(node, "GEffects", GEffects);
+                KerbalSpeed = GetFloat(node, "KerbalSpeed", KerbalSpeed);
                 UseVEFX = GetBool(node, "UseVEFX", UseVEFX);
                 StealthHud = GetBool(node, "StealthHud", StealthHud);
                 HudStrip = GetBool(node, "HudStrip", HudStrip);
@@ -240,6 +268,12 @@ namespace BDArmory.Avionics
                 if (float.TryParse(node.GetValue("DamageIntensity"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var di)) DamageIntensity = di;
                 RadarTerrainMask = GetBool(node, "RadarTerrainMask", RadarTerrainMask);
                 TheatreSpawnKm = Mathf.Clamp(GetFloat(node, "TheatreSpawnKm", TheatreSpawnKm), 20f, 200f);
+                Tactics = GetBool(node, "Tactics", Tactics);
+                BattleFX = GetBool(node, "BattleFX", BattleFX);
+                MotorLights = GetBool(node, "MotorLights", MotorLights);
+                Accent = Mathf.Clamp(GetInt(node, "Accent", Accent), 0, ELETheme.AccentNames.Length - 1);
+                ThreatRing = GetBool(node, "ThreatRing", ThreatRing);
+                EventFeed = GetBool(node, "EventFeed", EventFeed);
                 FCSAll = GetBool(node, "FCSAll", FCSAll);
                 Difficulty = Mathf.Clamp(GetInt(node, "Difficulty", Difficulty), 0, 3);
                 ExplosionSizeCurve = Mathf.Clamp(GetFloat(node, "ExplosionSizeCurve", ExplosionSizeCurve), 0.3f, 3f);
@@ -273,7 +307,12 @@ namespace BDArmory.Avionics
                 node.AddValue("ShowRadar3D", ShowRadar3D);
                 node.AddValue("ShowTargetList", ShowTargetList);
                 node.AddValue("ShowGPSManager", ShowGPSManager);
-                node.AddValue("Radar3DRect", RectToString(Radar3DRect));
+                node.AddValue("WeaponBar", WeaponBar);
+                node.AddValue("KeyFightRadar", KeyFightRadar);
+                node.AddValue("KeyFightTarget", KeyFightTarget);
+                node.AddValue("KeyFightWeapon", KeyFightWeapon);
+                node.AddValue("KeyFightFire", KeyFightFire);
+                node.AddValue("Radar3DWindow", RectToString(Radar3DRect));
                 node.AddValue("TargetListRect", RectToString(TargetListRect));
                 node.AddValue("GPSManagerRect", RectToString(GPSManagerRect));
 
@@ -285,6 +324,13 @@ namespace BDArmory.Avionics
                 node.AddValue("Radar3DShowIRST", Radar3DShowIRST);
                 node.AddValue("Radar3DShowTeam", Radar3DShowTeam);
                 node.AddValue("Radar3DShowDebris", Radar3DShowDebris);
+                node.AddValue("Radar3DAuto", Radar3DAuto);
+                node.AddValue("Radar3DAutoHeight", Radar3DAutoHeight);
+                node.AddValue("Radar3DPanel", Radar3DPanel);
+                node.AddValue("Radar3DTrails", Radar3DTrails);
+                node.AddValue("Radar3DPredict", Radar3DPredict);
+                node.AddValue("Radar3DGroups", Radar3DGroups);
+                node.AddValue("Radar3DIntercept", Radar3DIntercept);
                 node.AddValue("FormationAssist", FormationAssist);
                 node.AddValue("FormationMaxBank", FormationMaxBank);
                 node.AddValue("TakeoffAssist", TakeoffAssist);
@@ -321,7 +367,6 @@ namespace BDArmory.Avionics
                 node.AddValue("KeyLockTarget", KeyLockTarget.ToString());
                 node.AddValue("KeySlewCamera", KeySlewCamera.ToString());
                 node.AddValue("KeyEject", KeyEject.ToString());
-                node.AddValue("AutoEjectOnDestruction", AutoEjectOnDestruction);
                 node.AddValue("KeyCMProgram", KeyCMProgram.ToString());
                 node.AddValue("KeyLMStrike", KeyLMStrike.ToString());
                 node.AddValue("KeyLMManual", KeyLMManual.ToString());
@@ -340,7 +385,12 @@ namespace BDArmory.Avionics
                 node.AddValue("Volumetric", Volumetric);
                 node.AddValue("VaporCones", VaporCones);
                 node.AddValue("DynamicDamage", DynamicDamage);
+                node.AddValue("RigidJoints", RigidJoints);
+                node.AddValue("SolidPlanes", SolidPlanes);
+                node.AddValue("CrowdStep", CrowdStep);
+                node.AddValue("Wrecks", Wrecks);
                 node.AddValue("GEffects", GEffects);
+                node.AddValue("KerbalSpeed", KerbalSpeed);
                 node.AddValue("UseVEFX", UseVEFX);
                 node.AddValue("StealthHud", StealthHud);
                 node.AddValue("HudStrip", HudStrip);
@@ -354,6 +404,12 @@ namespace BDArmory.Avionics
                 node.AddValue("RadarTerrainMask", RadarTerrainMask);
                 node.AddValue("TheatreSpawnKm", TheatreSpawnKm);
                 node.AddValue("FCSAll", FCSAll);
+                node.AddValue("Tactics", Tactics);
+                node.AddValue("BattleFX", BattleFX);
+                node.AddValue("MotorLights", MotorLights);
+                node.AddValue("Accent", Accent);
+                node.AddValue("ThreatRing", ThreatRing);
+                node.AddValue("EventFeed", EventFeed);
                 node.AddValue("Difficulty", Difficulty);
                 node.AddValue("ExplosionSizeCurve", ExplosionSizeCurve);
                 node.AddValue("ExplosionSizeCap", ExplosionSizeCap);

@@ -130,12 +130,12 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!installed || !BDArmory.UI.BDArmorySetup.GAME_UI_ENABLED) return;
-            win = GUI.Window(GetInstanceID(), win, Draw, "ELE Profiler", BDArmory.UI.BDArmorySetup.BDGuiSkin.window);
+            win = GUI.Window(GetInstanceID(), win, Draw, "ELE Profiler", ELETheme.Skin.window);
         }
 
         void Draw(int id)
         {
-            var btn = BDArmory.UI.BDArmorySetup.ButtonStyle; var sel = BDArmory.UI.BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float fm = 0, fmax = 0; for (int k = 0; k < frames; k++) { fm += frameMs[k]; fmax = Mathf.Max(fmax, frameMs[k]); } fm /= Mathf.Max(1, frames);
             int parts = 0; foreach (var v in FlightGlobals.VesselsLoaded) parts += v.parts.Count;
             float y = 22;

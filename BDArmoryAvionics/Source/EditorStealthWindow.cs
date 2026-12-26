@@ -57,7 +57,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show || !HighLogic.LoadedSceneIsEditor) { return; }
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Stealth & EW analysis", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Stealth & EW analysis", ELETheme.Skin);
             EditorLogic.fetch?.Unlock("BDAStealthEditor");
         }
 
@@ -137,8 +137,8 @@ namespace BDArmory.Avionics
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; EditorLogic.fetch?.Unlock("BDAStealthEditor"); return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; EditorLogic.fetch?.Unlock("BDAStealthEditor"); return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
 

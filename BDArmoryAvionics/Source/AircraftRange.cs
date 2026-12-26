@@ -128,12 +128,12 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Aircraft range", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Aircraft range", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
             var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             var ship = EditorLogic.fetch != null ? EditorLogic.fetch.ship : null;

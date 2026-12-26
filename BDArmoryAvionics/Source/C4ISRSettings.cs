@@ -12,7 +12,8 @@ namespace BDArmory.Avionics
     public static class C4ISRSettings
     {
         // Command and control
-        public static bool GlobalC2 = true;            // whole team linked, no range limit
+        public static bool GlobalC2 = false;           // whole team linked, no range limit
+        public static bool AutoLink = true;             // connected craft share radars and locks by themselves
         public static LinkModel LinkModel = LinkModel.CommNet; // used when GlobalC2 is off
         public static float LOSLinkRangeKm = 150f;
         public static bool DataLinkMidcourse = true;   // radar missiles get target updates from any networked sensor
@@ -30,6 +31,8 @@ namespace BDArmory.Avionics
         public static bool ShootLookShoot = true;
         public static bool EngageMissiles = false;
         public static int Salvo = 2;
+        public static bool SmartSalvo = true;          // fewer missiles at easy targets, up to Salvo at hard ones
+        public static bool ARMDefence = true;          // sites shut their radar down when an anti-radiation missile comes for them
         public static EmconLevel Emcon = EmconLevel.B_CueOn;
         public static float WakeRingKm = 60f;
 
@@ -75,10 +78,14 @@ namespace BDArmory.Avionics
             IADSForAITeams = Get(n, nameof(IADSForAITeams), IADSForAITeams);
             IADSAutoAssign = Get(n, nameof(IADSAutoAssign), IADSAutoAssign);
             LaunchOnRemote = Get(n, nameof(LaunchOnRemote), LaunchOnRemote);
+            AutoLink = Get(n, nameof(AutoLink), AutoLink);
+            if (!n.HasValue(nameof(AutoLink))) GlobalC2 = false; // settings from before the CommNet link: move over to CommNet once
             DataLinkMidcourse = Get(n, nameof(DataLinkMidcourse), DataLinkMidcourse);
             ShootLookShoot = Get(n, nameof(ShootLookShoot), ShootLookShoot);
             EngageMissiles = Get(n, nameof(EngageMissiles), EngageMissiles);
             Salvo = Mathf.Clamp((int)Get(n, nameof(Salvo), (float)Salvo), 1, 8);
+            SmartSalvo = Get(n, nameof(SmartSalvo), SmartSalvo);
+            ARMDefence = Get(n, nameof(ARMDefence), ARMDefence);
             Emcon = GetEnum(n, nameof(Emcon), Emcon);
             WakeRingKm = Get(n, nameof(WakeRingKm), WakeRingKm);
             MapSource = GetEnum(n, nameof(MapSource), MapSource);
@@ -117,10 +124,13 @@ namespace BDArmory.Avionics
             n.AddValue(nameof(IADSForAITeams), IADSForAITeams);
             n.AddValue(nameof(IADSAutoAssign), IADSAutoAssign);
             n.AddValue(nameof(LaunchOnRemote), LaunchOnRemote);
+            n.AddValue(nameof(AutoLink), AutoLink);
             n.AddValue(nameof(DataLinkMidcourse), DataLinkMidcourse);
             n.AddValue(nameof(ShootLookShoot), ShootLookShoot);
             n.AddValue(nameof(EngageMissiles), EngageMissiles);
             n.AddValue(nameof(Salvo), Salvo);
+            n.AddValue(nameof(SmartSalvo), SmartSalvo);
+            n.AddValue(nameof(ARMDefence), ARMDefence);
             n.AddValue(nameof(Emcon), Emcon.ToString());
             n.AddValue(nameof(WakeRingKm), WakeRingKm);
             n.AddValue(nameof(MapSource), MapSource.ToString());

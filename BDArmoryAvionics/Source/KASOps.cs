@@ -378,8 +378,8 @@ namespace BDArmory.Avionics
             var ws = KASBridge.Winches(v);
             if (ws.Count == 0 || ModuleVTOLAssist.For(v) == null) return;
             var r = PanelRect;
-            GUI.Box(r, "", BDArmorySetup.BDGuiSkin.box);
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            GUI.Box(r, "", ELETheme.Skin.box);
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             Ops.TryGetValue(v, out var op);
             float bw = (r.width - 8) / 6;
             float x = r.x + 4;

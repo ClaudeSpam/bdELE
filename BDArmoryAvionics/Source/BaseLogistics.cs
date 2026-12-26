@@ -408,7 +408,7 @@ namespace BDArmory.Avionics
 
         public static void DrawBase(Rect r, Base b)
         {
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float x = r.x, y = r.y, w = r.width;
             var f = FactionsScenario.FactionByName(b.faction);
             var col = f != null ? f.colour : AvionicsDraw.Neutral;
@@ -468,7 +468,7 @@ namespace BDArmory.Avionics
             bool fragWarhead = __6 != null && __6.FindModuleImplementing<ModuleFragmentationWarhead>() != null;
             try { if (fragWarhead) Fragmentation.Detonate(__6, __0, __1, __7, __8); else Shrapnel.Detonate(__0, __1, __6, __7, __8, __10, __11, __4); }
             catch (Exception e) { Debug.LogWarning($"[BDArmoryAvionics]: shrapnel: {e.Message}"); }
-            try { BaseLogistics.Explosion(__0, __1, __8); } catch (Exception e) { Debug.LogWarning($"[BDArmoryAvionics]: base damage: {e.Message}"); }
+            try { BaseLogistics.Explosion(__0, __1, __8); World.ELETowns.Explosion(__0, __1); } catch (Exception e) { Debug.LogWarning($"[BDArmoryAvionics]: base damage: {e.Message}"); }
         }
     }
 }

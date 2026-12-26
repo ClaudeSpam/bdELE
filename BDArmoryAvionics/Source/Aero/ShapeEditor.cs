@@ -132,7 +132,7 @@ namespace BDArmory.Avionics
         void OtherTabBody(ref float yOut, float x, float w, float hw, float tw, ModuleELEShape.Section s)
         {
             float y = yOut;
-            var btn = BDArmorySetup.ButtonStyle; var on = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            var btn = ELETheme.Button; var on = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             var secs = Target.sections;
             void Head(string t) { AvionicsDraw.ColorLabel(new Rect(x, y, w, 14), t, AvionicsDraw.Header, AvionicsDraw.HudText); y += 16; }
             void Note(string t) { AvionicsDraw.ColorLabel(new Rect(x, y, w, 14), t, small, AvionicsDraw.ScopeText); y += 14; }
@@ -460,7 +460,7 @@ namespace BDArmory.Avionics
         {
             if (Target == null || Target.part == null) return;
             if (Event.current.type == EventType.Repaint) DrawHandles();
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Window, "ELE Shape editor", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Window, "ELE Shape editor", ELETheme.Skin);
         }
 
         static readonly Color Sel = new(1f, 0.75f, 0.2f), Other = new(0.6f, 0.85f, 1f, 0.6f), Sharp = new(1f, 0.35f, 0.3f), Axis = new(1f, 1f, 1f, 0.35f);
@@ -526,8 +526,8 @@ namespace BDArmory.Avionics
 
         void Window(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Close(); return; }
-            var btn = BDArmorySetup.ButtonStyle; var on = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Close(); return; }
+            var btn = ELETheme.Button; var on = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float x = 8, w = rect.width - 16, y = 24, hw = (w - 4) / 2, tw = (w - 8) / 3;
             var secs = Target.sections; sel = Mathf.Clamp(sel, 0, secs.Count - 1); var s = secs[sel];
 

@@ -1,0 +1,476 @@
+ship = ELE Umbra Bomber Armed
+version = 1.12.5
+description = Stealth flying-wing bomber, one pilot. G is the gear, U the lights, B the brakes and air brake, action group 1 the bay doors. Eight mounts in two bays. To refuel in the air, fly close behind a tanker with its boom down and press TAKE ON FUEL on the port on the back. Loaded with eight GPS guided bombs.
+type = SPH
+size = 28,3.2,13
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.UmbBody_4200000001
+	partName = Part
+	pos = 0,2.2,2.75
+	attPos = 0,0,0
+	attPos0 = 0,2.2,2.75
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.UmbWing_4200000002
+	link = ELE.UmbWing_4200000003
+	link = ELE.UmbGearR_4200000004
+	link = ELE.UmbGearL_4200000005
+	link = ELE.UmbGearN_4200000006
+	link = missileController_4200000007
+	link = bdPilotAI_4200000008
+	link = ELE.MerPort_4200000009
+	link = bahaJdamMk83_4200000500
+	link = bahaJdamMk83_4200000501
+	link = bahaJdamMk83_4200000502
+	link = bahaJdamMk83_4200000503
+	link = bahaJdamMk83_4200000504
+	link = bahaJdamMk83_4200000505
+	link = bahaJdamMk83_4200000506
+	link = bahaJdamMk83_4200000507
+	attN = mount1,bahaJdamMk83_4200000500
+	attN = mount2,bahaJdamMk83_4200000501
+	attN = mount3,bahaJdamMk83_4200000502
+	attN = mount4,bahaJdamMk83_4200000503
+	attN = mount5,bahaJdamMk83_4200000504
+	attN = mount6,bahaJdamMk83_4200000505
+	attN = mount7,bahaJdamMk83_4200000506
+	attN = mount8,bahaJdamMk83_4200000507
+}
+PART
+{
+	part = ELE.UmbWing_4200000002
+	partName = Part
+	pos = 4.6,1.9171,-1
+	attPos = 0,0,0
+	attPos0 = 4.6,1.9171,-1
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = ELE.UmbWing_4200000003
+	partName = Part
+	pos = -4.6,1.9171,-1
+	attPos = 0,0,0
+	attPos0 = -4.6,1.9171,-1
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,-1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = ELE.UmbGearR_4200000004
+	partName = Part
+	pos = 1.82,1.06,-1.4
+	attPos = 0,0,0
+	attPos0 = 1.82,1.06,-1.4
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = ELE.UmbGearL_4200000005
+	partName = Part
+	pos = -1.82,1.06,-1.4
+	attPos = 0,0,0
+	attPos0 = -1.82,1.06,-1.4
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = ELE.UmbGearN_4200000006
+	partName = Part
+	pos = 0,1.06,3.05
+	attPos = 0,0,0
+	attPos0 = 0,1.06,3.05
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = missileController_4200000007
+	partName = Part
+	pos = 0,1.93,4.6
+	attPos = 0,0,0
+	attPos0 = 0,1.93,4.6
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bdPilotAI_4200000008
+	partName = Part
+	pos = 0,1.93,4.3
+	attPos = 0,0,0
+	attPos0 = 0,1.93,4.3
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = ELE.MerPort_4200000009
+	partName = Part
+	pos = 0,2.4833,-1.75
+	attPos = 0,0,0
+	attPos0 = 0,2.4833,-1.75
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	moduleVariantName = Tanker
+	autostrutMode = Grandparent
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000500
+	partName = Part
+	pos = -0.89,1.7471,0.836521
+	attPos = 0,0,0
+	attPos0 = -0.89,1.7471,0.836521
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000501
+	partName = Part
+	pos = -0.37,1.7471,0.836521
+	attPos = 0,0,0
+	attPos0 = -0.37,1.7471,0.836521
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000502
+	partName = Part
+	pos = 0.37,1.7471,0.836521
+	attPos = 0,0,0
+	attPos0 = 0.37,1.7471,0.836521
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000503
+	partName = Part
+	pos = 0.89,1.7471,0.836521
+	attPos = 0,0,0
+	attPos0 = 0.89,1.7471,0.836521
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000504
+	partName = Part
+	pos = -0.89,1.7471,-1.70348
+	attPos = 0,0,0
+	attPos0 = -0.89,1.7471,-1.70348
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000505
+	partName = Part
+	pos = -0.37,1.7471,-1.70348
+	attPos = 0,0,0
+	attPos0 = -0.37,1.7471,-1.70348
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000506
+	partName = Part
+	pos = 0.37,1.7471,-1.70348
+	attPos = 0,0,0
+	attPos0 = 0.37,1.7471,-1.70348
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}
+PART
+{
+	part = bahaJdamMk83_4200000507
+	partName = Part
+	pos = 0.89,1.7471,-1.70348
+	attPos = 0,0,0
+	attPos0 = 0.89,1.7471,-1.70348
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.UmbBody_4200000001
+}

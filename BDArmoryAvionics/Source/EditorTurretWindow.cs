@@ -123,7 +123,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, SafeDraw, "IR turret tool", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, SafeDraw, "IR turret tool", ELETheme.Skin);
             if (Event.current.type == EventType.Repaint && sel < defs.Count && error == null)
                 try { Draw3D(defs[sel]); } catch (System.Exception e) { Fail(e); }
         }
@@ -132,9 +132,9 @@ namespace BDArmory.Avionics
         {
             if (error != null)
             {
-                if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; error = null; return; }
+                if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; error = null; return; }
                 AvionicsDraw.ColorLabel(new Rect(8, 24, rect.width - 16, 60), "The turret tool hit an error (details in KSP.log):\n" + error, AvionicsDraw.LabelSmall, AvionicsDraw.Hostile);
-                if (GUI.Button(new Rect(8, 90, 100, 20), "Retry", BDArmorySetup.ButtonStyle)) error = null;
+                if (GUI.Button(new Rect(8, 90, 100, 20), "Retry", ELETheme.Button)) error = null;
                 GUI.DragWindow(); return;
             }
             try { Draw(id); }
@@ -212,8 +212,8 @@ namespace BDArmory.Avionics
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var on = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var on = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float W = rect.width - 16, y = 24;
             if (!IRServo.Available) { AvionicsDraw.ColorLabel(new Rect(8, y, W, 40), "Infernal Robotics Next isn't installed.", AvionicsDraw.Label, AvionicsDraw.Unknown); GUI.DragWindow(); return; }
             if (defs.Count == 0)
@@ -402,7 +402,7 @@ namespace BDArmory.Avionics
 
         static bool Fold(ref float y, float w, string text, ref bool open)
         {
-            if (GUI.Button(new Rect(0, y, w, 20), (open ? "▼ " : "► ") + text, BDArmorySetup.ButtonStyle)) open = !open;
+            if (GUI.Button(new Rect(0, y, w, 20), (open ? "▼ " : "► ") + text, ELETheme.Button)) open = !open;
             y += 24;
             return open;
         }

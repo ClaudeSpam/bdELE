@@ -68,6 +68,7 @@ namespace BDArmory.Avionics
             float golden = Mathf.PI * (3f - Mathf.Sqrt(5f));
             float cosMin = Mathf.Cos(coneHalf * Mathf.Deg2Rad);
             Quaternion toAxis = Quaternion.FromToRotation(Vector3.up, axis);
+            var cut = new Dictionary<Part, List<RaycastHit>>();
             int hits = 0, holes = 0, streaks = 0; float damage = 0;
             var srcType = type == ExplosionSourceType.Other ? ExplosionSourceType.Missile : type;
             // All fragment rays go to Unity's physics job system in one batch (worker threads), first hit per ray.
@@ -117,9 +118,11 @@ namespace BDArmory.Avionics
                 float v = FragSpeed * Mathf.Exp(-bestD / (range * 0.8f));
                 float dmg = bestPart.AddBallisticDamage(FragMass, Caliber, 1f, 1.1f, 1f, v, srcType, true);
                 damage += dmg; hits++;
+                if (tnt >= 1f && v > FragSpeed * .4f) { if (!cut.TryGetValue(bestPart, out var l)) cut[bestPart] = l = new List<RaycastHit>(); l.Add(best); }
                 try { applyScore?.Invoke(null, new object[] { bestPart, sourceVessel, (double)bestD, dmg, "Shrapnel", srcType, true }); } catch { }
                 if (holes < MaxHoles) { try { BulletHitFX.CreateBulletHit(bestPart, best.point, best, best.normal, false, Caliber, 1f, team); holes++; } catch { } }
             }
+            foreach (var c in cut) { int k = Mathf.Min(8, Mathf.CeilToInt(c.Value.Count / 3f)); for (int i = 0; i < k; i++) { var h = c.Value[i * c.Value.Count / k]; DynamicDamage.Fragment(c.Key, h.point, -h.normal, tnt); } }
             if (hits > 0 || tnt >= 1f)
                 Debug.Log($"[BDArmoryAvionics]: shrapnel ({sourceVessel}, {tnt:F2} kg): {pattern}, {n} fragments to {range:F0} m: {hits} hits, {damage:F0} damage");
         }

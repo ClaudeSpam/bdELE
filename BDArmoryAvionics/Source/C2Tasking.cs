@@ -26,6 +26,7 @@ namespace BDArmory.Avionics
             public NetTrack track;
             public Vessel escortOf;
             public float issued;
+            public bool suspended;            // put aside by the tactician while the aircraft defends itself or fights
         }
 
         public static C2Tasking Instance;
@@ -167,6 +168,17 @@ namespace BDArmory.Avionics
             return new Vector3d(0, 0, 1500);
         }
 
+        /// <summary>Tell the AI again what its order was (after a fight).</summary>
+        public static void Reissue(Vessel v, Order o)
+        {
+            if (o.route.Count == 0) return; // escort: repositioned every second anyway
+            var p = o.route[Mathf.Clamp(o.routeIndex, 0, o.route.Count - 1)];
+            if (o.task == C2Task.Strike) AI(v)?.CommandAttack(p); else AI(v)?.CommandFlyTo(p);
+        }
+
+        /// <summary>Where this unit goes on RTB (AI sorties: the base they flew from, not the space centre).</summary>
+        public static void SetHome(Vessel v, Vector3d geo) { if (v != null) home[v] = geo; }
+
         // ---- Keeping orders going ----
 
         void FixedUpdate()
@@ -184,6 +196,7 @@ namespace BDArmory.Avionics
                 var v = kv.Key;
                 var o = kv.Value;
                 if (v == null || !v.loaded) { done.Add(v); continue; }
+                if (o.suspended) continue;
                 var ai = AI(v);
                 switch (o.task)
                 {

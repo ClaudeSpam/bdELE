@@ -6,6 +6,7 @@ using BDArmory.Extensions;
 using BDArmory.Radar;
 using BDArmory.Targeting;
 using BDArmory.UI;
+using BDArmory.Weapons.Missiles;
 
 namespace BDArmory.Avionics
 {
@@ -34,9 +35,12 @@ namespace BDArmory.Avionics
             public bool manual;            // assigned by the player; auto-assign leaves it alone
             public bool radarAllowed = true;
             public float originalSalvo = -1;
+            public float pk;               // expected kill probability of one missile against its target
+            public float silentUntil;      // radar off: an anti-radiation missile is coming for it
             public VesselRadarData linkedSensor; // the remote VRD we linked for launch-on-remote
             public bool LaunchingOnRemote => linkedSensor != null && assigned != null && !node.radarOn;
             public string State =>
+                Time.time < silentUntil ? "ARM - SILENT" :
                 assigned != null ? (LaunchingOnRemote ? $"LOR {assigned.Label}" : $"ENGAGE {assigned.Label}")
                 : node.radarOn ? "SEARCH" : "SILENT";
         }
@@ -181,28 +185,75 @@ namespace BDArmory.Avionics
                 if (!keep) s.assigned = null;
             }
 
-            var order = new List<NetTrack>(iads.threat.Keys);
-            order.Sort((a, b) => iads.threat[b].CompareTo(iads.threat[a]));
-            foreach (var t in order)
+            // Rate every free site against every open threat, then hand out the best pairs first. A site is so kept for
+            // the target it can actually kill, instead of being spent on whatever happened to top the threat list.
+            pairs.Clear();
+            foreach (var kv in iads.threat)
             {
+                var t = kv.Key;
                 if (AssignedTo(iads, t) != null) continue;
                 if (C4ISRSettings.ShootLookShoot && MissilesInFlight(iads, t) > 0) continue; // look before shooting again
-                // Pick the site that gets a missile there soonest.
-                Site best = null;
-                float bestTime = float.MaxValue;
                 foreach (var s in iads.sites.Values)
                 {
                     if (s.assigned != null || !s.node.connected || !s.node.IsShooter || s.node.wm == null || !s.node.wm.guardMode) continue;
                     if (!CanReach(s, t)) continue;
-                    float tti = TimeToIntercept(s, t);
-                    if (tti >= bestTime) continue;
-                    best = s;
-                    bestTime = tti;
+                    float tti = TimeToIntercept(s, t), pk = KillChance(s, t);
+                    // A poor shot at something still far away gets better by waiting. A threat about to arrive is always shot at.
+                    if (pk < MinPk && Range(s, t) > 0.35f * s.node.maxMissileRange) continue;
+                    float score = (float)(1f + kv.Value) * pk / (1f + tti / 30f);
+                    if (s.node.readyMissiles <= 2) score *= 0.6f; // nearly empty: leave the easy ones to others
+                    pairs.Add((score, tti, pk, s, t));
                 }
-                if (best == null) continue;
-                best.assigned = t;
-                best.manual = false;
-                iads.Log($"{best.node.Name} assigned {t.Label} ({t.Name}), {Range(best, t) / 1000f:F0} km, intercept in {bestTime:F0} s");
+            }
+            pairs.Sort((a, b) => b.score.CompareTo(a.score));
+            foreach (var (_, tti, pk, s, t) in pairs)
+            {
+                if (s.assigned != null || AssignedTo(iads, t) != null) continue;
+                s.assigned = t; s.manual = false; s.pk = pk;
+                iads.Log($"{s.node.Name} assigned {t.Label} ({t.Name}), {Range(s, t) / 1000f:F0} km, intercept in {tti:F0} s, Pk {pk:P0}");
+            }
+        }
+
+        const float MinPk = 0.3f;
+        static readonly List<(float score, float tti, float pk, Site s, NetTrack t)> pairs = new();
+
+        /// <summary>
+        /// Chance that one missile kills the track: energy left at intercept against how hard the target can dodge.
+        /// A planning number for choosing between shots, not a promise.
+        /// </summary>
+        public static float KillChance(Site s, NetTrack t)
+        {
+            float pk = 0.8f, frac = Range(s, t) / Mathf.Max(1000f, s.node.maxMissileRange);
+            pk *= 1f - 0.45f * Mathf.Clamp01(frac * frac);
+            var e = EstimateFor(s, t);
+            if (e.valid) pk *= Mathf.Clamp(e.arrivalSpeed / Mathf.Max(300f, 2f * t.velocity.magnitude), 0.3f, 1.1f);
+            if (t.isMissile) pk *= 0.6f;
+            return Mathf.Clamp(pk, 0.05f, 0.9f);
+        }
+
+        /// <summary>Missiles for a 90 % kill, no more than the salvo you allow.</summary>
+        static int SmartSalvo(Site s)
+        {
+            if (!C4ISRSettings.SmartSalvo || s.assigned == null || s.manual || s.pk <= 0) return C4ISRSettings.Salvo;
+            return Mathf.Clamp(Mathf.CeilToInt(Mathf.Log(0.1f) / Mathf.Log(1f - s.pk)), 1, Mathf.Max(1, C4ISRSettings.Salvo));
+        }
+
+        /// <summary>Radars being hunted: an enemy anti-radiation missile in flight, pointing at the site.</summary>
+        static void WatchForARMs(TeamIADS iads)
+        {
+            if (!C4ISRSettings.ARMDefence || BDATargetManager.FiredMissiles == null) return;
+            foreach (var w in BDATargetManager.FiredMissiles)
+            {
+                if (w is not MissileBase m || m == null || m.vessel == null || m.HasExploded || m.HasMissed) continue;
+                if (m.TargetingMode != MissileBase.TargetingModes.AntiRad || m.Team == null || !iads.team.IsEnemy(m.Team)) continue;
+                foreach (var s in iads.sites.Values)
+                {
+                    if (!s.node.radarOn && Time.time >= s.silentUntil) continue;
+                    Vector3 to = s.node.vessel.CoM - m.vessel.CoM; float d = to.magnitude, v = (float)m.vessel.srfSpeed;
+                    if (v < 50f || d > 40000f || Vector3.Angle(m.vessel.Velocity(), to) > 15f) continue;
+                    if (Time.time >= s.silentUntil) iads.Log($"{s.node.Name}: anti-radiation missile inbound ({d / 1000f:F0} km) - radar off");
+                    s.silentUntil = Mathf.Max(s.silentUntil, Time.time + Mathf.Clamp(d / v + 3f, 5f, 40f));
+                }
             }
         }
 
@@ -260,13 +311,14 @@ namespace BDArmory.Avionics
 
         static void Apply(TeamIADS iads, TeamNetwork net)
         {
+            WatchForARMs(iads);
             foreach (var s in iads.sites.Values)
             {
                 var wm = s.node.wm;
                 if (wm == null) continue;
 
                 if (s.originalSalvo < 0) s.originalSalvo = wm.maxMissilesOnTarget;
-                wm.maxMissilesOnTarget = C4ISRSettings.Salvo;
+                wm.maxMissilesOnTarget = SmartSalvo(s);
 
                 s.radarAllowed = SiteRadarAllowed(iads, net, s);
 
@@ -282,7 +334,7 @@ namespace BDArmory.Avionics
                     Unlink(s);
                     if (want != null && EnsureVRD(s.node) is VesselRadarData vrd)
                     {
-                        vrd.LinkVRD(want);
+                        if (!C4ISRSettings.AutoLink) vrd.LinkVRD(want); // otherwise already linked
                         s.linkedSensor = want;
                         iads.Log($"{s.node.Name} launch-on-remote via {want.vessel.GetName()}");
                     }
@@ -302,20 +354,30 @@ namespace BDArmory.Avionics
 
         static bool SiteRadarAllowed(TeamIADS iads, TeamNetwork net, Site s)
         {
+            if (Time.time < s.silentUntil) return false;
             switch (C4ISRSettings.Emcon)
             {
                 case EmconLevel.A_AllOn: return true;
                 case EmconLevel.D_Silent: return false;
                 case EmconLevel.C_EWROnly:
+                    if (Alone(net, s)) return true;
                     // Only if nobody else can guide the shot.
                     return s.assigned != null && (s.linkedSensor == null || !C4ISRSettings.LaunchOnRemote);
                 default: // B: cue on
-                    if (s.assigned != null) return true;
+                    if (s.assigned != null || Alone(net, s)) return true;
                     float ring = C4ISRSettings.WakeRingKm * 1000f;
                     foreach (var t in net.tracks.Values)
                         if (t.hostile && (t.position - s.node.vessel.CoM).sqrMagnitude < ring * ring) return true;
                     return false;
             }
+        }
+
+        /// <summary>No early-warning radar on the team to cue this site: it has to search for itself, or it would stay blind.</summary>
+        static bool Alone(TeamNetwork net, Site s)
+        {
+            foreach (var n in net.nodes)
+                if (n != null && n != s.node && n.vessel != null && (n.role == NodeRole.EWR || n.role == NodeRole.AEW)) return false;
+            return true;
         }
 
         static void EnforceRadars(NetNode n, bool allowed)
@@ -352,7 +414,7 @@ namespace BDArmory.Avionics
 
         static void Unlink(Site s)
         {
-            if (s.linkedSensor != null && s.node?.vrd != null && s.node.vrd.IsLinkedVRD(s.linkedSensor))
+            if (!C4ISRSettings.AutoLink && s.linkedSensor != null && s.node?.vrd != null && s.node.vrd.IsLinkedVRD(s.linkedSensor))
                 s.node.vrd.UnlinkExternalVRD(s.linkedSensor);
             s.linkedSensor = null;
         }

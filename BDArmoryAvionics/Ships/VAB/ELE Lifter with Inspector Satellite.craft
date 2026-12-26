@@ -1,0 +1,63 @@
+ship = ELE Lifter with Inspector Satellite
+version = 1.12.5
+description = Reports on craft in orbit around it, and holds its place 40 m beside one.
+type = VAB
+size = 10.7,26,10.7
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Probe
+PART
+{
+	part = ELE.SatLifter_4294000001
+	partName = Part
+	pos = 0,13.2,0
+	attPos = 0,0,0
+	attPos0 = 0,13.2,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SatScout_4294000015
+	attN = payload,ELE.SatScout_4294000015_0|4.56|0
+}
+PART
+{
+	part = ELE.SatScout_4294000015
+	partName = Part
+	pos = 0,18.46,0
+	attPos = 0,0,0
+	attPos0 = 0,18.46,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SatLifter_4294000001_0|-0.7|0
+}

@@ -26,14 +26,14 @@ namespace BDArmory.Avionics
 
         static void DrawControls(Rect img)
         {
-            var btn = BDArmorySetup.ButtonStyle;
+            var btn = ELETheme.Button;
             float y = img.yMax - 22;
             float x = img.x + img.width * 0.30f;
             // BDArmory starts a mouse slew on any click inside the image (before this overlay runs), so undo that for clicks on these buttons.
             var e = Event.current;
             if (e.type == EventType.MouseDown && new Rect(x, y, 240, 18).Contains(e.mousePosition))
                 BDAHooks.CancelCameraSlew();
-            if (GUI.Button(new Rect(x, y, 78, 18), $"FLIR {FLIRModes.ModeName}", FLIRModes.Active ? BDArmorySetup.SelectedButtonStyle : btn))
+            if (GUI.Button(new Rect(x, y, 78, 18), $"FLIR {FLIRModes.ModeName}", FLIRModes.Active ? ELETheme.Selected : btn))
                 AvionicsSettings.FLIRMode = (AvionicsSettings.FLIRMode + 1) % 5;
             x += 80;
             if (FLIRModes.Active)
@@ -42,10 +42,10 @@ namespace BDArmory.Avionics
                 x += 19;
                 if (GUI.Button(new Rect(x, y, 18, 18), "+", btn)) AvionicsSettings.FLIRContrast = Mathf.Min(2.5f, AvionicsSettings.FLIRContrast + 0.1f);
                 x += 20;
-                AvionicsSettings.FLIRHeatGlow = GUI.Toggle(new Rect(x, y, 38, 18), AvionicsSettings.FLIRHeatGlow, "HEAT", AvionicsSettings.FLIRHeatGlow ? BDArmorySetup.SelectedButtonStyle : btn);
+                AvionicsSettings.FLIRHeatGlow = GUI.Toggle(new Rect(x, y, 38, 18), AvionicsSettings.FLIRHeatGlow, "HEAT", AvionicsSettings.FLIRHeatGlow ? ELETheme.Selected : btn);
                 x += 40;
             }
-            AvionicsSettings.TGPHud = GUI.Toggle(new Rect(x, y, 34, 18), AvionicsSettings.TGPHud, "HUD", AvionicsSettings.TGPHud ? BDArmorySetup.SelectedButtonStyle : btn);
+            AvionicsSettings.TGPHud = GUI.Toggle(new Rect(x, y, 34, 18), AvionicsSettings.TGPHud, "HUD", AvionicsSettings.TGPHud ? ELETheme.Selected : btn);
         }
 
         static float CurrentFOV(ModuleTargetingCamera cam)

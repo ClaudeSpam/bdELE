@@ -161,6 +161,7 @@ namespace BDArmory.Avionics
                     {
                         var b = FactionsScenario.BaseAt(m.target); var me = Player;
                         if (b == null || me == null || !HighLogic.LoadedSceneIsFlight) break;
+                        if (Orbital.Constellation.Looked(b.site, m.issuedUT)) { Complete(m); break; }
                         var body = FlightGlobals.GetHomeBody();
                         Vector3d bp = body.GetWorldSurfacePosition(b.lat, b.lon, b.alt), up = (bp - body.position).normalized;
                         foreach (var v in FlightGlobals.Vessels)
@@ -209,7 +210,7 @@ namespace BDArmory.Avionics
         // ---- Theatre window tab ----
         public void Draw(Rect r)
         {
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float x = r.x, y = r.y, w = r.width;
             AvionicsDraw.ColorLabel(new Rect(x, y + 3, 80, 16), "Difficulty:", small, AvionicsDraw.HudText);
             for (int i = 0; i < PvE.Levels.Length; i++)

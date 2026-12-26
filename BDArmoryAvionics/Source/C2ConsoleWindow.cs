@@ -33,7 +33,7 @@ namespace BDArmory.Avionics
             var net = DataLinkNetwork.PlayerNetwork;
             float w = rect.width, h = rect.height;
 
-            if (GUI.Button(new Rect(w - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { C4ISRSettings.ShowConsole = false; return; }
+            if (GUI.Button(new Rect(w - 20, 2, 18, 18), " X", ELETheme.Close)) { C4ISRSettings.ShowConsole = false; return; }
 
             // Status bar
             var body = FlightGlobals.currentMainBody;
@@ -99,8 +99,8 @@ namespace BDArmory.Avionics
                     if (n.role != role) continue;
                     bool sel = C2UI.SelectedUnit == n.vessel;
                     string link = !n.connected ? "×" : n.path == LinkPath.Relay ? "≈" : "●";
-                    string task = n.role == NodeRole.SAM && IADSController.For(net.team)?.SiteFor(n.vessel) is IADSController.Site s ? s.State : C2Tasking.TaskString(n.vessel);
-                    if (GUI.Button(new Rect(2, y, r.width - 20, 19), $"{link} {Trim(n.Name, 16)}  {task}", sel ? BDArmorySetup.SelectedButtonStyle : BDArmorySetup.ButtonStyle))
+                    string task = n.role == NodeRole.SAM && IADSController.For(net.team)?.SiteFor(n.vessel) is IADSController.Site s ? s.State : Hub.Doing(n.vessel);
+                    if (GUI.Button(new Rect(2, y, r.width - 20, 19), $"{link} {Trim(n.Name, 16)}  {task}", sel ? ELETheme.Selected : ELETheme.Button))
                         C2UI.Select(n.vessel);
                     y += 20;
                 }
@@ -115,8 +115,8 @@ namespace BDArmory.Avionics
         static void DrawToolbar(Rect r, TeamNetwork net)
         {
             float x = r.x, bw = 78;
-            var btn = BDArmorySetup.ButtonStyle;
-            var sel = BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button;
+            var sel = ELETheme.Selected;
             var source = net != null ? C2Map.Effective(net.team) : MapSource.Grid;
             if (GUI.Button(new Rect(x, r.y, bw, 20), "Terrain", C4ISRSettings.MapLayer == C2MapLayer.Terrain ? sel : btn)) C4ISRSettings.MapLayer = C2MapLayer.Terrain; x += bw + 2;
             if (GUI.Button(new Rect(x, r.y, bw, 20), "Biome", C4ISRSettings.MapLayer == C2MapLayer.Biome ? sel : btn)) C4ISRSettings.MapLayer = C2MapLayer.Biome; x += bw + 2;

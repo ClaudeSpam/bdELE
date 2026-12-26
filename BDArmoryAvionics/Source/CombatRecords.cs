@@ -610,13 +610,13 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!HighLogic.LoadedSceneIsFlight || !BDArmorySetup.GAME_UI_ENABLED || !AfterActionWindow.Show) return;
-            AfterActionWindow.rect = AvionicsCore.DrawWindow(AfterActionWindow.WindowID, AfterActionWindow.rect, DrawAAR, "After-Action Report", BDArmorySetup.BDGuiSkin);
+            AfterActionWindow.rect = AvionicsCore.DrawWindow(AfterActionWindow.WindowID, AfterActionWindow.rect, DrawAAR, "After-Action Report", ELETheme.Skin);
         }
 
         void DrawAAR(int id)
         {
             var r = AfterActionWindow.rect;
-            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { AfterActionWindow.Show = false; return; }
+            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", ELETheme.Close)) { AfterActionWindow.Show = false; return; }
             var b = Live ?? AfterActionWindow.Report ?? (CombatOperators.Instance != null && CombatOperators.Instance.battles.Count > 0 ? CombatOperators.Instance.battles[0] : null);
             if (b == null) AvionicsDraw.ColorLabel(new Rect(8, 26, r.width - 16, 16), "No engagement yet. The log starts at the first hit.", AvionicsDraw.Label, AvionicsDraw.ScopeText);
             else BattleReportView.Draw(new Rect(8, 24, r.width - 16, r.height - 30), b, b == Live, ref scroll);

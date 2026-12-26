@@ -260,14 +260,14 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show || !BDArmorySetup.GAME_UI_ENABLED) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Airfields: runways and approaches", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Airfields: runways and approaches", ELETheme.Skin);
             DrawLabels();
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; mode = Mode.None; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; mode = Mode.None; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             if (List == null) { GUI.Label(new Rect(8, y, w, 20), "No save loaded"); GUI.DragWindow(); return; }
 

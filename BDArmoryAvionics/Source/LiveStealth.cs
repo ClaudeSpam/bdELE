@@ -115,7 +115,7 @@ namespace BDArmory.Avionics
         {
             if (!BDArmorySetup.GAME_UI_ENABLED || KillCam.Playing) return;
             if (AvionicsSettings.StealthHud && !MapView.MapIsEnabled && Event.current.type == EventType.Repaint) DrawHud();
-            if (Show) rect = AvionicsCore.DrawWindow(WindowID, rect, Window, "Live stealth", BDArmorySetup.BDGuiSkin);
+            if (Show) rect = AvionicsCore.DrawWindow(WindowID, rect, Window, "Live stealth", ELETheme.Skin);
         }
 
         void DrawHud()
@@ -138,11 +138,11 @@ namespace BDArmory.Avionics
 
         void Window(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
             var small = AvionicsDraw.LabelSmall; float w = rect.width - 16, y = 24;
             AvionicsDraw.ColorLabel(new Rect(8, y, w, 16), float.IsNaN(FrontRating) ? "Stealth rating: (aspected RCS off in BDArmory settings)" : $"Stealth rating now: {FrontRating:F1}   model {StealthRCS.ModeNames[AvionicsSettings.StealthModel]}", AvionicsDraw.Header, AvionicsDraw.HudText);
             y += 18;
-            AvionicsSettings.StealthHud = GUI.Toggle(new Rect(8, y, w, 18), AvionicsSettings.StealthHud, AvionicsSettings.StealthHud ? "HUD markers on radars: on" : "HUD markers on radars: off", AvionicsSettings.StealthHud ? BDArmorySetup.SelectedButtonStyle : BDArmorySetup.ButtonStyle);
+            AvionicsSettings.StealthHud = GUI.Toggle(new Rect(8, y, w, 18), AvionicsSettings.StealthHud, AvionicsSettings.StealthHud ? "HUD markers on radars: on" : "HUD markers on radars: off", AvionicsSettings.StealthHud ? ELETheme.Selected : ELETheme.Button);
             y += 22;
             if (Threats.Count == 0) { AvionicsDraw.ColorLabel(new Rect(8, y, w, 14), "No hostile radars loaded nearby.", small, AvionicsDraw.ScopeText); y += 16; }
             foreach (var t in Threats.Take(10))

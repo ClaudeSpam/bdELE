@@ -16,8 +16,12 @@ namespace BDArmory.Avionics
 
         float checkAt = -1;
 
-        void Start() => GameEvents.onVesselChange.Add(OnVesselChange);
-        void OnDestroy() => GameEvents.onVesselChange.Remove(OnVesselChange);
+        /// <summary>The flight scene is closing. KSP has just taken its camera off the craft; tying it on again now would destroy it together with the craft, and the next flight scene has no camera.</summary>
+        static bool leaving;
+
+        void Start() { leaving = false; GameEvents.onVesselChange.Add(OnVesselChange); GameEvents.onGameSceneLoadRequested.Add(Leave); }
+        void OnDestroy() { GameEvents.onVesselChange.Remove(OnVesselChange); GameEvents.onGameSceneLoadRequested.Remove(Leave); }
+        void Leave(GameScenes _) => leaving = true;
         void OnVesselChange(Vessel v) { Follow(); checkAt = Time.unscaledTime + 0.5f; }   // and once more after other mods have reacted
 
         void LateUpdate()
@@ -29,9 +33,12 @@ namespace BDArmory.Avionics
         /// <summary>Quietly make the camera follow the active craft (no-op when it already does).</summary>
         public static void Follow()
         {
-            if (KillCam.Playing || FPVDrone.Active) return;
+            if (leaving || KillCam.Playing || FPVDrone.Active) return;
             var fc = FlightCamera.fetch; var av = FlightGlobals.ActiveVessel;
             if (fc == null || av == null || av.packed) return;
+            // A destroyed craft stays the active one, but only as an empty ghost that keeps its speed. KSP leaves the camera at the
+            // wreck; tying it to the ghost dragged it underground at the speed of the crash (black screen).
+            if (av.state == Vessel.State.DEAD) { if (fc.vesselTarget == av) fc.SetTargetNone(); return; }
             try
             {
                 var hc = HullCam.Current;
@@ -89,7 +96,7 @@ namespace BDArmory.Avionics
                 {
                     fc.transform.parent = fc.GetPivot(); // back under KSP's camera pivot (HullCam re-parents it to a part)
                     fc.ActivateUpdate();
-                    fc.SetTargetVessel(av);
+                    if (av.state == Vessel.State.DEAD) fc.SetTargetNone(); else fc.SetTargetVessel(av);
                     fc.SetFoV(fc.fovDefault);
                     if (CameraManager.Instance != null) CameraManager.Instance.SetCameraFlight();
                 }

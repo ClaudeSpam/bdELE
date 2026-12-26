@@ -9,9 +9,17 @@ using BDArmory.Targeting;
 
 // KSP checks these names/versions at load time. BDArmory registers itself as "BDArmory" V1.0.0 (whatever its release number),
 // and the 000_Harmony package registers as "HarmonyKSP" V1.0.0.
+#if !ELE_ONE
+#if KSP_RETOOLED
+// KSP Retooled (1.13+) prefers this DLL over BDArmoryAvionics.dll; older KSP skips it because of the KSP dependency.
+[assembly: KSPAssemblyVariant("BDArmoryAvionics", 1, 0)]
+[assembly: KSPAssemblyDependency("KSP", 1, 13)]
+#else
 [assembly: KSPAssembly("BDArmoryAvionics", 1, 0)]
+#endif
 [assembly: KSPAssemblyDependency("BDArmory", 1, 0)]
 [assembly: KSPAssemblyDependency("HarmonyKSP", 1, 0)]
+#endif
 
 namespace BDArmory.Avionics
 {

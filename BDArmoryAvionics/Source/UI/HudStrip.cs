@@ -1,4 +1,3 @@
-using System.Linq;
 using UnityEngine;
 
 using BDArmory.Extensions;
@@ -8,44 +7,60 @@ namespace BDArmory.Avionics
 {
     /// <summary>
     /// The combat strip: one thin bar along the bottom of the screen (between the staging stack and the navball) with what
-    /// you need while flying: target and lock, how many radars see you, wingmen, fuel, G, network. Click an item to open its
-    /// full window. Replaces keeping those windows open.
+    /// you need while flying: target, weapon, radars that see you, wingmen, fuel, G, network. Click an item for its window.
+    /// Text is rebuilt four times a second; drawing it allocates nothing.
     /// </summary>
     [KSPAddon(KSPAddon.Startup.Flight, false)]
     public class HudStrip : MonoBehaviour
     {
-        GUIStyle cell, head;
-        float nextData; string tgt = "", seen = "", wing = "", fuel = "", g = "", net = "";
-        Color tgtC, seenC, fuelC, gC;
+        class Cell { public string head, text = ""; public Color c = ELETheme.Text; public float w, meter = -1; public System.Action click; }
+
+        static readonly Cell tgt = new() { head = "TGT", w = 2.3f, click = () => AvionicsSettings.ShowTargetList = !AvionicsSettings.ShowTargetList };
+        static readonly Cell wpn = new() { head = "WPN", w = 1.5f };
+        static readonly Cell rdr = new() { head = "RWR", w = 1.5f, click = () => LiveStealth.Show = !LiveStealth.Show };
+        static readonly Cell fuel = new() { head = "FUEL", w = 0.95f };
+        static readonly Cell g = new() { head = "G", w = 0.75f };
+        static readonly Cell wing = new() { head = "WING", w = 0.75f, click = Wingman.ToggleBar };
+        static readonly Cell net = new() { head = "NET", w = 1.2f, click = () => C4ISRSettings.ShowLink = !C4ISRSettings.ShowLink };
+        static readonly Cell[] cells = { tgt, wpn, rdr, fuel, g, wing, net };
+
+        /// <summary>Fuel left 0..1 of the active craft, -1 without tanks.</summary>
+        public static float Fuel = -1;
+        public static Color FuelColor => Fuel < 0 ? ELETheme.Muted : Fuel < 0.2f ? AvionicsDraw.Hostile : Fuel < 0.35f ? AvionicsDraw.Unknown : ELETheme.Text;
+        static readonly Color Orange = new(1f, 0.6f, 0.2f);
+        float nextData;
 
         void Update()
         {
-            if (!AvionicsSettings.HudStrip || Time.time < nextData) return;
+            if (Time.time < nextData) return;
             nextData = Time.time + 0.25f;
             var v = FlightGlobals.ActiveVessel; if (v == null) return;
 
-            var c = AvionicsContacts.Selected;
-            var wm = v.ActiveController().WM;
-            if (c != null) { float km = (c.position - (Vector3)v.CoM).magnitude / 1000f; tgt = $"TGT {Clip(c.name, 14)} {km:F1}km{(c.activeLock ? " LOCK" : c.radarLocked ? " trk" : "")}"; tgtC = c.activeLock ? AvionicsDraw.Hostile : AvionicsDraw.HudText; }
-            else if (wm != null && wm.currentTarget != null && wm.currentTarget.Vessel != null) { tgt = $"TGT {Clip(wm.currentTarget.Vessel.GetDisplayName(), 14)} (guard)"; tgtC = AvionicsDraw.HudText; }
-            else { tgt = "TGT none"; tgtC = AvionicsDraw.ScopeText; }
-
-            LiveStealth.Want();
-            int det = LiveStealth.Threats.Count(t => t.detected), lck = LiveStealth.Threats.Count(t => t.locked);
-            seen = LiveStealth.Threats.Count == 0 ? "RDR clear" : $"RDR {LiveStealth.Threats.Count} · seen {det}{(lck > 0 ? $" · LOCK {lck}" : "")}";
-            seenC = lck > 0 ? AvionicsDraw.Hostile : det > 0 ? new Color(1f, 0.6f, 0.2f) : AvionicsDraw.Friendly;
-
-            wing = Wingman.FlightCount > 0 ? $"WING {Wingman.FlightCount}" : "WING -";
-
             double f = 0, m = 0;
             foreach (var p in v.parts) foreach (PartResource r in p.Resources) if (r.resourceName == "LiquidFuel") { f += r.amount; m += r.maxAmount; }
-            float frac = m > 0 ? (float)(f / m) : 0;
-            fuel = m > 0 ? $"FUEL {frac * 100:F0}%" : "FUEL -"; fuelC = frac < 0.2f ? AvionicsDraw.Hostile : frac < 0.35f ? AvionicsDraw.Unknown : AvionicsDraw.HudText;
+            Fuel = m > 0 ? (float)(f / m) : -1;
+            if (!AvionicsSettings.HudStrip) return;
+            fuel.text = Fuel < 0 ? "-" : $"{Fuel * 100:F0}%"; fuel.c = FuelColor; fuel.meter = Fuel;
 
-            g = $"G {CockpitLife.Gz:F1}"; gC = Mathf.Abs(CockpitLife.Gz) > 7 ? AvionicsDraw.Hostile : AvionicsDraw.HudText;
+            var c = AvionicsContacts.Selected;
+            var wm = v.ActiveController().WM;
+            var auto = wm != null && wm.currentTarget != null ? wm.currentTarget.Vessel : null;
+            if (c != null) { tgt.text = $"{Clip(c.name, 14)}  {AvionicsDraw.FormatRange(c.range)}{(c.activeLock ? "  LOCK" : c.radarLocked ? "  TRK" : "")}"; tgt.c = c.activeLock ? AvionicsDraw.Hostile : ELETheme.Text; }
+            else if (auto != null) { tgt.text = $"{Clip(auto.GetDisplayName(), 14)}  {AvionicsDraw.FormatRange((auto.CoM - v.CoM).magnitude)}"; tgt.c = ELETheme.Text; }
+            else { tgt.text = "none"; tgt.c = ELETheme.Muted; }
 
+            if (wm == null) { wpn.text = "-"; wpn.c = ELETheme.Muted; }
+            else { wpn.text = Clip(wm.selectedWeaponString, 12) + (wm.guardMode ? "  GUARD" : ""); wpn.c = wm.selectedWeaponString == "None" ? ELETheme.Muted : ELETheme.Text; }
+
+            LiveStealth.Want();
+            int det = 0, lck = 0; foreach (var t in LiveStealth.Threats) { if (t.detected) det++; if (t.locked) lck++; }
+            rdr.text = LiveStealth.Threats.Count == 0 ? "clear" : lck > 0 ? $"can lock: {lck}" : det > 0 ? $"can see: {det}" : $"{LiveStealth.Threats.Count} unseen by";
+            rdr.c = lck > 0 ? AvionicsDraw.Hostile : det > 0 ? Orange : AvionicsDraw.Friendly;
+
+            wing.text = Wingman.FlightCount > 0 ? Wingman.FlightCount.ToString() : "-";
+            float gz = CockpitLife.Gz; g.text = $"{gz:F1}"; g.c = Mathf.Abs(gz) > 7 ? AvionicsDraw.Hostile : ELETheme.Text; g.meter = Mathf.Abs(gz) / 10f;
             var n = DataLinkNetwork.PlayerNetwork;
-            net = n == null ? "NET -" : $"NET {n.ConnectedCount}/{n.nodes.Count} · {n.tracks.Count} trk";
+            net.text = n == null ? "-" : $"{n.ConnectedCount}/{n.nodes.Count}  {n.tracks.Count} trk"; net.c = n == null ? ELETheme.Muted : ELETheme.Text;
         }
 
         static string Clip(string s, int n) => string.IsNullOrEmpty(s) ? "?" : s.Length > n ? s.Substring(0, n) : s;
@@ -53,32 +68,26 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!AvionicsSettings.HudStrip || !BDArmorySetup.GAME_UI_ENABLED || KillCam.Playing || MapView.MapIsEnabled || FlightGlobals.ActiveVessel == null) return;
-            cell ??= new GUIStyle(GUI.skin.label) { fontSize = 12, alignment = TextAnchor.MiddleCenter, clipping = TextClipping.Clip };
-            float x0 = 190, x1 = Screen.width * 0.42f, h = 20, y = Screen.height - h - 2;
+            var ev = Event.current.type;
+            if (ev == EventType.Layout) return;
+            float x0 = 190, x1 = Mathf.Max(x0 + 520, Screen.width * 0.42f), h = 32, y = Screen.height - h - 3;
             var bar = new Rect(x0, y, x1 - x0, h);
-            GUI.color = new Color(0, 0, 0, 0.5f); GUI.DrawTexture(bar, Texture2D.whiteTexture); GUI.color = Color.white;
-            // cells (relative widths), each opens its window
-            var items = new (string text, Color col, float w, System.Action click)[]
+            if (ev == EventType.Repaint) ELETheme.Card.Draw(bar, false, false, false, false);
+            float total = 0; foreach (var c in cells) total += c.w;
+            float x = x0;
+            foreach (var c in cells)
             {
-                (tgt, tgtC, 2.2f, () => AvionicsSettings.ShowTargetList = !AvionicsSettings.ShowTargetList),
-                (seen, seenC, 1.8f, () => LiveStealth.Show = !LiveStealth.Show),
-                (wing, AvionicsDraw.HudText, 0.8f, Wingman.ToggleBar),
-                (fuel, fuelC, 0.9f, null),
-                (g, gC, 0.6f, null),
-                (net, AvionicsDraw.ScopeText, 1.4f, () => C4ISRSettings.ShowLink = !C4ISRSettings.ShowLink),
-            };
-            float total = items.Sum(i => i.w), x = x0;
-            foreach (var (text, col, w, click) in items)
-            {
-                float cw = bar.width * w / total;
-                var r = new Rect(x, y, cw, h);
-                GUI.color = col;
-                if (click != null ? GUI.Button(r, text, cell) : false) click();
-                else if (click == null) GUI.Label(r, text, cell);
-                GUI.color = new Color(1, 1, 1, 0.15f); GUI.DrawTexture(new Rect(x + cw - 1, y + 3, 1, h - 6), Texture2D.whiteTexture);
-                x += cw;
+                float cw = bar.width * c.w / total; var r = new Rect(x, y, cw, h); x += cw;
+                if (c.click != null && GUI.Button(r, GUIContent.none, ELETheme.Row)) c.click();
+                if (ev != EventType.Repaint) continue;
+                ELETheme.Small.Draw(new Rect(r.x + 8, r.y + 2, cw - 10, 13), Head(c), false, false, false, false);
+                ELETheme.Label(new Rect(r.x + 8, r.y + 13, cw - 10, 15), c.text, ELETheme.Body, c.c);
+                if (c.meter >= 0) ELETheme.Meter(new Rect(r.x + 8, r.y + 28, cw - 18, 2), c.meter, c.c);
+                if (x < x1 - 2) ELETheme.Fill(new Rect(x - 1, y + 6, 1, h - 12), new Color(1, 1, 1, 0.09f));
             }
-            GUI.color = Color.white;
         }
+
+        static readonly System.Collections.Generic.Dictionary<string, GUIContent> heads = new();
+        static GUIContent Head(Cell c) { if (!heads.TryGetValue(c.head, out var g)) heads[c.head] = g = new GUIContent(c.head); return g; }
     }
 }

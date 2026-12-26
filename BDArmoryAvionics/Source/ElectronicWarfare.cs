@@ -282,13 +282,13 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!HighLogic.LoadedSceneIsFlight || !BDArmorySetup.GAME_UI_ENABLED || !AvionicsSettings.ShowEW) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Electronic Warfare", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Electronic Warfare", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { AvionicsSettings.ShowEW = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { AvionicsSettings.ShowEW = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = rect.width - 16, y = 24;
             var small = AvionicsDraw.LabelSmall;
 

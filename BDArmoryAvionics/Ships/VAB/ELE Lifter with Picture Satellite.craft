@@ -1,0 +1,63 @@
+ship = ELE Lifter with Picture Satellite
+version = 1.12.5
+description = A telescope that looks down. Sees craft and bases below it, by daylight only and close to straight down, so low orbits with a high tilt suit it.
+type = VAB
+size = 10.7,26,10.7
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Probe
+PART
+{
+	part = ELE.SatLifter_4294000001
+	partName = Part
+	pos = 0,13.2,0
+	attPos = 0,0,0
+	attPos0 = 0,13.2,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SatEye_4294000010
+	attN = payload,ELE.SatEye_4294000010_0|4.56|0
+}
+PART
+{
+	part = ELE.SatEye_4294000010
+	partName = Part
+	pos = 0,18.76,0
+	attPos = 0,0,0
+	attPos0 = 0,18.76,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SatLifter_4294000001_0|-1|0
+}

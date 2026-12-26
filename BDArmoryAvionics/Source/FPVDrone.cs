@@ -132,8 +132,8 @@ namespace BDArmory.Avionics
             var v = FlightGlobals.ActiveVessel;
             if (!BDArmorySetup.GAME_UI_ENABLED || MapView.MapIsEnabled || v == null || !Available(v)) return;
             var r = PanelRect;
-            GUI.Box(r, "", BDArmorySetup.BDGuiSkin.box);
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            GUI.Box(r, "", ELETheme.Skin.box);
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             if (GUI.Button(new Rect(r.x + 4, r.y + 3, 90, 20), Active ? "FPV ON" : "FPV", Active ? sel : btn)) { if (Active) Disengage("off"); else Engage(v); }
             if (Active && GUI.Button(new Rect(r.x + 98, r.y + 3, 80, 20), strike ? "STRIKING" : "STRIKE", strike ? sel : btn)) { if (strike) strike = false; else BeginStrike(); }
             if (!Active || drone == null) return;

@@ -16,7 +16,7 @@ namespace BDArmory.Avionics
     /// both with "page = CAM|WPN|ENG|RDR|SYS|C2|AP|HOME"; the two instances share state per screen.
     /// Buttons (globalButtons order): 0 UP, 1 DOWN, 2 ENTER, 3 ESC, 4 HOME, 5 RIGHT, 6 LEFT, 7 R9, 8 R10.
     /// </summary>
-    public class ELERPMPages : InternalModule
+    public partial class ELERPMPages : InternalModule
     {
         [KSPField] public string page = "HOME";
 
@@ -26,8 +26,42 @@ namespace BDArmory.Avionics
 
         const string G = "[#3cff60ff]", D = "[#1f8a35ff]", A = "[#ffc040ff]", R = "[#ff4a38ff]", W = "[#d8f0ffff]";
 
-        public void Configure(ConfigNode node) { if (node.HasValue("page")) page = node.GetValue("page"); }
-        public void PageActive(bool active, int pageNumber) { }
+        public void Configure(ConfigNode node) { if (node.HasValue("page")) page = node.GetValue("page"); if (node.HasValue("role")) role = node.GetValue("role"); }
+        public void PageActive(bool active, int pageNumber) { if (active) Open(); }
+
+        // ---------------- the touch pages, on this screen ----------------
+        static readonly Dictionary<int, MfdScreen> touch = new();
+        ConfigNode Setup { get { foreach (var n in GameDatabase.Instance.GetConfigNodes("PROP")) if (n.GetValue("name") == internalProp.propName) foreach (var m in n.GetNodes("MODULE")) if (m.GetValue("name") == "RasterPropMonitor") return m; return null; } }
+        public MfdScreen Touch
+        {
+            get
+            {
+                if (internalProp == null || MfdHost.Instance == null) return null; int id = internalProp.GetInstanceID(); if (touch.TryGetValue(id, out var s) && s.rt != null && s.Alive) return s;
+                var cfg = Setup; if (cfg == null) return null; var glass = internalProp.FindModelTransform(cfg.GetValue("screenTransform")); if (glass == null) return null; touch[id] = s = MfdHost.Add(internalProp, glass);
+                foreach (var p in cfg.GetNodes("PAGE"))
+                {   // Raster Prop Monitor ignores the key of the page that is already up; here it brings that page back
+                    var key = p.GetValue("button"); var h = p.GetNodes("PAGEHANDLER").FirstOrDefault(n => n.GetValue("name") == "ELERPMPages"); if (key == null || h == null || !InternalELEMfd.Known.TryGetValue(h.GetValue("page") ?? "", out var k)) continue;
+                    var t = internalProp.FindModelTransform(key); if (t != null) { var e = t.gameObject.AddComponent<MfdKeyEcho>(); e.press = () => s.pages.Go(k.g, k.t); }
+                }
+                return s;
+            }
+        }
+        /// <summary>Pages that are touch pages; the rest are drawn here.</summary>
+        bool Touched => InternalELEMfd.Known.ContainsKey(page);
+        void Open() { var s = Touch; if (s != null && InternalELEMfd.Known.TryGetValue(page, out var k)) { s.pages.Go(k.g, k.t); if (page == "STL") s.pages.Show("Stealth"); } }
+        void Strips(MfdScreen s)
+        {
+            s.shown = Time.unscaledTime; var p = s.pages; p.native = !Touched; var j = Me;
+            if (j != null) { p.top = string.Join(",", Enumerable.Range(0, 7).Select(i => { var k = Key(i); return (k.on ? "*" : "") + k.label; }).ToArray()); p.bottom = string.Join(",", j.pages.Select((x, i) => (x == page ? "*" : "") + j.names[i]).ToArray()); p.topKey = Soft; p.bottomKey = i => Turn(j.pages[i]); }
+            else if (page == "KEYS") { p.top = "FLY,GRAPH,TARGT,AUTO,SCOPE,ENGN,THRT"; p.bottom = "MAP,ORBIT,DOCK,DAMG,CREW,WEAPN,VIEW"; p.topKey = p.bottomKey = null; } else p.top = p.bottom = null;
+        }
+        /// <summary>Turns the screen to another of its pages, as its key would.</summary>
+        void Turn(string to)
+        {
+            var cfg = Setup; if (cfg == null) return; int at = Array.FindIndex(cfg.GetNodes("PAGE"), p => p.GetNodes("PAGEHANDLER").Any(h => h.GetValue("page") == to)); if (at < 0) return;
+            if (to == page) { Open(); return; } var m = internalProp.internalModules.FirstOrDefault(x => x.GetType().Name == "RasterPropMonitor"); if (m == null) return; const System.Reflection.BindingFlags F = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+            if (m.GetType().GetField("pages", F)?.GetValue(m) is System.Collections.IList l && at < l.Count) m.GetType().GetMethod("PageButtonClick", F)?.Invoke(m, new[] { l[at] });
+        }
 
         // ---------------- text ----------------
         public string ShowPage(int w, int h)
@@ -35,8 +69,9 @@ namespace BDArmory.Avionics
             try
             {
                 if (vessel == null) return "";
+                if (Touched && Touch != null) return "";
                 var sb = new StringBuilder();
-                switch (page)
+                if (Me == null || !RoleText(sb)) switch (page)
                 {
                     case "CAM": Cam(sb); break;
                     case "WPN": Wpn(sb); break;
@@ -46,11 +81,12 @@ namespace BDArmory.Avionics
                     case "C2": C2(sb); break;
                     case "AP": Ap(sb); break;
                     case "STL": Stl(sb); break;
+                    case "KEYS": Keys(sb); break;
                     default: Home(sb); break;
                 }
                 var st = S;
                 if (st.flash != null && Time.time < st.flashUntil) sb.Append($"\n{A}{st.flash}");
-                return sb.ToString();
+                return Me == null ? sb.ToString() : Framed(sb.ToString().Replace("R9/R10", "NEXT/PREV").Replace("R9", "NEXT").Replace("R10", "PREV"));
             }
             catch (Exception e) { return $"{R}ELE page error\n{e.Message}"; }
         }
@@ -64,6 +100,15 @@ namespace BDArmory.Avionics
             sb.Append($"{W}  R1 CAM   sensors / cameras\n  R2 WPN   weapons, rounds, guard\n  R3 ENG   engines, fuel, power\n  R4 RDR   contact scope\n");
             sb.Append($"  R5 SYS   damage, crew, heat\n  R6 C2    tracks, threats, EW\n  R7 AP    VTOL autopilot\n\n");
             sb.Append($"{D}  {vessel.vesselName}\n  {vessel.srfSpeed * 3.6:F0} km/h  {vessel.altitude:F0} m");
+        }
+
+        /// <summary>Front page for the ordinary RPM screens in stock pods: says what each key really does with ELE installed.</summary>
+        void Keys(StringBuilder sb)
+        {
+            sb.Append($"{W} FLY  GRAPH TARGT AUTO SCOPE ENGN THREAT\n\n\n{G}      ENHANCED LETHALITY EDITION\n{D}      --------------------------\n\n{W}  {vessel.vesselName}\n{D}  {vessel.srfSpeed:F0} m/s   {vessel.altitude:F0} m\n\n");
+            var wm = vessel.FindPartModuleImplementing<MissileFire>();
+            sb.Append(wm == null ? $"{D}  no weapon manager aboard\n\n" : $"{G}  WEAPON  {W}{(wm.selectedWeapon == null ? "none" : wm.selectedWeaponString)}\n{G}  GUARD   {(wm.guardMode ? A + "ON" : D + "off")}\n");
+            sb.Append($"\n{D}  keys along the top and bottom\n  open the page named beside them\n\n\n\n\n{W} MAP  ORBIT DOCK  DAMG CREW  WEAPN VIEW");
         }
 
         void Cam(StringBuilder sb)
@@ -114,7 +159,7 @@ namespace BDArmory.Avionics
             foreach (var r in vessel.FindPartModulesImplementing<ModuleHeliRotor>()) sb.Append($"{G}ROTOR {W}{r.status}\n");
             var ag = vessel.ActionGroups;
             sb.Append($"{D}----------------------------------------\n{W}BRK {(ag[KSPActionGroup.Brakes] ? A + "ON " : D + "off")}{W} LGT {(ag[KSPActionGroup.Light] ? A + "ON " : D + "off")}{W} SAS {(ag[KSPActionGroup.SAS] ? A + "ON " : D + "off")}{W} GEAR {(ag[KSPActionGroup.Gear] ? A + "DN" : D + "up")}\n");
-            sb.Append($"{D}ENT ENGINES  > REVERSE  < BRAKES  R9 GEAR");
+            sb.Append($"{D}ENT ENG  > REV  < BRAKES  NEXT GEAR");
         }
 
         void Res(StringBuilder sb, string label, string res)
@@ -149,7 +194,7 @@ namespace BDArmory.Avionics
             {
                 float f = 1; var hp = p.Modules.GetModule("HitpointTracker");
                 if (hp != null && hp.Fields.GetValue("Hitpoints") is float a && hp.Fields.GetValue("maxHitPoints") is float m && m > 0) f = a / m;
-                rows.Add((p.partInfo.title, f, (float)(p.temperature / p.maxTemp)));
+                rows.Add((p.partInfo.title.Replace("ELE Warhaul ", ""), f, (float)(p.temperature / p.maxTemp)));
             }
             var sorted = rows.OrderBy(x => x.hp).ThenByDescending(x => x.t).ToList();
             var st = S; st.scroll = Mathf.Clamp(st.scroll, 0, Mathf.Max(0, sorted.Count - 15));
@@ -210,6 +255,8 @@ namespace BDArmory.Avionics
         {
             try
             {
+                if (Touched && Touch is MfdScreen ts) { if (id >= 9) { if (id < 16 && Me != null) Soft(id - 9); } else ts.pages.Key(id); return; }
+                if (Me != null && RoleKey(id)) return;
                 var st = S;
                 switch (page)
                 {
@@ -278,6 +325,8 @@ namespace BDArmory.Avionics
             try
             {
                 if (vessel == null) return false;
+                var ts = Touch; if (ts != null) { Strips(ts); if (Touched) { Graphics.Blit(ts.rt, screen); return true; } }
+                if (Me != null) return RolePicture(screen);
                 if (page == "CAM")
                 {
                     var src = CamFeed.Sources(vessel); if (src.Count == 0) return false;
@@ -345,6 +394,9 @@ namespace BDArmory.Avionics
         }
     }
 
+    /// <summary>Tells a cockpit screen that one of its page keys was pressed.</summary>
+    public class MfdKeyEcho : MonoBehaviour { public Action press; void OnMouseDown() => press?.Invoke(); }
+
     /// <summary>Camera feeds from the vessel's HullCams and targeting cameras, rendered into a texture (shared by ELE screens).</summary>
     public static class CamFeed
     {
@@ -357,10 +409,11 @@ namespace BDArmory.Avionics
             foreach (var p in v.parts)
                 foreach (PartModule m in p.Modules)
                 {
+                    if (m is ModuleELETracks) list.Add(new Source { name = "Driver", t = p.transform, pos = new Vector3(0f, 3.3f, -.15f), fwd = Vector3.up, up = Vector3.back });
                     if (m.moduleName == "ModuleTargetingCamera")
                     {
                         var t = p.FindModelTransform(m.Fields.GetValue("cameraTransformName") as string ?? "camTransform");
-                        if (t != null) list.Add(new Source { name = p.partInfo.title, t = t, fwd = Vector3.forward, up = Vector3.up });
+                        if (t != null) list.Add(new Source { name = p.partInfo.title, t = t, pos = p.FindModuleImplementing<ModuleELETank>() != null ? new Vector3(0f, .22f, 0f) : Vector3.zero, fwd = Vector3.forward, up = Vector3.up });
                     }
                     else if (m.moduleName.StartsWith("MuMechModuleHullCamera"))
                     {
@@ -377,13 +430,13 @@ namespace BDArmory.Avionics
             return list;
         }
 
-        public static void Render(Source s, float fov, RenderTexture target)
+        public static void Render(Source s, float fov, RenderTexture target, float near = .3f)
         {
             if (cam == null)
             {
                 var go = new GameObject("ELE screen camera"); UnityEngine.Object.DontDestroyOnLoad(go); cam = go.AddComponent<Camera>(); cam.enabled = false;
                 cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = new Color(0.45f, 0.55f, 0.65f);
-                cam.nearClipPlane = 0.3f; cam.farClipPlane = 30000f;
+                cam.nearClipPlane = near; cam.farClipPlane = 30000f;
             }
             var fc = FlightCamera.fetch != null ? FlightCamera.fetch.mainCamera : null;
             cam.cullingMask = fc != null ? fc.cullingMask & ~(1 << 16) & ~(1 << 20) : (1 << 0) | (1 << 15) | (1 << 4);

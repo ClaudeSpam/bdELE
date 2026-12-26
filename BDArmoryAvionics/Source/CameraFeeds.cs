@@ -133,13 +133,13 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!AvionicsSettings.ShowFeeds || !BDArmorySetup.GAME_UI_ENABLED) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Camera feeds (OCISLY)", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Camera feeds (OCISLY)", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { AvionicsSettings.ShowFeeds = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { AvionicsSettings.ShowFeeds = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             if (!Ocisly.Available)
             {

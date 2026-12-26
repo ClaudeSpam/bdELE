@@ -30,15 +30,15 @@ namespace BDArmory.Avionics
         public static void Draw(int id)
         {
             var rect = AvionicsSettings.GPSManagerRect;
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle))
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close))
             {
                 AvionicsSettings.ShowGPSManager = false;
                 return;
             }
             var wm = AvionicsContacts.WM;
             var own = AvionicsContacts.Own;
-            var btn = BDArmorySetup.ButtonStyle;
-            var sel = BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button;
+            var sel = ELETheme.Selected;
             if (wm == null || own == null)
             {
                 AvionicsDraw.ColorLabel(new Rect(8, 30, rect.width - 16, 20), "No weapon manager on this vessel.", AvionicsDraw.Label, AvionicsDraw.ScopeText);
@@ -73,7 +73,7 @@ namespace BDArmory.Avionics
             y += 24;
             AvionicsDraw.ColorLabel(new Rect(8, y + 3, 80, 16), "Coordinates", AvionicsDraw.Label, AvionicsDraw.ScopeText);
             GUI.SetNextControlName("BDAAvPaste");
-            pasteText = GUI.TextField(new Rect(90, y, 220, 20), pasteText, 64, BDArmorySetup.BDGuiSkin.textField);
+            pasteText = GUI.TextField(new Rect(90, y, 220, 20), pasteText, 64, ELETheme.Skin.textField);
             if (GUI.Button(new Rect(312, y, 50, 20), "Paste", btn)) pasteText = GUIUtility.systemCopyBuffer ?? "";
             if (GUI.Button(new Rect(364, y, 50, 20), "Add", btn)) AddFromText(own);
             if (!string.IsNullOrEmpty(pasteError)) AvionicsDraw.ColorLabel(new Rect(420, y + 3, rect.width - 426, 16), pasteError, AvionicsDraw.Label, AvionicsDraw.Hostile);
@@ -104,14 +104,14 @@ namespace BDArmory.Avionics
                 if (editNameIndex == r.index)
                 {
                     GUI.SetNextControlName("BDAAvName");
-                    editText = GUI.TextField(new Rect(2, ry, 120, 20), editText, 12, BDArmorySetup.BDGuiSkin.textField);
+                    editText = GUI.TextField(new Rect(2, ry, 120, 20), editText, 12, ELETheme.Skin.textField);
                     if (Confirmed() || GUI.Button(new Rect(124, ry, 28, 20), "OK", btn)) { Rename(list, r.index, wm); editNameIndex = -1; }
                 }
                 else if (editGroupIndex == r.index)
                 {
                     AvionicsDraw.ColorLabel(new Rect(6, ry + 3, 120, 16), r.info.name, AvionicsDraw.Label, col);
                     GUI.SetNextControlName("BDAAvGroup");
-                    editText = GUI.TextField(new Rect(122, ry, 90, 20), editText, 16, BDArmorySetup.BDGuiSkin.textField);
+                    editText = GUI.TextField(new Rect(122, ry, 90, 20), editText, 16, ELETheme.Skin.textField);
                     if (Confirmed() || GUI.Button(new Rect(214, ry, 28, 20), "OK", btn))
                     {
                         AvionicsSettings.SetGPSGroup(r.info.gpsCoordinates, editText.Trim());

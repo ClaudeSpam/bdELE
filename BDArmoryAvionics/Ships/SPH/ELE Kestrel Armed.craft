@@ -1,0 +1,147 @@
+ship = ELE Kestrel Armed
+version = 1.12.5
+description = Single-seat stealth fighter. The whole plane is one part with weapons manager, AI pilot, radar, targeting camera and refuelling port built in. G is the gear, U the lights, B the brakes, action group 1 the bay doors, 2 the afterburners, 4 the flaps and slats. To refuel in the air, fly close behind a tanker with its boom down and press TAKE ON FUEL on the port behind the canopy. Weapons go on the four rails in the bay or under the wings. Loaded with four radar guided missiles inside.
+type = SPH
+size = 8.2,3.2,12.2
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.Kestrel_4200000001
+	partName = Part
+	pos = 0,1.28,-0.7
+	attPos = 0,0,0
+	attPos0 = 0,1.28,-0.7
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = bahaAim120_4200000500
+	link = bahaAim120_4200000501
+	link = bahaAim120_4200000502
+	link = bahaAim120_4200000503
+	attN = mount1,bahaAim120_4200000500
+	attN = mount2,bahaAim120_4200000501
+	attN = mount3,bahaAim120_4200000502
+	attN = mount4,bahaAim120_4200000503
+}
+PART
+{
+	part = bahaAim120_4200000500
+	partName = Part
+	pos = -0.4368,1.0632,-1.385
+	attPos = 0,0,0
+	attPos0 = -0.4368,1.0632,-1.385
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Kestrel_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000501
+	partName = Part
+	pos = -0.1482,1.0632,-1.385
+	attPos = 0,0,0
+	attPos0 = -0.1482,1.0632,-1.385
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Kestrel_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000502
+	partName = Part
+	pos = 0.1482,1.0632,-1.385
+	attPos = 0,0,0
+	attPos0 = 0.1482,1.0632,-1.385
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Kestrel_4200000001
+}
+PART
+{
+	part = bahaAim120_4200000503
+	partName = Part
+	pos = 0.4368,1.0632,-1.385
+	attPos = 0,0,0
+	attPos0 = 0.4368,1.0632,-1.385
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Kestrel_4200000001
+}

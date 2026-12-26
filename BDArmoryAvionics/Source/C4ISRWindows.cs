@@ -15,10 +15,10 @@ namespace BDArmory.Avionics
         public static void Draw(int id)
         {
             var r = C4ISRSettings.IADSRect;
-            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { C4ISRSettings.ShowIADS = false; return; }
+            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", ELETheme.Close)) { C4ISRSettings.ShowIADS = false; return; }
             var net = DataLinkNetwork.PlayerNetwork;
             var iads = net != null ? IADSController.For(net.team) : null;
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = r.width, h = r.height;
 
             int hostiles = 0;
@@ -134,7 +134,7 @@ namespace BDArmory.Avionics
 
         public static bool Toggle(float x, ref float y, float w, bool v, string text)
         {
-            v = GUI.Toggle(new Rect(x, y, w, 20), v, text, v ? BDArmorySetup.SelectedButtonStyle : BDArmorySetup.ButtonStyle);
+            v = GUI.Toggle(new Rect(x, y, w, 20), v, text, v ? ELETheme.Selected : ELETheme.Button);
             y += 22;
             return v;
         }
@@ -149,9 +149,9 @@ namespace BDArmory.Avionics
         public static void Draw(int id)
         {
             var r = C4ISRSettings.LinkRect;
-            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { C4ISRSettings.ShowLink = false; return; }
+            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", ELETheme.Close)) { C4ISRSettings.ShowLink = false; return; }
             var net = DataLinkNetwork.PlayerNetwork;
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = r.width, y = 22, bw = (w - 20) / 3;
             if (GUI.Button(new Rect(6, y, bw, 20), "Global C2", C4ISRSettings.GlobalC2 ? sel : btn)) C4ISRSettings.GlobalC2 = true;
             if (GUI.Button(new Rect(10 + bw, y, bw, 20), "CommNet", !C4ISRSettings.GlobalC2 && C4ISRSettings.LinkModel == LinkModel.CommNet ? sel : btn)) { C4ISRSettings.GlobalC2 = false; C4ISRSettings.LinkModel = LinkModel.CommNet; }
@@ -167,7 +167,7 @@ namespace BDArmory.Avionics
             int sensors = 0; float oldest = 0;
             foreach (var n in net.nodes) if (n.trackCount > 0) sensors++;
             foreach (var t in net.tracks.Values) oldest = Mathf.Max(oldest, Time.time - t.lastSeen);
-            AvionicsDraw.ColorLabel(new Rect(8, y, w - 16, 16), $"{net.ConnectedCount}/{net.nodes.Count} linked · {net.tracks.Count} tracks · {sensors} reporting sensors · oldest track {oldest:F1} s", AvionicsDraw.Label, C2UI.Accent);
+            AvionicsDraw.ColorLabel(new Rect(8, y, w - 16, 16), $"{net.ConnectedCount}/{net.nodes.Count} linked · {net.tracks.Count} tracks · {AutoDataLink.Links(net.Node(FlightGlobals.ActiveVessel)?.vrd)} radars shared with you · oldest track {oldest:F1} s{(net.Node(FlightGlobals.ActiveVessel)?.jammed == true ? " · LINK JAMMED" : "")}", AvionicsDraw.Label, C2UI.Accent);
             y += 20;
 
             float[] cols = [0, 170, 230, 330, 380, 430, 490];
@@ -200,8 +200,8 @@ namespace BDArmory.Avionics
         public static void Draw(int id)
         {
             var r = C4ISRSettings.SettingsRect;
-            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { C4ISRSettings.ShowSettings = false; AvionicsSettings.Save(); return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", ELETheme.Close)) { C4ISRSettings.ShowSettings = false; AvionicsSettings.Save(); return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = r.width - 30;
             scroll = GUI.BeginScrollView(new Rect(6, 22, r.width - 12, r.height - 30), scroll, new Rect(0, 0, w, 900));
             float x = 0, y = 0;
@@ -214,6 +214,7 @@ namespace BDArmory.Avionics
             y += 24;
             Slider(x, ref y, w, ref C4ISRSettings.LOSLinkRangeKm, 10, 1000, "Line-of-sight link range", "km");
             C4ISRSettings.RequireAntenna = IADSWindow.Toggle(x, ref y, w, C4ISRSettings.RequireAntenna, "CommNet: craft without a connection are cut off");
+            C4ISRSettings.AutoLink = IADSWindow.Toggle(x, ref y, w, C4ISRSettings.AutoLink, "Share radars automatically between linked craft");
             C4ISRSettings.DataLinkMidcourse = IADSWindow.Toggle(x, ref y, w, C4ISRSettings.DataLinkMidcourse, "Mid-course updates for radar missiles");
 
             Head(x, ref y, w, "TRACKS");

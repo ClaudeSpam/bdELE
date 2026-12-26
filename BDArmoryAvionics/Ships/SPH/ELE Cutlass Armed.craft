@@ -1,0 +1,203 @@
+ship = ELE Cutlass Armed
+version = 1.12.5
+description = Single-seat light fighter with one engine. The whole plane is one part with weapons manager, AI pilot, radar, targeting camera, gun and tanker port built in. G is the gear, U the lights, B the brakes, action group 1 the canopy, 2 the afterburner, 4 the flaps and slats. To refuel in the air, fly close behind a tanker with its boom down and press TAKE ON FUEL on the port behind the canopy. Weapons go on the stations at the wingtips, under the wings and under the belly. Loaded with two radar guided and four heat seeking missiles.
+type = SPH
+size = 8.2,4.5,12.5
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.Cutlass_4200070001
+	partName = Part
+	pos = 0,1.74,0
+	attPos = 0,0,0
+	attPos0 = 0,1.74,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = bahaAim9_4200070501
+	link = bahaAim9_4200070502
+	link = bahaAim9_4200070503
+	link = bahaAim9_4200070504
+	link = bahaAim120_4200070505
+	link = bahaAim120_4200070506
+	attN = pylon1,bahaAim9_4200070501
+	attN = pylon2,bahaAim9_4200070502
+	attN = pylon3,bahaAim9_4200070503
+	attN = pylon4,bahaAim9_4200070504
+	attN = pylon5,bahaAim120_4200070505
+	attN = pylon6,bahaAim120_4200070506
+}
+PART
+{
+	part = bahaAim9_4200070501
+	partName = Part
+	pos = 4.035,1.5941,-2.67
+	attPos = 0,0,0
+	attPos0 = 4.035,1.5941,-2.67
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}
+PART
+{
+	part = bahaAim9_4200070502
+	partName = Part
+	pos = -4.035,1.5941,-2.67
+	attPos = 0,0,0
+	attPos0 = -4.035,1.5941,-2.67
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}
+PART
+{
+	part = bahaAim9_4200070503
+	partName = Part
+	pos = 2.75,1.4441,-1.91
+	attPos = 0,0,0
+	attPos0 = 2.75,1.4441,-1.91
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}
+PART
+{
+	part = bahaAim9_4200070504
+	partName = Part
+	pos = -2.75,1.4441,-1.91
+	attPos = 0,0,0
+	attPos0 = -2.75,1.4441,-1.91
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}
+PART
+{
+	part = bahaAim120_4200070505
+	partName = Part
+	pos = 1.75,1.416,-0.975
+	attPos = 0,0,0
+	attPos0 = 1.75,1.416,-0.975
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}
+PART
+{
+	part = bahaAim120_4200070506
+	partName = Part
+	pos = -1.75,1.416,-0.975
+	attPos = 0,0,0
+	attPos0 = -1.75,1.416,-0.975
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Cutlass_4200070001
+}

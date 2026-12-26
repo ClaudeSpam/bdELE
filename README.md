@@ -69,6 +69,15 @@ The "support" Branch is for bug fixes in between releases
 
 Finally the "master" branch is the latest release and considered production
 
+## What is in this repository
+
+- `BDArmory/`: BDArmory with the changes ELE needs
+- `BDArmoryAvionics/`: ELE itself: source, parts, models, textures, craft
+- `Mods/`: ELE's separate mods (ships, silo, uniforms, Missile Foundry)
+- `Workshop/`: Blender files, build scripts, tests and work notes
+
+This is work in progress: some parts have not been tested in the game yet. See `Workshop/worklist/`.
+
 Licensing
 ========
 This mod for Kerbal Space Program was originally developed by Paolo Encarnacion (BahamutoD) and distributed under the license CC-BY-SA 2.0.

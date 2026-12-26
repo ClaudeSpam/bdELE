@@ -38,7 +38,10 @@ namespace BDArmory.Avionics
         public int escortOf;              // Escort: the strike flight it protects
         public bool Surface => mission == FlightMission.Convoy || mission == FlightMission.Naval;
         public bool Aircraft => !Surface && mission != FlightMission.Helo; // fixed-wing: spawn hold applies
+        public System.Action<Vessel, Vector3> made;   // everyday traffic (AirTraffic) takes the craft over itself
         public bool lowLevel;             // terrain-masked ingress
+        public bool hasVia;               // still has to fly round its dogleg point
+        public double viaLat, viaLon;
         public double holdUntilUT, onStationUntilUT; // package timing; CAP/AWACS time on station
         public string Callsign => $"{(mission == FlightMission.Intercept || mission == FlightMission.CAP ? "Hawk" : mission == FlightMission.SEAD ? "Weasel" : mission == FlightMission.Escort ? "Viper" : mission == FlightMission.AWACS ? "Magic" : mission == FlightMission.Convoy ? "Iron" : mission == FlightMission.Naval ? "Trident" : mission == FlightMission.Helo ? "Reaper" : "Hammer")} {id}";
 
@@ -51,6 +54,7 @@ namespace BDArmory.Avionics
             n.AddValue("pos", string.Join(",", Array.ConvertAll(new[] { lat, lon, alt, tLat, tLon }, d => d.ToString("R", ci))));
             n.AddValue("speed", speed.ToString("R", ci)); n.AddValue("targetBase", targetBase); n.AddValue("launchedUT", launchedUT.ToString("R", ci));
             n.AddValue("escortOf", escortOf); n.AddValue("lowLevel", lowLevel); n.AddValue("hold", holdUntilUT.ToString("R", ci)); n.AddValue("station", onStationUntilUT.ToString("R", ci));
+            if (hasVia) n.AddValue("via", viaLat.ToString("R", ci) + "," + viaLon.ToString("R", ci));
         }
 
         public static AirFlight Load(ConfigNode n)
@@ -64,6 +68,8 @@ namespace BDArmory.Avionics
             float.TryParse(n.GetValue("speed"), st, ci, out f.speed); double.TryParse(n.GetValue("launchedUT"), st, ci, out f.launchedUT);
             int.TryParse(n.GetValue("escortOf"), out f.escortOf); bool.TryParse(n.GetValue("lowLevel"), out f.lowLevel);
             double.TryParse(n.GetValue("hold"), st, ci, out f.holdUntilUT); double.TryParse(n.GetValue("station"), st, ci, out f.onStationUntilUT);
+            var via = (n.GetValue("via") ?? "").Split(',');
+            f.hasVia = via.Length == 2 && double.TryParse(via[0], st, ci, out f.viaLat) && double.TryParse(via[1], st, ci, out f.viaLon);
             return f;
         }
     }
@@ -74,6 +80,7 @@ namespace BDArmory.Avionics
         public string faction = "";
         public string aggression = "Normal"; // Passive, Defensive, Normal, Aggressive
         public double nextPlanUT = -1;
+        public readonly Dictionary<string, BaseIntel> intel = new(); // by site: what attacking it has cost
         public static readonly string[] Levels = ["Passive", "Defensive", "Normal", "Aggressive"];
         public double PlanHours => aggression == "Aggressive" ? 1 : aggression == "Normal" ? 3 : 6;
         public bool Strikes => aggression == "Normal" || aggression == "Aggressive";
@@ -174,20 +181,36 @@ namespace BDArmory.Avionics
             if (!cs.Strikes) return;
             if (BaseLogistics.AutoStock(f) > 0) Log($"{f.name}: bases stocked with aircraft from the craft files");
             if (SC.flights.Exists(x => x.faction == f.name && (x.mission == FlightMission.Strike || x.mission == FlightMission.SEAD) && x.state != FlightState.Done)) return; // one strike package at a time
-            Base from = null; InvItem item = null;
+            // Every base that can launch against every base worth hitting: take the best trade.
+            Base from = null, target = null; InvItem item = null; float bestScore = 0; string tooHot = null;
             foreach (var b in SC.bases)
             {
                 if (b.faction != f.name || b.status == BaseStatus.Destroyed || !b.RunwayOpen) continue;
                 var i = b.inventory.Find(x => (x.Can("Strike") || x.Can("SEAD")) && x.available > 0 && !string.IsNullOrEmpty(x.path));
-                if (i != null) { from = b; item = i; break; }
+                if (i == null) continue;
+                from ??= b;
+                bool canSead = PvE.Packages && b.inventory.Exists(x => x != i && x.role == "SEAD" && x.available > 0 && !string.IsNullOrEmpty(x.path));
+                foreach (var t in SC.bases)
+                {
+                    var o = FactionsScenario.FactionByName(t.faction);
+                    if (o == null || o == f || !f.BDTeam.IsEnemy(o.BDTeam) || t.status == BaseStatus.Destroyed) continue;
+                    if (TheatreIntel.ExpectedLoss(cs, t) > TheatreIntel.MaxLoss(cs) + (canSead ? 0.15f : 0f)) { tooHot = BaseLogistics.Name(t); continue; }
+                    float s = TheatreIntel.Score(cs, b, t);
+                    if (s > bestScore) { bestScore = s; from = b; item = i; target = t; }
+                }
             }
             if (from == null) { Log($"{f.name}: no strike aircraft ready (station Strike/SEAD/Multirole craft at an operational base with an open runway)"); return; }
-            var target = NearestEnemyBase(f, from);
-            if (target == null) return;
+            if (target == null)
+            {
+                if (tooHot != null) Log($"{f.name}: {tooHot} is too well defended for now - holding its strike aircraft back");
+                PlanSurface(f, cs);
+                return;
+            }
             double ut = Planetarium.GetUniversalTime();
             int sams = BaseDefense.Standing(target);
             bool hot = PvE.Heat(f.name) > 0.4f;
-            int n = Mathf.Min(PvE.MaxFlight + (hot ? 1 : 0), item.available);
+            int n = TheatreIntel.PackageSize(cs, target, Mathf.Min(PvE.MaxFlight + (hot ? 1 : 0), item.available));
+            int side = 0;
             // Package: SEAD goes in first against a defended target, the strike follows 5 minutes later with an escort.
             AirFlight sead = null;
             if (PvE.Packages && sams > 0)
@@ -197,11 +220,15 @@ namespace BDArmory.Avionics
                 {
                     sead = Launch(f, from, seadItem, Mathf.Min(2, seadItem.available), FlightMission.SEAD, target.lat, target.lon);
                     sead.targetBase = target.site; sead.lowLevel = PvE.LowLevel;
+                    TheatreIntel.Record(f.name, target.site, sead.count, 0);
+                    side = TheatreIntel.Route(f, sead, from, target, 0);
                     Log($"{f.name}: {sead.Callsign} ({sead.count}x {seadItem.craft}) SEAD against {BaseLogistics.Name(target)}'s {sams} SAM sites");
                 }
             }
             var fl = Launch(f, from, item, n, item.role == "SEAD" || (item.role == "Multirole" && UnityEngine.Random.value < 0.3f) ? FlightMission.SEAD : FlightMission.Strike, target.lat, target.lon);
             fl.targetBase = target.site;
+            TheatreIntel.Record(f.name, target.site, fl.count, 0);
+            TheatreIntel.Route(f, fl, from, target, side); // the other side of the SEAD flight's route
             if (sead != null) fl.holdUntilUT = ut + 300;
             if (PvE.LowLevel && sams > 0) { fl.lowLevel = true; fl.alt = Math.Max(target.alt + 300, 400); }
             Log($"{f.name}: {fl.Callsign} ({n}x {item.craft}) {(sead != null ? "follows in 5 min" : "launched")} from {BaseLogistics.Name(from)} to strike {BaseLogistics.Name(target)}{(fl.lowLevel ? " (low level, terrain masked)" : "")}");
@@ -309,13 +336,14 @@ namespace BDArmory.Avionics
                 if (b.faction != f.name || b.status == BaseStatus.Destroyed || !b.RunwayOpen) continue;
                 if (SC.flights.Exists(x => x.fromBase == b.site && x.mission == FlightMission.Intercept && x.state != FlightState.Done)) continue;
                 var bp = Body.GetWorldSurfacePosition(b.lat, b.lon, b.alt);
-                Vessel threat = null; double bd = PvE.ScrambleKm * 1000;
+                Vessel threat = null; double bd = PvE.ScrambleKm * 1000; int raiders = 0;
                 foreach (var v in FlightGlobals.VesselsLoaded)
                 {
                     if (v == null || v.LandedOrSplashed) continue;
                     var wm = v.ActiveController().WM;
                     if (wm == null || wm.Team == null || !f.BDTeam.IsEnemy(wm.Team)) continue;
                     double d = (v.CoMD - bp).magnitude;
+                    if (d < PvE.ScrambleKm * 1000) raiders++;
                     if (d < bd) { bd = d; threat = v; }
                 }
                 if (threat == null) continue;
@@ -324,7 +352,7 @@ namespace BDArmory.Avionics
                 var item = b.inventory.Find(x => x.role == "Fighter" && x.available > 0 && !string.IsNullOrEmpty(x.path))
                         ?? b.inventory.Find(x => x.Can("Fighter") && x.available > 0 && !string.IsNullOrEmpty(x.path));
                 if (item == null) continue;
-                int n = Mathf.Min(PvE.MaxFlight, item.available);
+                int n = Mathf.Min(Mathf.Min(PvE.MaxFlight, raiders + 1), item.available); // meet them with one more than they have
                 var fl = Launch(f, b, item, n, FlightMission.Intercept, threat.latitude, threat.longitude);
                 fl.targetVessel = threat.persistentId;
                 Log($"{f.name}: {fl.Callsign} ({n}x {item.craft}) scrambled from {BaseLogistics.Name(b)} against {threat.GetName()} ({bd / 1000:F0} km)");
@@ -380,13 +408,21 @@ namespace BDArmory.Avionics
             }
             // Interceptors chase their target if it's loaded.
             if (fl.state == FlightState.Outbound && fl.targetVessel != 0)
-                foreach (var v in FlightGlobals.VesselsLoaded) if (v != null && v.persistentId == fl.targetVessel) { fl.tLat = v.latitude; fl.tLon = v.longitude; }
+                foreach (var v in FlightGlobals.VesselsLoaded) if (v != null && v.persistentId == fl.targetVessel)
+                    {
+                        // Cut it off: aim for where it will be, not where it is.
+                        double lead = Math.Min(120, (v.CoMD - Position(fl)).magnitude / Math.Max(100, fl.speed));
+                        var ahead = v.CoMD + v.srf_velocity * lead;
+                        fl.tLat = Body.GetLatitude(ahead); fl.tLon = Body.GetLongitude(ahead);
+                    }
             var p = Position(fl);
-            var t = Body.GetWorldSurfacePosition(fl.tLat, fl.tLon, fl.alt);
+            bool via = fl.hasVia && fl.state == FlightState.Outbound;
+            var t = via ? Body.GetWorldSurfacePosition(fl.viaLat, fl.viaLon, fl.alt) : Body.GetWorldSurfacePosition(fl.tLat, fl.tLon, fl.alt);
             var d = t - p; double dist = d.magnitude, step = fl.speed * dt;
             Vector3d np = dist <= step ? t : p + d / dist * step;
             fl.lat = Body.GetLatitude(np); fl.lon = Body.GetLongitude(np);
             if (dist > step) return;
+            if (via) { fl.hasVia = false; return; } // round the corner, now for the target
 
             if (fl.state == FlightState.Outbound) Arrive(fl);
             else Recover(fl);
@@ -410,9 +446,8 @@ namespace BDArmory.Avionics
             if ((fl.mission == FlightMission.Strike || fl.mission == FlightMission.SEAD) && target != null)
             {
                 // Base defences: stationed fighters and the base's state decide how many get through.
-                int defenders = 0; foreach (var i in target.inventory) if (i.role == "Fighter") defenders += i.available;
                 int sams = BaseDefense.Standing(target);
-                float pLoss = Mathf.Clamp01(0.12f + 0.08f * Mathf.Min(defenders, 4) + 0.07f * Mathf.Min(sams, 4) + (target.status == BaseStatus.Operational ? 0.08f : 0f));
+                float pLoss = TheatreIntel.LossChance(target);
                 int lost = 0;
                 for (int i = 0; i < fl.alive; i++) if (UnityEngine.Random.value < pLoss) lost++;
                 int hit = fl.alive - lost;
@@ -453,6 +488,7 @@ namespace BDArmory.Avionics
         {
             if (n <= 0) return;
             fl.alive = Mathf.Max(0, fl.alive - n);
+            if (fl.mission == FlightMission.Strike || fl.mission == FlightMission.SEAD) TheatreIntel.Record(fl.faction, fl.targetBase, 0, n); // remembered next time
             PvE.AddHeat(fl.faction, 0.12f * n);
             var lf = FactionsScenario.FactionByName(fl.faction);
             if (lf != null && !lf.IsPlayer) MissionsScenario.EnemyLost(fl, n);
@@ -510,9 +546,11 @@ namespace BDArmory.Avionics
         // While a craft is being spawned: catch it the frame KSP starts its physics (goes off rails), not seconds later
         // when BDArmory's spawn routine finishes. Until then it would be falling with nobody at the controls.
         HashSet<uint> spawnBefore; Vector3 spawnDir; float spawnSpeed, spawnStart; bool spawnCaught;
+        /// <summary>Ours is made high in the air. A craft that appears on the ground at the same moment is somebody else's: a launch, a base, a new ship.</summary>
+        static bool High(Vessel v) { var b = v.mainBody; Vector3d at = v.transform.position; double la = b.GetLatitude(at), lo = b.GetLongitude(at); return b.GetAltitude(at) - System.Math.Max(0, b.TerrainAltitude(la, lo)) > 200; }
         void OnOffRails(Vessel nv)
         {
-            if (spawnBefore == null || spawnCaught || nv == null || spawnBefore.Contains(nv.persistentId) || nv.vesselType == VesselType.Debris || nv.isEVA) return;
+            if (spawnBefore == null || spawnCaught || nv == null || spawnBefore.Contains(nv.persistentId) || nv.vesselType == VesselType.Debris || nv.isEVA || !High(nv)) return;
             spawnCaught = true;
             Debug.Log($"[BDArmoryAvionics]: {nv.GetName()} off rails {Time.time - spawnStart:F2} s after spawn request - spawn hold attached");
             SpawnHold.Attach(nv, spawnDir, spawnSpeed, false);
@@ -586,7 +624,7 @@ namespace BDArmory.Avionics
                     if (spawnCaught) held = true;
                     if (!held)
                         foreach (var nv in FlightGlobals.VesselsLoaded)
-                            if (nv != null && !before.Contains(nv.persistentId) && nv.vesselType != VesselType.Debris && nv.parts.Count > 1)
+                            if (nv != null && !before.Contains(nv.persistentId) && nv.vesselType != VesselType.Debris && nv.parts.Count > 0 && !nv.isEVA && High(nv))
                             { SpawnHold.Attach(nv, dir, fl.speed, false); held = true; break; }
                     if (Time.time - tSpawn > 30f) break;
                     yield return null;
@@ -614,8 +652,10 @@ namespace BDArmory.Avionics
 
         static void Setup(Vessel v, AirFlight fl, Faction f, Vector3 dir)
         {
+            if (fl.made != null) { fl.made(v, dir); return; }
             v.vesselName = $"{fl.Callsign}-{fl.vessels.Count + 1} {fl.craft}";
             var wm = v.ActiveController().WM;
+            if (f != null) Nations.Dress(v, f);
             if (wm != null && f != null) { wm.SetTeam(f.BDTeam); if (!wm.guardMode) wm.ToggleGuardMode(); }
             var ai = v.ActiveController().PilotAI;
             if (ai != null && !ai.pilotEnabled) ai.ActivatePilot();
@@ -637,7 +677,7 @@ namespace BDArmory.Avionics
             else if (fl.mission == FlightMission.Convoy || fl.mission == FlightMission.Helo) { if (target != null) C2Tasking.MoveTo(v, new Vector3d(target.lat, target.lon, fl.mission == FlightMission.Helo ? target.alt + 150 : target.alt)); else C2Tasking.MoveTo(v, new Vector3d(fl.tLat, fl.tLon, fl.alt)); }
             else C2Tasking.MoveTo(v, new Vector3d(fl.tLat, fl.tLon, fl.alt));
             var home = FactionsScenario.BaseAt(fl.fromBase);
-            if (home != null) BaseLogistics.Track(v, home, fl.craft);
+            if (home != null) { BaseLogistics.Track(v, home, fl.craft); C2Tasking.SetHome(v, new Vector3d(home.lat, home.lon, home.alt + 1500)); }
             Debug.Log($"[BDArmoryAvionics]: {v.GetName()} materialised: team {f?.team}, guard {(wm != null && wm.guardMode)}, AI {(ai != null && ai.pilotEnabled)}");
         }
 

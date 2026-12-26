@@ -1,0 +1,63 @@
+ship = ELE Warhaul Battle Tank
+version = 1.12.5
+description = Crew of three, two parts. WASD drives, B brakes. GUN, then click or FIRE. Hatches open from the desk or the right-click menu.
+type = SPH
+size = 2.8,3.1,7.2
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Rover
+PART
+{
+	part = ELE.TankHull_4200000101
+	partName = Part
+	pos = 0,0.920,0
+	attPos = 0,0,0
+	attPos0 = 0,0.920,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.TankTurret_4200000102
+	attN = turret,ELE.TankTurret_4200000102
+}
+PART
+{
+	part = ELE.TankTurret_4200000102
+	partName = Part
+	pos = 0,1.320,-0.55
+	attPos = 0,0,0
+	attPos0 = 0,1.320,-0.55
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.TankHull_4200000101
+}

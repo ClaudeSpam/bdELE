@@ -1,0 +1,203 @@
+ship = ELE Talon Armed
+version = 1.12.5
+description = Two-seat twin-engine fighter: pilot in front, weapons officer behind. The whole plane is one part with weapons manager, AI pilot, radar, targeting camera, gun and tanker port built in. G is the gear, U the lights, B the brakes, action group 1 the canopy, 2 the afterburners, 3 the nose with the radar behind it, 4 the flaps and slats. To refuel in the air, fly close behind a tanker with its boom down and press TAKE ON FUEL on the port behind the canopy. Weapons go on the stations at the wingtips, under the wings and under the body. Loaded with four radar guided and two heat seeking missiles.
+type = SPH
+size = 9.0,4.3,12.6
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Plane
+PART
+{
+	part = ELE.Talon_4200060001
+	partName = Part
+	pos = 0,1.74,0
+	attPos = 0,0,0
+	attPos0 = 0,1.74,0
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = bahaAim9_4200060501
+	link = bahaAim9_4200060502
+	link = bahaAim120_4200060503
+	link = bahaAim120_4200060504
+	link = bahaAim120_4200060505
+	link = bahaAim120_4200060506
+	attN = pylon1,bahaAim9_4200060501
+	attN = pylon2,bahaAim9_4200060502
+	attN = pylon7,bahaAim120_4200060503
+	attN = pylon8,bahaAim120_4200060504
+	attN = pylon5,bahaAim120_4200060505
+	attN = pylon6,bahaAim120_4200060506
+}
+PART
+{
+	part = bahaAim9_4200060501
+	partName = Part
+	pos = 4.445,1.7141,-2.05
+	attPos = 0,0,0
+	attPos0 = 4.445,1.7141,-2.05
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}
+PART
+{
+	part = bahaAim9_4200060502
+	partName = Part
+	pos = -4.445,1.7141,-2.05
+	attPos = 0,0,0
+	attPos0 = -4.445,1.7141,-2.05
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}
+PART
+{
+	part = bahaAim120_4200060503
+	partName = Part
+	pos = 0.58,0.694609,1.225
+	attPos = 0,0,0
+	attPos0 = 0.58,0.694609,1.225
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}
+PART
+{
+	part = bahaAim120_4200060504
+	partName = Part
+	pos = -0.58,0.694609,1.225
+	attPos = 0,0,0
+	attPos0 = -0.58,0.694609,1.225
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}
+PART
+{
+	part = bahaAim120_4200060505
+	partName = Part
+	pos = 2.15,1.426,-0.845
+	attPos = 0,0,0
+	attPos0 = 2.15,1.426,-0.845
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}
+PART
+{
+	part = bahaAim120_4200060506
+	partName = Part
+	pos = -2.15,1.426,-0.845
+	attPos = 0,0,0
+	attPos0 = -2.15,1.426,-0.845
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.Talon_4200060001
+}

@@ -85,9 +85,11 @@ namespace BDArmory.Avionics
 
         // ---- Ejection report ----
 
-        public static void ReportEjection(Vessel eva, ProtoCrewMember crew, BDTeam team, string aircraft)
+        static readonly Dictionary<string, uint> left = new(); // the craft each one ejected from: it doesn't pick them straight up again
+        public static void ReportEjection(Vessel eva, ProtoCrewMember crew, BDTeam team, string aircraft, uint from = 0)
         {
             if (Instance == null || eva == null || crew == null) return;
+            left[crew.name] = from;
             if (team == null) return; // not a combat craft
             Instance.survivors.RemoveAll(x => x.kerbal == crew.name && !x.Active);
             var old = Find(crew.name); if (old != null) RemoveGPS(old);
@@ -266,6 +268,7 @@ namespace BDArmory.Avionics
             foreach (var v in FlightGlobals.VesselsLoaded)
             {
                 if (v == null || v.isEVA || v.packed || KASOps.Ops.ContainsKey(v)) continue; // mid-hoist: the winch brings them up
+                if (left.TryGetValue(s.kerbal, out var from) && from == v.persistentId) continue;
                 var wm = v.ActiveController().WM;
                 if (wm == null || wm.Team == null || wm.Team.Name != s.team) continue;
                 if ((v.CoMD - eva.CoMD).magnitude > 60 || v.srfSpeed > 8 || (!v.LandedOrSplashed && v.radarAltitude > 20)) continue;

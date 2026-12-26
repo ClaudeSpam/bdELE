@@ -130,14 +130,14 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!show || !HighLogic.LoadedSceneIsEditor) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "C4ISR craft setup", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "C4ISR craft setup", ELETheme.Skin);
             EditorLogic.fetch?.Unlock("BDAC4ISREditor");   // (the ELE editor lock guard handles mouse-over now)
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { show = false; button?.SetFalse(false); EditorLogic.fetch?.Unlock("BDAC4ISREditor"); return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { show = false; button?.SetFalse(false); EditorLogic.fetch?.Unlock("BDAC4ISREditor"); return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = rect.width - 34;
             scroll = GUI.BeginScrollView(new Rect(6, 22, rect.width - 12, rect.height - 28), scroll, new Rect(0, 0, w, 1200));
             float y = 0;

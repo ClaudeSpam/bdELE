@@ -43,7 +43,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show || !BDArmorySetup.GAME_UI_ENABLED) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Explosion FX test", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Explosion FX test", ELETheme.Skin);
         }
 
         /// <summary>Where the camera looks: the ground it points at (within 3 km), else 400 m ahead in the air.</summary>
@@ -70,8 +70,8 @@ namespace BDArmory.Avionics
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var small = AvionicsDraw.LabelSmall;
             float w = rect.width - 16, y = 24;
             AvionicsDraw.ColorLabel(new Rect(8, y, w, 28), "Point the camera at the ground (or the sky for air bursts) and click.\nVisual only: nothing is damaged.", small, AvionicsDraw.ScopeText); y += 32;
             for (int i = 0; i < Tests.Length; i++)

@@ -29,7 +29,7 @@ namespace BDArmory.Avionics
                 Vector3 r = p.transform.position - com;
                 for (int k = 0; k < 3; k++) { Vector3 rp = Vector3.ProjectOnPlane(r, axes[k]); I[k] += m * rp.sqrMagnitude; }
             }
-            for (int k = 0; k < 3; k++) I[k] = Mathf.Max(I[k], (float)v.totalMass * 0.5f);
+            for (int k = 0; k < 3; k++) I[k] = Mathf.Max(I[k], OnePiece.Inertia(v, axes[k]), (float)v.totalMass * 0.5f);
 
             foreach (var p in v.parts)
             {
@@ -38,7 +38,7 @@ namespace BDArmory.Avionics
                     if (cs == null) continue;
                     float defl = cs.ctrlSurfaceRange * cs.authorityLimiter * 0.01f * Mathf.Deg2Rad;
                     float force = 1000f * LiftMultiplier * LiftSlope * Mathf.Sin(defl) * cs.deflectionLiftCoeff * cs.ctrlSurfaceArea; // kN per kPa at full stick
-                    Vector3 r = p.transform.position - com, n = p.transform.forward;
+                    Vector3 r = OnePiece.Place(cs) - com, n = OnePiece.Up(cs);
                     Vector3 torque = Vector3.Cross(r, n) * force;
                     bool[] used = { !cs.ignorePitch, !cs.ignoreYaw, !cs.ignoreRoll };
                     for (int k = 0; k < 3; k++) if (used[k]) perKPa[k] += Mathf.Abs(Vector3.Dot(torque, axes[k])) / I[k];

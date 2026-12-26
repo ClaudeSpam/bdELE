@@ -249,13 +249,13 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Blueprints", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Blueprints", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var on = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var on = ELETheme.Selected;
             var small = AvionicsDraw.LabelSmall;
             float x = 8, w = rect.width - 16, y = 24, hw = (w - 4) / 2, tw = (w - 8) / 3;
 

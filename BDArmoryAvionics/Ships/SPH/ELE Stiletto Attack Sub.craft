@@ -1,0 +1,523 @@
+ship = ELE Stiletto Attack Sub
+version = 1.12.5
+description = Walkable submarine. She moves herself from the runway to deep water when you launch. Throttle drives her, A and D steer, W and S push the nose down and up, or order a depth in the hull menu. Battle stations: action group 1. Masts: action group 2.
+type = SPH
+size = 11,15,73
+steamPublishedFileId = 0
+persistentId = 0
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+	part = ELE.SubAHull_4220000001
+	partName = Part
+	pos = 0,6.1,3
+	attPos = 0,0,0
+	attPos0 = 0,6.1,3
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SubABow_4220000002
+	link = ELE.SubAStern_4220000003
+	link = ELE.SubASail_4220000004
+	attN = top,ELE.SubABow_4220000002
+	attN = bottom,ELE.SubAStern_4220000003
+}
+PART
+{
+	part = ELE.SubABow_4220000002
+	partName = Part
+	pos = 0,6.1,29
+	attPos = 0,0,0
+	attPos0 = 0,6.1,29
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = ELE.SubTorpedo_4220000005
+	link = ELE.SubTorpedo_4220000006
+	link = ELE.SubTorpedo_4220000007
+	link = ELE.SubTorpedo_4220000008
+	link = ELE.ShipCruise_4220000009
+	link = ELE.ShipCruise_4220000010
+	link = ELE.ShipCruise_4220000011
+	link = ELE.ShipCruise_4220000012
+	link = ELE.ShipCruise_4220000013
+	link = ELE.ShipCruise_4220000014
+	link = ELE.ShipCruise_4220000015
+	link = ELE.ShipCruise_4220000016
+	attN = bottom,ELE.SubAHull_4220000001
+	attN = tube1,ELE.SubTorpedo_4220000005
+	attN = tube2,ELE.SubTorpedo_4220000006
+	attN = tube3,ELE.SubTorpedo_4220000007
+	attN = tube4,ELE.SubTorpedo_4220000008
+	attN = cell1,ELE.ShipCruise_4220000009
+	attN = cell2,ELE.ShipCruise_4220000010
+	attN = cell3,ELE.ShipCruise_4220000011
+	attN = cell4,ELE.ShipCruise_4220000012
+	attN = cell5,ELE.ShipCruise_4220000013
+	attN = cell6,ELE.ShipCruise_4220000014
+	attN = cell7,ELE.ShipCruise_4220000015
+	attN = cell8,ELE.ShipCruise_4220000016
+}
+PART
+{
+	part = ELE.SubAStern_4220000003
+	partName = Part
+	pos = 0,6.1,-26
+	attPos = 0,0,0
+	attPos0 = 0,6.1,-26
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = top,ELE.SubAHull_4220000001
+}
+PART
+{
+	part = ELE.SubASail_4220000004
+	partName = Part
+	pos = 0,11.045,8.5
+	attPos = 0,0,0
+	attPos0 = 0,11.045,8.5
+	rot = 0.707107,0,0,0.707107
+	attRot = 0,0,0,1
+	attRot0 = 0.707107,0,0,0.707107
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	link = missileController_4220000017
+	link = bdShipAI_4220000018
+	srfN = srfAttach,ELE.SubAHull_4220000001
+}
+PART
+{
+	part = ELE.SubTorpedo_4220000005
+	partName = Part
+	pos = 1.25,6.65,32.5317
+	attPos = 0,0,0
+	attPos0 = 1.25,6.65,32.5317
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4220000006
+	partName = Part
+	pos = -1.25,6.65,32.5317
+	attPos = 0,0,0
+	attPos0 = -1.25,6.65,32.5317
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4220000007
+	partName = Part
+	pos = 1.25,5.15,32.287
+	attPos = 0,0,0
+	attPos0 = 1.25,5.15,32.287
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.SubTorpedo_4220000008
+	partName = Part
+	pos = -1.25,5.15,32.287
+	attPos = 0,0,0
+	attPos0 = -1.25,5.15,32.287
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000009
+	partName = Part
+	pos = 0.5,8.32469,28.2
+	attPos = 0,0,0
+	attPos0 = 0.5,8.32469,28.2
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000010
+	partName = Part
+	pos = -0.5,8.32469,28.2
+	attPos = 0,0,0
+	attPos0 = -0.5,8.32469,28.2
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000011
+	partName = Part
+	pos = 0.5,8.49767,27.1
+	attPos = 0,0,0
+	attPos0 = 0.5,8.49767,27.1
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000012
+	partName = Part
+	pos = -0.5,8.49767,27.1
+	attPos = 0,0,0
+	attPos0 = -0.5,8.49767,27.1
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000013
+	partName = Part
+	pos = 0.5,8.60298,26
+	attPos = 0,0,0
+	attPos0 = 0.5,8.60298,26
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000014
+	partName = Part
+	pos = -0.5,8.60298,26
+	attPos = 0,0,0
+	attPos0 = -0.5,8.60298,26
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000015
+	partName = Part
+	pos = 0.5,8.67069,24.9
+	attPos = 0,0,0
+	attPos0 = 0.5,8.67069,24.9
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = ELE.ShipCruise_4220000016
+	partName = Part
+	pos = -0.5,8.67069,24.9
+	attPos = 0,0,0
+	attPos0 = -0.5,8.67069,24.9
+	rot = 0,0.707107,0.707107,0
+	attRot = 0,0,0,1
+	attRot0 = 0,0.707107,0.707107,0
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 0
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	attN = bottom,ELE.SubABow_4220000002
+}
+PART
+{
+	part = missileController_4220000017
+	partName = Part
+	pos = 0,12.245,7.3
+	attPos = 0,0,0
+	attPos0 = 0,12.245,7.3
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.SubASail_4220000004
+	MODULE
+	{
+		name = MissileFire
+		isEnabled = True
+		guardRange = 25000
+		gunRange = 500
+		maxMissilesOnTarget = 2
+	}
+}
+PART
+{
+	part = bdShipAI_4220000018
+	partName = Part
+	pos = 0,12.245,8.1
+	attPos = 0,0,0
+	attPos0 = 0,12.245,8.1
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Mirror
+	autostrutMode = Grandparent
+	rigidAttachment = True
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = -1
+	sqor = -1
+	sepI = 0
+	attm = 1
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+	srfN = srfAttach,ELE.SubASail_4220000004
+	MODULE
+	{
+		name = BDModuleSurfaceAI
+		isEnabled = True
+		SurfaceTypeName = Submarine
+		CombatAltitude = -60
+	}
+}

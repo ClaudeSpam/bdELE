@@ -27,7 +27,7 @@ namespace BDArmory.Avionics
         class Wing
         {
             public Vessel v; public string call; public Order order = Order.Free; public Vessel target;
-            public float lastHitMsg = -99, lastCheck; public bool bingo;
+            public float lastHitMsg = -99; public bool bingo;
         }
         readonly List<Wing> flight = new();
         readonly List<(float t, string text, Color c)> radio = new();
@@ -187,6 +187,9 @@ namespace BDArmory.Avionics
                 if (Input.GetKeyDown(Keys[i].key)) { Issue(i); SetBar(false); return; }
         }
 
+        /// <summary>Is this wingman carrying out an order of yours (anything but Free)?</summary>
+        public static bool HasOrder(Vessel v) { if (instance != null) foreach (var w in instance.flight) if (w.v == v) return w.order != Order.Free; return false; }
+
         public static void ToggleBar() { if (instance != null) instance.SetBar(!BarOpen); }
         static Wingman instance;
         void Awake() => instance = this;
@@ -246,10 +249,10 @@ namespace BDArmory.Avionics
             {
                 var r = new Rect(Screen.width / 2f - 150, Screen.height * 0.55f, 300, 30 + Keys.Length * 24);
                 GUI.color = Color.white;
-                GUI.Box(r, "", BDArmorySetup.BDGuiSkin.box);
+                GUI.Box(r, "", ELETheme.Skin.box);
                 GUI.Label(new Rect(r.x + 10, r.y + 4, r.width - 20, 20), flight.Count == 0 ? "WINGMEN: none in range" : $"WINGMEN: {string.Join(", ", flight.Select(w => w.call))}", new GUIStyle(small) { fontStyle = FontStyle.Bold });
                 for (int i = 0; i < Keys.Length; i++)
-                    if (GUI.Button(new Rect(r.x + 10, r.y + 26 + i * 24, r.width - 20, 22), Keys[i].label, BDArmorySetup.ButtonStyle)) { Issue(i); SetBar(false); }
+                    if (GUI.Button(new Rect(r.x + 10, r.y + 26 + i * 24, r.width - 20, 22), Keys[i].label, ELETheme.Button)) { Issue(i); SetBar(false); }
             }
             GUI.color = Color.white;
         }

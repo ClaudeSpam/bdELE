@@ -122,7 +122,7 @@ namespace BDArmory.Avionics
         void OnGUI()
         {
             if (!Show) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, SafeDraw, "VTOL designer", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, SafeDraw, "VTOL designer", ELETheme.Skin);
             if (Event.current.type == EventType.Repaint && error == null) try { Draw3D(); } catch (System.Exception e) { Fail(e); }
         }
 
@@ -130,9 +130,9 @@ namespace BDArmory.Avionics
         {
             if (error != null)
             {
-                if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; error = null; return; }
+                if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; error = null; return; }
                 AvionicsDraw.ColorLabel(new Rect(8, 24, rect.width - 16, 60), "The VTOL designer hit an error (details in KSP.log):\n" + error, AvionicsDraw.LabelSmall, AvionicsDraw.Hostile);
-                if (GUI.Button(new Rect(8, 90, 100, 20), "Retry", BDArmorySetup.ButtonStyle)) error = null;
+                if (GUI.Button(new Rect(8, 90, 100, 20), "Retry", ELETheme.Button)) error = null;
                 GUI.DragWindow(); return;
             }
             try { Draw(); } catch (System.Exception e) { Fail(e); try { GUI.EndScrollView(); } catch { } }
@@ -147,8 +147,8 @@ namespace BDArmory.Avionics
 
         void Draw()
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var on = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var on = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             float W = rect.width - 16, y = 24;
             var fc = FC();
             if (fc == null)
@@ -318,7 +318,7 @@ namespace BDArmory.Avionics
         static void Head(ref float y, float w, string text) { AvionicsDraw.ColorLabel(new Rect(0, y, w, 14), text, AvionicsDraw.Header, AvionicsDraw.HudText); y += 18; }
         static bool Fold(ref float y, float w, string text, ref bool open)
         {
-            if (GUI.Button(new Rect(0, y, w, 20), (open ? "▼ " : "► ") + text, BDArmorySetup.ButtonStyle)) open = !open;
+            if (GUI.Button(new Rect(0, y, w, 20), (open ? "▼ " : "► ") + text, ELETheme.Button)) open = !open;
             y += 24; return open;
         }
         static float Slider(ref float y, float w, string label, float value, float min, float max)

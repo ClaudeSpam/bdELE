@@ -236,6 +236,7 @@ namespace BDArmory.Avionics
         public static void Steer(BDGenericAIBase baseAi, FlightCtrlState s, float pitch, float yaw, float roll, float pitchErr, float yawErr, float rollErr)
         {
             var ai = baseAi as BDModulePilotAI;
+            if (ai != null && SmartPilot.Of(ai.vessel) is SmartPilot smart && smart.Steer(s, pitchErr, yawErr, rollErr, ai)) return;
             State st = null;
             try { st = For(ai); } catch { }
             if (st == null) { setState(baseAi, s, pitch, yaw, roll); return; }

@@ -58,7 +58,7 @@ namespace BDArmory.Avionics
             scale = GUIUtility.GUIToScreenPoint(Vector2.right).x - origin.x;
             GL.PushMatrix();
             mat.SetPass(0);
-            GL.LoadPixelMatrix();
+            if (MfdHost.Painting) GL.LoadPixelMatrix(0, MfdScreen.Size, 0, MfdScreen.Size); else GL.LoadPixelMatrix();
             GL.Begin(GL.QUADS);
             drawing = true;
             return true;
@@ -75,7 +75,7 @@ namespace BDArmory.Avionics
         static Vector3 ToGL(Vector2 p)
         {
             var s = origin + p * scale;
-            return new Vector3(s.x, Screen.height - s.y, 0);
+            return new Vector3(s.x, (MfdHost.Painting ? MfdScreen.Size : Screen.height) - s.y, 0);
         }
 
         public static void Line(Vector2 a, Vector2 b, float width, Color color)
@@ -218,7 +218,7 @@ namespace BDArmory.Avionics
 
         static GUIStyle MakeLabel(int size, TextAnchor anchor)
         {
-            var s = new GUIStyle(BDArmory.UI.BDArmorySetup.BDGuiSkin.label)
+            var s = new GUIStyle(ELETheme.Skin.label)
             {
                 fontSize = size,
                 alignment = anchor,

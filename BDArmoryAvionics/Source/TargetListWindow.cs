@@ -20,13 +20,13 @@ namespace BDArmory.Avionics
         public static void Draw(int id)
         {
             var rect = AvionicsSettings.TargetListRect;
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle))
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close))
             {
                 AvionicsSettings.ShowTargetList = false;
                 return;
             }
-            var btn = BDArmorySetup.ButtonStyle;
-            var sel = BDArmorySetup.SelectedButtonStyle;
+            var btn = ELETheme.Button;
+            var sel = ELETheme.Selected;
 
             // Filters
             float y = 22;

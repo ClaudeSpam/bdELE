@@ -10,7 +10,7 @@ namespace BDArmory.Avionics
     /// <summary>
     /// Rocket ejection seats for every crewed part.
     /// Press the eject key twice (default P, P) to eject everyone from the active vessel.
-    /// Optionally ejects automatically when a crewed part is about to be destroyed, or just before a high-speed ground impact.
+    /// By hand only: nobody is ever ejected automatically.
     /// Sequence per kerbal: exit through the hatch, rocket burn away from the craft, then the EVA parachute deploys.
     /// </summary>
     [KSPAddon(KSPAddon.Startup.Flight, false)]
@@ -27,8 +27,6 @@ namespace BDArmory.Avionics
 
         float lastTapTime = -10f;
         readonly HashSet<ProtoCrewMember> ejecting = new();
-        readonly HashSet<Part> hooked = new();
-        float nextHookScan = 0;
 
         public static string LastMessage = "";
         public static float LastMessageTime = -100f;
@@ -48,9 +46,6 @@ namespace BDArmory.Avionics
 
         void OnDestroy()
         {
-            foreach (var p in hooked) if (p != null) p.OnJustAboutToDie -= OnCrewedPartDying(p);
-            hooked.Clear();
-            dyingHandlers.Clear();
             if (Instance == this) Instance = null;
         }
 
@@ -71,53 +66,6 @@ namespace BDArmory.Avionics
                 var v = FlightGlobals.ActiveVessel;
                 if (v != null && !v.isEVA && v.GetCrewCount() > 0)
                     ScreenMessages.PostScreenMessage($"Press {AvionicsSettings.KeyEject} again to eject", DoubleTapWindow + 0.3f, ScreenMessageStyle.UPPER_CENTER);
-            }
-        }
-
-        void FixedUpdate()
-        {
-            if (!HighLogic.LoadedSceneIsFlight || !FlightGlobals.ready) return;
-
-            // Keep the "about to die" hooks on every crewed part of every loaded vessel.
-            if (Time.time >= nextHookScan)
-            {
-                nextHookScan = Time.time + 1f;
-                RefreshHooks();
-            }
-        }
-
-        // ---- Auto-eject when a crewed part is about to be destroyed ----
-
-        readonly Dictionary<Part, Callback> dyingHandlers = new();
-        Callback OnCrewedPartDying(Part p)
-        {
-            if (!dyingHandlers.TryGetValue(p, out var cb))
-            {
-                cb = () =>
-                {
-                    if (!AvionicsSettings.AutoEjectOnDestruction || p == null || p.vessel == null) return;
-                    if (p.protoModuleCrew.Count == 0) return;
-                    EjectFromPart(p, $"{p.vessel.GetDisplayName()}: {p.partInfo.title} destroyed, ejecting!");
-                };
-                dyingHandlers[p] = cb;
-            }
-            return cb;
-        }
-
-        void RefreshHooks()
-        {
-            hooked.RemoveWhere(p => p == null);
-            var vessels = FlightGlobals.VesselsLoaded;
-            for (int i = 0; i < vessels.Count; i++)
-            {
-                var v = vessels[i];
-                if (v == null || v.isEVA) continue;
-                foreach (var p in v.parts)
-                {
-                    if (p == null || p.CrewCapacity == 0 || hooked.Contains(p)) continue;
-                    p.OnJustAboutToDie += OnCrewedPartDying(p);
-                    hooked.Add(p);
-                }
             }
         }
 
@@ -152,17 +100,10 @@ namespace BDArmory.Avionics
             }
         }
 
-        public void EjectFromPart(Part p, string message)
+        /// <summary>KSP goes to a kerbal on EVA a few frames later as well. Somebody else's pilot must not take the view from the player.</summary>
+        static IEnumerator KeepView(Vessel mine, Vessel his)
         {
-            if (p == null) return;
-            Message(message);
-            float delay = 0;
-            // The part is about to die, so eject the first kerbal immediately and the rest as fast as possible.
-            foreach (var crew in new List<ProtoCrewMember>(p.protoModuleCrew))
-            {
-                StartCoroutine(EjectCrew(crew, p, delay, p.vessel == FlightGlobals.ActiveVessel && delay == 0));
-                delay += 0.05f;
-            }
+            for (float t = Time.time; Time.time - t < 2f;) { if (mine == null || his == null) yield break; if (FlightGlobals.ActiveVessel == his && mine.loaded) FlightGlobals.ForceSetActiveVessel(mine); yield return null; }
         }
 
         IEnumerator EjectCrew(ProtoCrewMember crew, Part fromPart, float delay, bool focus)
@@ -179,15 +120,18 @@ namespace BDArmory.Avionics
                     yield break;
                 }
 
+                var seat = fromPart.FindModuleImplementing<ModuleELEBoarding>(); if (seat != null && !seat.HasSeat) seat = null;
+                if (seat != null) { yield return StartCoroutine(seat.Fire()); if (fromPart == null || fromPart.vessel == null || !fromPart.protoModuleCrew.Contains(crew)) yield break; }   // canopy away, then up the rails
+
                 Vector3 dir = EjectDirection(fromPart);
                 Vector3 craftVelocity = fromPart.vessel.Velocity();
-                Vector3 startPos = fromPart.transform.position + dir * EjectClearance(fromPart);
+                Vector3 startPos = Start(fromPart, seat, dir);
                 Vessel previousActive = FlightGlobals.ActiveVessel;
                 Vessel fromVessel = fromPart.vessel;
                 var ejectTeam = fromVessel.ActiveController().WM?.Team; // read now: an auto-ejecting cockpit may be gone in a moment
                 string ejectFrom = fromVessel.GetName();
 
-                KerbalEVA eva = FlightEVA.fetch.spawnEVA(crew, fromPart, fromPart.airlock, true);
+                KerbalEVA eva; ModuleELEBoarding.Direct = true; try { eva = FlightEVA.fetch.spawnEVA(crew, fromPart, fromPart.airlock, true); } finally { ModuleELEBoarding.Direct = false; }
                 if (eva == null || eva.vessel == null)
                 {
                     Message($"{crew.name} can't eject: every hatch is blocked");
@@ -197,13 +141,14 @@ namespace BDArmory.Avionics
                 // Camera: follow the first kerbal out of the player's vessel, otherwise keep the current vessel.
                 if (!focus && previousActive != null && FlightGlobals.ActiveVessel != previousActive && previousActive.loaded)
                     FlightGlobals.ForceSetActiveVessel(previousActive);
+                if (!focus) StartCoroutine(KeepView(previousActive, eva.vessel));
 
                 if (crew.KerbalRef != null) crew.KerbalRef.state = Kerbal.States.BAILED_OUT;
                 if (fromVessel != null && fromVessel.GetVesselCrew().Contains(crew)) fromVessel.RemoveCrew(crew);
                 eva.autoGrabLadderOnStart = false;
                 eva.StartNonCollidePeriod(5f, 1f, fromPart, fromPart.airlock);
                 EnsureParachute(eva);
-                try { CSARScenario.ReportEjection(eva.vessel, crew, ejectTeam, ejectFrom); } catch (System.Exception e) { Debug.LogWarning($"[BDArmoryAvionics]: CSAR report failed: {e.Message}"); }
+                try { CSARScenario.ReportEjection(eva.vessel, crew, ejectTeam, ejectFrom, fromVessel != null ? fromVessel.persistentId : 0); } catch (System.Exception e) { Debug.LogWarning($"[BDArmoryAvionics]: CSAR report failed: {e.Message}"); }
 
                 // KSP puts a kerbal leaving a hatch onto the nearest ladder/rail, where forces barely move it.
                 // Step 1 (what pressing F does): let go. KSP ignores "let go" until the grab has finished,
@@ -214,7 +159,7 @@ namespace BDArmory.Avionics
                 // Wait for it (up to 2 s), otherwise the release below sees "nothing held" and the grab happens afterwards.
                 for (float w0 = Time.time; eva != null && eva.vessel != null && (eva.fsm == null || eva.fsm.CurrentState == null || eva.part == null || eva.part.Rigidbody == null) && Time.time - w0 < 2f;)
                 {
-                    eva.vessel.SetPosition(fromPart != null ? fromPart.transform.position + dir * EjectClearance(fromPart) : (Vector3)eva.vessel.CoM);
+                    eva.vessel.SetPosition(fromPart != null ? Start(fromPart, seat, dir) : (Vector3)eva.vessel.CoM);
                     if (fromPart != null && fromPart.vessel != null) eva.vessel.SetVelocity(fromPart.vessel.Velocity());
                     yield return wait;
                 }
@@ -236,12 +181,14 @@ namespace BDArmory.Avionics
                 {
                     dir = EjectDirection(fromPart);
                     craftVelocity = fromPart.vessel.Velocity();
-                    startPos = fromPart.transform.position + dir * EjectClearance(fromPart);
+                    startPos = Start(fromPart, seat, dir);
                 }
-                else startPos = eva.vessel.CoM + dir * 1.5f; // craft already gone (auto-eject on destruction)
+                else startPos = eva.vessel.CoM + dir * 1.5f; // craft already gone
                 eva.vessel.SetPosition(startPos);
                 eva.vessel.SetVelocity(craftVelocity + dir * InitialKick);
+                var ride = seat != null ? seat.Leave(eva) : null; // the seat goes with the pilot until the rocket is spent
                 yield return StartCoroutine(RocketBurn(eva, dir));
+                if (ride != null) ride.Part();
                 yield return StartCoroutine(DeployChute(eva));
             }
             finally
@@ -272,7 +219,7 @@ namespace BDArmory.Avionics
         /// </summary>
         static Vector3 EjectDirection(Part p)
         {
-            Vector3 up = -p.transform.forward;
+            Vector3 up = -p.transform.forward; if (p.FindModuleImplementing<ModuleELEBoarding>() != null) return up; // the hatch there is at the foot of a ladder
             if (p.airlock != null)
             {
                 Vector3 toHatch = Vector3.ProjectOnPlane(p.airlock.position - p.transform.position, p.transform.up);
@@ -281,6 +228,8 @@ namespace BDArmory.Avionics
             }
             return up.normalized;
         }
+
+        static Vector3 Start(Part p, ModuleELEBoarding seat, Vector3 dir) => seat != null ? seat.RailTop : p.transform.position + dir * EjectClearance(p);
 
         static float EjectClearance(Part p)
         {
@@ -386,6 +335,7 @@ namespace BDArmory.Avionics
                     fx.SetActive(true);
                     fx.transform.SetParent(eva.transform, false);
                     fx.transform.localPosition = Vector3.zero;
+                    var ride = eva.GetComponent<ModuleELEBoarding.Ride>(); if (ride != null && ride.seat != null) { fx.transform.SetParent(ride.seat, false); fx.transform.position = ride.seat.position - dir * .35f; }   // under the seat pan
                     fx.transform.rotation = Quaternion.LookRotation(-dir); // exhaust points away from the direction of travel
                     foreach (var e in fx.GetComponentsInChildren<KSPParticleEmitter>(true)) e.emit = true;
                 }
@@ -420,7 +370,7 @@ namespace BDArmory.Avionics
             var inv = eva.ModuleInventoryPartReference;
             if (inv != null && !inv.ContainsPart("evaChute"))
             {
-                inv.SetInventoryDefaults(); // KSP's default EVA kit includes the parachute
+                if (inv.FirstEmptySlot() >= 0) inv.StoreCargoPartAtSlot("evaChute", inv.FirstEmptySlot()); // the ejection seat's own parachute, without the space backpack
                 eva.part.UpdateMass();
             }
         }

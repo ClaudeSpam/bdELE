@@ -270,12 +270,13 @@ namespace BDArmory.Avionics
             foreach (var b in bases) b.Save(node.AddNode("BASE"));
             node.AddValue("nextFlightId", nextFlightId);
             foreach (var fl in flights) fl.Save(node.AddNode("FLIGHT"));
-            foreach (var c in commanders) { var n = node.AddNode("COMMANDER"); n.AddValue("faction", c.faction); n.AddValue("aggression", c.aggression); n.AddValue("nextPlanUT", c.nextPlanUT.ToString("R", System.Globalization.CultureInfo.InvariantCulture)); }
+            foreach (var c in commanders) { var n = node.AddNode("COMMANDER"); n.AddValue("faction", c.faction); n.AddValue("aggression", c.aggression); n.AddValue("nextPlanUT", c.nextPlanUT.ToString("R", System.Globalization.CultureInfo.InvariantCulture)); TheatreIntel.Save(c, n); }
             var log = node.AddNode("THEATRE_LOG"); foreach (var l in theatreLog) log.AddValue("e", l);
         }
 
         public override void OnLoad(ConfigNode node)
         {
+            Nations.Rename(node);
             factions.Clear(); bases.Clear();
             bool.TryParse(node.GetValue("seeded"), out seeded);
             int.TryParse(node.GetValue("seedVersion"), out seedVersion);
@@ -288,6 +289,7 @@ namespace BDArmory.Avionics
             {
                 var c = new CommanderSettings { faction = n.GetValue("faction") ?? "", aggression = n.GetValue("aggression") ?? "Normal" };
                 double.TryParse(n.GetValue("nextPlanUT"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out c.nextPlanUT);
+                TheatreIntel.Load(c, n);
                 commanders.Add(c);
             }
             var log = node.GetNode("THEATRE_LOG"); if (log != null) theatreLog.AddRange(log.GetValues("e"));
@@ -312,14 +314,14 @@ namespace BDArmory.Avionics
             yield return new WaitForSeconds(2f);
             if (factions.Count == 0)
             {
-                factions.Add(new Faction { name = "Blue Force", team = "A", controller = "Player", colour = new Color(0.36f, 0.6f, 1f) });
-                factions.Add(new Faction { name = "Red Force", team = "B", controller = "AI", colour = new Color(1f, 0.35f, 0.3f) });
+                factions.Add(new Faction { name = Nations.Republic, team = "A", controller = "Player", colour = new Color(0.36f, 0.6f, 1f) });
+                factions.Add(new Faction { name = Nations.Pact, team = "B", controller = "AI", colour = new Color(1f, 0.35f, 0.3f) });
             }
             var sites = KKBridge.Available ? KKBridge.Sites() : new List<KKBridge.Site>();
             if (seedVersion < CurrentSeed && sites.Count > 0)
             {
-                var blue = factions.Find(f => f.IsPlayer)?.name ?? "Blue Force";
-                var red = factions.Find(f => !f.IsPlayer)?.name ?? "Red Force";
+                var blue = factions.Find(f => f.IsPlayer)?.name ?? Nations.Republic;
+                var red = factions.Find(f => !f.IsPlayer)?.name ?? Nations.Pact;
                 var plan = new Dictionary<string, string> { ["Runway"] = blue, ["KSC"] = blue, ["Kola Island"] = blue, ["Cape Kerman"] = red, ["Kerman Atoll"] = red };
                 var dropped = bases.FindAll(b => !sites.Exists(s => s.name == b.site));
                 foreach (var b in dropped) bases.Remove(b);
@@ -438,13 +440,13 @@ namespace BDArmory.Avionics
         protected virtual void OnGUI()
         {
             if (!Show || FactionsScenario.Instance == null) return;
-            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Theatre: factions & bases", BDArmorySetup.BDGuiSkin);
+            rect = AvionicsCore.DrawWindow(WindowID, rect, Draw, "Theatre: factions & bases", ELETheme.Skin);
         }
 
         void Draw(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { Show = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { Show = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             var sc = FactionsScenario.Instance;
             float w = rect.width - 16, y = 22;
             string[] tabs = ["Factions", "Bases", "Commander", "Missions", "Arsenal"];
@@ -513,7 +515,7 @@ namespace BDArmory.Avionics
         /// <summary>Arsenal: tick which craft each faction may field (you and the AI). Re-stock applies it to the bases.</summary>
         void DrawArsenal(Rect r)
         {
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             var sc = FactionsScenario.Instance;
             if (arsenalCraft == null || Time.time > arsenalT) { arsenalCraft = BaseLogistics.ClassifyCraft(); arsenalT = Time.time + 10f; }
             float x = r.x, y = r.y, w = r.width, colW = 90;
@@ -542,7 +544,7 @@ namespace BDArmory.Avionics
 
         void DrawCommander(Rect r)
         {
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle; var small = AvionicsDraw.LabelSmall;
+            var btn = ELETheme.Button; var sel = ELETheme.Selected; var small = AvionicsDraw.LabelSmall;
             var sc = FactionsScenario.Instance;
             float x = r.x, y = r.y, w = r.width;
             foreach (var f in sc.factions)

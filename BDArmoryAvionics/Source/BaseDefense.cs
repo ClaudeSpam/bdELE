@@ -170,7 +170,7 @@ namespace BDArmory.Avionics
         {
             var wm = v.ActiveController().WM;
             if (wm == null) return;
-            if (f != null) wm.SetTeam(f.BDTeam);
+            if (f != null) { wm.SetTeam(f.BDTeam); Nations.Dress(v, f); }
             if (!wm.guardMode) wm.ToggleGuardMode();
         }
 

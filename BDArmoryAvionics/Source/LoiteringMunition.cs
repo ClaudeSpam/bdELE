@@ -648,7 +648,7 @@ namespace BDArmory.Avionics
             var av = FlightGlobals.ActiveVessel;
             var lm = av != null ? For(av) : null;
             if (lm != null && lm.armed) DrawHUD(lm);
-            if (AvionicsSettings.ShowLM) rect = AvionicsCore.DrawWindow(WindowID, rect, DrawWindow, "Loitering Munitions", BDArmorySetup.BDGuiSkin);
+            if (AvionicsSettings.ShowLM) rect = AvionicsCore.DrawWindow(WindowID, rect, DrawWindow, "Loitering Munitions", ELETheme.Skin);
         }
 
         static void DrawHUD(ModuleLoiteringMunition lm)
@@ -692,8 +692,8 @@ namespace BDArmory.Avionics
 
         void DrawWindow(int id)
         {
-            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { AvionicsSettings.ShowLM = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(rect.width - 20, 2, 18, 18), " X", ELETheme.Close)) { AvionicsSettings.ShowLM = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float w = rect.width - 16, y = 24;
             var playerTeam = BDArmorySetup.Instance?.ActiveWeaponManager?.Team;
             var list = new List<ModuleLoiteringMunition>();

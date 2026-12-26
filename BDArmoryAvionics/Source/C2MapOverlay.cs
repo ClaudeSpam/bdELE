@@ -119,6 +119,7 @@ namespace BDArmory.Avionics
                         var bc = fac != null ? fac.colour : AvionicsDraw.Neutral;
                         AvionicsDraw.Box(bp, 9, 2.5f, bc); AvionicsDraw.Box(bp, 4, 2f, bc);
                     }
+                Orbital.Constellation.Draw(ToScreen, body, net.team.Name);
                 foreach (var sv in CSARScenario.ActiveFor(net.team))
                     if (sv.status == SurvivorStatus.Down && ToScreen(body.GetWorldSurfacePosition(sv.lat, sv.lon, System.Math.Max(0, sv.alt)), out var svp))
                     {
@@ -252,8 +253,8 @@ namespace BDArmory.Avionics
         {
             var r = Drawer;
             var net = DataLinkNetwork.PlayerNetwork;
-            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", BDArmorySetup.CloseButtonStyle)) { C4ISRSettings.ShowMapOverlay = false; return; }
-            var btn = BDArmorySetup.ButtonStyle; var sel = BDArmorySetup.SelectedButtonStyle;
+            if (GUI.Button(new Rect(r.width - 20, 2, 18, 18), " X", ELETheme.Close)) { C4ISRSettings.ShowMapOverlay = false; return; }
+            var btn = ELETheme.Button; var sel = ELETheme.Selected;
             float y = 22, w = r.width - 12, q = (w - 6) / 4;
             if (GUI.Button(new Rect(6, y, q, 20), "Tracks", C4ISRSettings.OverlayTracks ? sel : btn)) C4ISRSettings.OverlayTracks = !C4ISRSettings.OverlayTracks;
             if (GUI.Button(new Rect(8 + q, y, q, 20), "Links", C4ISRSettings.OverlayLinks ? sel : btn)) C4ISRSettings.OverlayLinks = !C4ISRSettings.OverlayLinks;
